@@ -2820,6 +2820,74 @@
 1 FAMC @F500080@
 1 RIN MH:I500227
 1 _UID 6B369436A9A771BB66A96FF9AB4603F5
+0 @I500228@ INDI
+1 NAME Janina /Chylińska/
+2 GIVN Janina
+2 SURN Chylińska
+1 SEX F
+1 BIRT
+2 DATE 26 JUN 1910
+2 PLAC Poniaty Cibory
+1 DEAT Y
+1 FAMC @F500025@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 95/1910
+2 QUAY 3
+0 @I500229@ INDI
+1 NAME Helena /Chylińska/
+2 GIVN Helena
+2 SURN Chylińska
+1 SEX F
+1 BIRT
+2 DATE 2 JAN 1913
+2 PLAC Poniaty Cibory
+1 DEAT Y
+1 FAMC @F500025@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 3/1913
+2 QUAY 3
+0 @I500230@ INDI
+1 NAME Wacław /Chyliński/
+2 GIVN Wacław
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 DATE 17 SEP 1915
+2 PLAC Poniaty Cibory
+1 DEAT Y
+1 FAMC @F500025@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 105/1915
+2 QUAY 3
+0 @I500231@ INDI
+1 NAME Apolonia /Chylińska/
+2 GIVN Apolonia
+2 SURN Chylińska
+1 SEX F
+1 BIRT
+2 DATE 16 APR 1917
+2 PLAC Poniaty Cibory
+1 DEAT Y
+2 DATE 27 MAY 2013
+1 FAMC @F500025@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 31/1917
+2 QUAY 3
+0 @I500232@ INDI
+1 NAME Wacława /Chylińska/
+2 GIVN Wacława
+2 SURN Chylińska
+1 SEX F
+1 BIRT
+2 DATE 16 AUG 1920
+2 PLAC Poniaty Cibory
+1 DEAT Y
+2 DATE ABT 2007
+1 FAMC @F500025@
+1 NOTE Rok śmierci z dopisku na marginesie aktu urodzenia, odczyt niepewny.
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 101/1920
+2 QUAY 3
 0 @F500001@ FAM
 1 HUSB @I500003@
 1 WIFE @I500002@
@@ -2984,9 +3052,14 @@
 1 HUSB @I500087@
 1 WIFE @I500088@
 1 CHIL @I500165@
+1 CHIL @I500228@
 1 CHIL @I500166@
+1 CHIL @I500229@
 1 CHIL @I500164@
+1 CHIL @I500230@
+1 CHIL @I500231@
 1 CHIL @I500007@
+1 CHIL @I500232@
 1 RIN MH:F500025
 1 _UID 6662299C18DB50CE3CB6ABCB36C0A5D8
 1 MARR
@@ -3455,4 +3528,7 @@
 2 PLAC Seroczyn
 0 @S500001@ SOUR
 1 TITL Drzewo innego użytkownika MyHeritage (dane właściciela pominięte)
+0 @S500002@ SOUR
+1 TITL Parafia Winnica, księgi metrykalne
+1 PUBL Skanoteka PTG, metryki.genealodzy.pl, zespół 85
 0 TRLR
