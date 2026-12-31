@@ -2028,10 +2028,13 @@
 1 NAME Klementyna /Chylińska/
 2 GIVN Klementyna
 2 SURN Chylińska
+2 _MARNM Chmielewska
 1 SEX F
 1 BIRT
 2 DATE 1874
 2 PLAC Wyrzyki Wielkie
+1 DEAT Y
+1 FAMS @F500081@
 1 FAMC @F500028@
 1 RIN MH:I500163
 1 _UID 6B3226450E9C68420CF049A9A9957B44
@@ -2891,6 +2894,179 @@
 1 SOUR @S500002@
 2 PAGE Urodzenia, akt 101/1920
 2 QUAY 3
+0 @I500233@ INDI
+1 NAME Adam Marian /Chyliński/
+2 GIVN Adam Marian
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 DATE 9 DEC 1879
+2 PLAC Wyrzyki Wielkie
+1 DEAT Y
+1 FAMS @F500082@
+1 FAMC @F500028@
+1 SOUR @S500004@
+2 PAGE Urodzenia, akt 121/1879
+2 QUAY 3
+0 @I500234@ INDI
+1 NAME Marianna /Chylińska/
+2 GIVN Marianna
+2 SURN Chylińska
+2 _MARNM Chrzanowska
+1 SEX F
+1 BIRT
+2 DATE 23 MAR 1882
+2 PLAC Wyrzyki Wielkie
+1 DEAT Y
+1 FAMS @F500083@
+1 FAMC @F500028@
+1 SOUR @S500004@
+2 PAGE Urodzenia, akt 32/1882
+2 QUAY 3
+0 @I500235@ INDI
+1 NAME Adolfa /Chylińska/
+2 GIVN Adolfa
+2 SURN Chylińska
+2 _MARNM Makowska
+1 SEX F
+1 BIRT
+2 DATE 17 JUN 1884
+2 PLAC Poniaty Cibory
+1 DEAT Y
+1 FAMS @F500084@
+1 FAMC @F500028@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 210/1884
+2 QUAY 3
+0 @I500236@ INDI
+1 NAME Bronisław /Chyliński/
+2 GIVN Bronisław
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 DATE 8 AUG 1886
+2 PLAC Poniaty Cibory
+1 DEAT Y
+1 FAMC @F500028@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 150/1886
+2 QUAY 3
+0 @I500237@ INDI
+1 NAME Władysław /Chyliński/
+2 GIVN Władysław
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 DATE 17 NOV 1888
+2 PLAC Poniaty Cibory
+1 DEAT Y
+2 DATE 1 FEB 1889
+2 PLAC Poniaty Cibory
+1 FAMC @F500028@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 206/1888; zgony, akt 18/1889
+2 QUAY 3
+0 @I500238@ INDI
+1 NAME Julia /Chylińska/
+2 GIVN Julia
+2 SURN Chylińska
+1 SEX F
+1 BIRT
+2 DATE 1 JAN 1890
+2 PLAC Poniaty Cibory
+1 DEAT Y
+2 DATE 1 SEP 1890
+2 PLAC Poniaty Cibory
+1 FAMC @F500028@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 10/1890; zgony, akt 102/1890
+2 QUAY 3
+0 @I500239@ INDI
+1 NAME Władysław /Chyliński/
+2 GIVN Władysław
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 DATE 23 OCT 1892
+2 PLAC Poniaty Cibory
+1 DEAT Y
+1 FAMS @F500085@
+1 FAMS @F500086@
+1 FAMC @F500028@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 182/1892
+2 QUAY 3
+0 @I500240@ INDI
+1 NAME Wacław /Chyliński/
+2 GIVN Wacław
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 DATE 10 OCT 1897
+2 PLAC Poniaty Cibory
+1 DEAT Y
+1 FAMC @F500028@
+1 SOUR @S500002@
+2 PAGE Urodzenia, akt 209/1897
+2 QUAY 3
+0 @I500241@ INDI
+1 NAME Franciszek /Chmielewski/
+2 GIVN Franciszek
+2 SURN Chmielewski
+1 SEX M
+1 BIRT
+2 DATE ABT 1856
+2 PLAC Godacze Dolne
+1 DEAT Y
+1 FAMS @F500081@
+0 @I500242@ INDI
+1 NAME Maria Aleksandra /Lachowska/
+2 GIVN Maria Aleksandra
+2 SURN Lachowska
+2 _MARNM Chylińska
+1 SEX F
+1 BIRT
+2 DATE ABT 1885
+2 PLAC Gzy
+1 DEAT Y
+1 FAMS @F500082@
+0 @I500243@ INDI
+1 NAME Stanisław /Chrzanowski/
+2 GIVN Stanisław
+2 SURN Chrzanowski
+1 SEX M
+1 BIRT
+2 DATE ABT 1873
+1 DEAT Y
+1 FAMS @F500083@
+0 @I500244@ INDI
+1 NAME Wincenty /Makowski/
+2 GIVN Wincenty
+2 SURN Makowski
+1 SEX M
+1 BIRT
+2 DATE ABT 1879
+1 DEAT Y
+1 FAMS @F500084@
+0 @I500245@ INDI
+1 NAME Albina /Raczkowska/
+2 GIVN Albina
+2 SURN Raczkowska
+2 _MARNM Chylińska
+1 SEX F
+1 DEAT Y
+1 FAMS @F500085@
+0 @I500246@ INDI
+1 NAME Amelia /Sokolnicka/
+2 GIVN Amelia
+2 SURN Sokolnicka
+2 _MARNM Chylińska
+1 SEX F
+1 BIRT
+2 DATE ABT 1892
+2 PLAC Górki Duże
+1 DEAT Y
+1 FAMS @F500086@
 0 @F500001@ FAM
 1 HUSB @I500003@
 1 WIFE @I500002@
@@ -3082,6 +3258,14 @@
 1 WIFE @I500094@
 1 CHIL @I500163@
 1 CHIL @I500087@
+1 CHIL @I500233@
+1 CHIL @I500234@
+1 CHIL @I500235@
+1 CHIL @I500236@
+1 CHIL @I500237@
+1 CHIL @I500238@
+1 CHIL @I500239@
+1 CHIL @I500240@
 1 RIN MH:F500028
 1 _UID 6B30D20585067C9224528E2519899085
 1 MARR
@@ -3529,6 +3713,54 @@
 1 MARR
 2 DATE 1816
 2 PLAC Seroczyn
+0 @F500081@ FAM
+1 HUSB @I500241@
+1 WIFE @I500163@
+1 MARR
+2 DATE 16 FEB 1898
+2 PLAC Winnica
+2 SOUR @S500002@
+3 PAGE Małżeństwa, akt 21/1898
+3 QUAY 3
+0 @F500082@ FAM
+1 HUSB @I500233@
+1 WIFE @I500242@
+1 MARR
+2 DATE 22 NOV 1905
+2 PLAC Pokrzywnica
+2 SOUR @S500005@
+3 PAGE Małżeństwa, akt 11/1905
+3 QUAY 3
+0 @F500083@ FAM
+1 HUSB @I500243@
+1 WIFE @I500234@
+1 MARR
+2 DATE 11 JUN 1902
+2 PLAC Winnica
+2 SOUR @S500002@
+3 PAGE Małżeństwa, akt 15/1902
+3 QUAY 3
+0 @F500084@ FAM
+1 HUSB @I500244@
+1 WIFE @I500235@
+1 MARR
+2 DATE 18 NOV 1906
+2 PLAC Winnica
+2 SOUR @S500002@
+3 PAGE Małżeństwa, akt 38/1906
+3 QUAY 3
+0 @F500085@ FAM
+1 HUSB @I500239@
+1 WIFE @I500245@
+0 @F500086@ FAM
+1 HUSB @I500239@
+1 WIFE @I500246@
+1 MARR
+2 DATE 30 JAN 1918
+2 PLAC Winnica
+2 SOUR @S500002@
+3 PAGE Małżeństwa, akt 2/1918
+3 QUAY 3
 0 @S500001@ SOUR
 1 TITL Drzewo innego użytkownika MyHeritage (dane właściciela pominięte)
 0 @S500002@ SOUR
@@ -3536,4 +3768,10 @@
 1 PUBL Skanoteka PTG, metryki.genealodzy.pl, zespół 85
 0 @S500003@ SOUR
 1 TITL Relacja rodzinna, 31 grudnia 2026
+0 @S500004@ SOUR
+1 TITL Parafia Klukowo, księgi metrykalne
+1 PUBL Skanoteka PTG, metryki.genealodzy.pl, zespół 82
+0 @S500005@ SOUR
+1 TITL Parafia Pokrzywnica, księgi metrykalne
+1 PUBL Skanoteka PTG, metryki.genealodzy.pl, zespół 78
 0 TRLR
