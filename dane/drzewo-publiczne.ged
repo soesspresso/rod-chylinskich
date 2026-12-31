@@ -1083,6 +1083,9 @@
 2 _MARNM Chylińska
 1 SEX F
 1 DEAT Y
+2 PLAC Warszawa, Białołęka
+2 SOUR @S500003@
+3 QUAY 1
 1 BIRT
 2 DATE 1882
 2 PLAC Mierzeniec, par. Gzy
@@ -3531,4 +3534,6 @@
 0 @S500002@ SOUR
 1 TITL Parafia Winnica, księgi metrykalne
 1 PUBL Skanoteka PTG, metryki.genealodzy.pl, zespół 85
+0 @S500003@ SOUR
+1 TITL Relacja rodzinna, 31 grudnia 2026
 0 TRLR

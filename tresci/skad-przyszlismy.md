@@ -16,7 +16,7 @@ W rodzinie krąży przekaz, że Chylińscy wyszli ze wsi Chyliny pod Makowem Maz
 
 ## Trzy wsie jednej parafii
 
-[Królowie](rody/krolowie.html) przez trzy pokolenia trzymali się parafii Pniewo: Wielądki, Zdziebórz, Wypychy. W 1908 r. Władysław Król ożenił się z Marianną z rodu [Dygów](rody/dygowie.html). Ich córka Aleksandra (1923–2019) została żoną Tadeusza Chylińskiego.
+[Królowie](rody/krolowie.html) przez trzy pokolenia trzymali się parafii Pniewo: Wielądki, Zdziebórz, Wypychy. W 1908 r. Władysław Król ożenił się z Marianną z rodu [Dygów](rody/dygowie.html). Ich córka Aleksandra (1923–2019) została żoną Tadeusza Chylińskiego. Według rodziny w połowie lat 70. oboje zamienili wieś na warszawską Białołękę.
 
 Z tej samej rodziny pochodził ksiądz Zdzisław Król. On i Aleksandra mieli wspólnego dziadka, Jana Króla ze Zdzieborza.
 

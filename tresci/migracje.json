@@ -53,6 +53,7 @@
   [52.62, 20.38, "Płońsk"]
  ],
  "miejsca": {
+  "bi": [52.3418, 20.9995, "Białołęka, ul. Ambaras"],
   "nm": [52.656, 20.628, "Nowe Miasto"],
   "wy": [52.684, 20.741, "Wyrzyki Wielkie"],
   "gl": [52.6047, 20.844, "Głodowo", "Położenie przybliżone: dzisiejsze Głodowo Wielkie, najbliższe Mieszkom."],
@@ -105,6 +106,11 @@
      "miejsce": "pu",
      "kiedy": "1923",
      "opis": "Jan Andrzej umiera w szpitalu."
+    },
+    {
+     "miejsce": "bi",
+     "kiedy": "ok. połowy lat 70. XX w.",
+     "opis": "Tadeusz i Aleksandra przeprowadzają się do Warszawy. Zabierają matkę Tadeusza, Ksawerę, która tu umiera."
     }
    ],
    "gniazdo": {

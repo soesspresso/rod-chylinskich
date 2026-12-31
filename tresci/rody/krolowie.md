@@ -20,7 +20,7 @@ Władysław, syn Jana i Małgorzaty, urodził się około 1883 r. w Zdzieborzu. 
 
 Zamieszkali w Wypychach. Znamy lata urodzenia sześciorga dzieci: Bolesława Stanisława (1909), Czesława Wacława (1910), Kazimierza (1912), Antoniny (1914), Józefa (1916) i Aleksandry (1923). W drzewie jest jeszcze siedmioro innych, bez dat.
 
-Aleksandra urodziła się 28 czerwca 1923 r. Została żoną Tadeusza Chylińskiego. Zmarła 21 czerwca 2019 r. w Nowych Pieścirogach, tydzień przed 96. urodzinami.
+Aleksandra urodziła się 28 czerwca 1923 r. Została żoną Tadeusza Chylińskiego. Według rodziny mniej więcej w połowie lat 70. przeprowadzili się razem do Warszawy, na Białołękę. Zmarła 21 czerwca 2019 r. w Nowych Pieścirogach, tydzień przed 96. urodzinami.
 
 ## Ksiądz Zdzisław Król
 

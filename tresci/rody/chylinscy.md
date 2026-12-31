@@ -48,7 +48,15 @@ Chrzestną Heleny, Wacława i Apolonii była Klementyna Chmielewska. Możliwe, �
 
 ## Tadeusz
 
-Tadeusz, przedostatnie dziecko, stracił ojca w wieku czterech lat. Ożenił się z Aleksandrą Król z Wypych. Rodzina zapamiętała go jako „z Winnicy koło Pułtuska”, bo tam była parafia. Zmarł w 2007 r., a Aleksandra w 2019 r.
+Tadeusz, przedostatnie dziecko, stracił ojca w wieku czterech lat. Ożenił się z Aleksandrą Król z Wypych. Rodzina zapamiętała go jako „z Winnicy koło Pułtuska”, bo tam była parafia.
+
+Mniej więcej w połowie lat 70., jak wspomina rodzina, Tadeusz i Aleksandra zostawili wieś i przenieśli się do Warszawy, na ulicę Ambaras na Białołęce. Ich syn Jan, urodzony w 1958 r., chodził wtedy do szkoły średniej w Zegrzu.
+
+Tadeusz zabrał ze sobą matkę. Ksawera, która w 1923 r. została sama z dziećmi, na starość zamieszkała u syna i zmarła w domu na Ambaras. Urodziła się około 1882 r., więc jeśli przeprowadzka rzeczywiście przypadła na połowę lat 70., miała już ponad 90 lat.
+
+Córce Elżbiecie Tadeusz dał posag. Kupiła za niego z mężem, Stefanem Zawadzkim, ziemię w Nowych Pieścirogach koło Nasielska.
+
+Tadeusz zmarł 18 kwietnia 2007 r. Aleksandra przeżyła go o dwanaście lat i zmarła w 2019 r. w Nowych Pieścirogach.
 
 ## Które Nowe Miasto?
 
@@ -79,8 +87,10 @@ Każdy spadek dzielono między synów, więc działki malały z pokolenia na pok
 | 1917 | Umiera Teofil |
 | 1919 | Rodzi się Tadeusz, trzy tygodnie później umiera babcia Katarzyna |
 | 1923 | Jan Andrzej umiera w szpitalu w Pułtusku |
+| ok. połowy lat 70. | Tadeusz z Aleksandrą i matką przenosi się na Białołękę w Warszawie |
 | 2007 | Umiera Tadeusz |
 | 2013 | Umiera Apolonia |
+| 2019 | Umiera Aleksandra |
 
 ## Skąd to wiemy
 
@@ -91,9 +101,11 @@ Każdy spadek dzielono między synów, więc działki malały z pokolenia na pok
 | Gzy, ślub 10/1905 | z indeksu, skanu nie ma w internecie |
 | Winnica, urodzenia 65/1908, 95/1910, 91/1911, 3/1913, 81/1914, 105/1915, 31/1917, 45/1919, 101/1920 | odczytane |
 | Winnica, zgony 22/1917, 48/1919, 35/1923 | odczytane |
+| Przeprowadzka do Warszawy, śmierć Ksawery, posag | relacja rodzinna z 2026 r., bez dokumentu |
 
 ## Czego jeszcze szukamy
 
+- Dokładnego roku przeprowadzki na Ambaras i daty śmierci Ksawery. Może ktoś z rodziny pamięta albo ma zdjęcie nagrobka?
 - Chrztu Aleksandra Teofila z lat 1843–1844 i śladu jego rodziców.
 - Dokumentu, który łączyłby nas z Chylinami albo temu zaprzeczył.
 - Miejsca urodzenia Katarzyny: akt ślubu podaje Głodowo, akt zgonu Wyrzyki.
