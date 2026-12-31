@@ -58,7 +58,7 @@ test('wyjątki działają w trybie jawnym, także dla osoby zmarłej', () => {
 });
 test('skaner naprawdę wykrywa podłożony przeciek', () => {
   const w = zbuduj(ust('ukryj')), z = t => szukajPrzeciekow(w.szuk, 'x', t).length;
-  for (const t of ['spotkanie u Zyndramira Chylińskiego', 'Kanarkowskiej Telimence', 'Chyliński, Zyndramir', 'ur. 12.05.1960', '1960-05-12', 'w Kanarkowo Tajne, Polska', 'KANAREKUID0007', 'pisz na zyndramir@kanarek.example']) assert.ok(z(t) > 0, t);
+  for (const t of ['spotkanie u Zyndramira Chylińskiego', 'Kanarkowskiej Telimence', '1 NAME Zyndramir Adam /Chyliński/', 'Zyndramir Adam Chyliński', 'Chyliński, Zyndramir', 'ur. 12.05.1960', '1960-05-12', 'w Kanarkowo Tajne, Polska', 'KANAREKUID0007', 'pisz na zyndramir@kanarek.example']) assert.ok(z(t) > 0, t);
   assert.equal(z('Testomir Chyliński zmarł 28 lutego 1916'), 0);
 });
 test('wariant publiczny jest poprawnym GEDCOM i ma spójne powiązania', () => {

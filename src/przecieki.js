@@ -16,7 +16,7 @@ export function przygotujSzukanie(model, tryby) {
       if (jawnePary.has(klucz(p))) { imiennicy.add(o.id); continue; }
       const i = rdzenie(p[0]).join('|'), s = p[1].split(/[\s-]+/).flatMap(rdzenie).join('|');
       if (!i || !s) continue;
-      const kon = '[a-z]{0,4}', sep = '[^a-z0-9]{1,6}(?:[a-z]+\\.? ){0,2}';
+      const kon = '[a-z]{0,4}', sep = '[^a-z0-9]{1,6}(?:[a-z]+\\.? /?){0,2}';
       cele.push({ id: o.id, co: 'imię i nazwisko', re: new RegExp(`(?<![a-z])(?:(?:${i})${kon}${sep}(?:${s})${kon}|(?:${s})${kon}${sep}(?:${i})${kon})(?![a-z])`) });
     }
     for (const d of datyDoSzukania(o)) if (!jawneDaty.has(d)) cele.push({ id: o.id, co: 'dokładna data', t: d });
