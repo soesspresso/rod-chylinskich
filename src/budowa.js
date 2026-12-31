@@ -106,14 +106,14 @@ export function budujStrone(tekstPubliczny, ustawienia, cel) {
   // Znacznik wersji w adresach plików: po aktualizacji przeglądarka nie użyje starej kopii z pamięci.
   const wersja = () => { const h = crypto.createHash('sha256'); for (const k of ['css', 'js', 'dane']) for (const f of fs.readdirSync(path.join(cel, k)).sort()) h.update(fs.readFileSync(path.join(cel, k, f))); return h.digest('hex').slice(0, 8); };
   let wer = '';
-  const strona = (plik, tytul, tresc, { js: skrypty = [], klasa = '', opis = '', dzial = plik, szukajka = false } = {}) => {
+  const strona = (plik, tytul, tresc, { js: skrypty = [], klasa = '', opis = '', dzial = plik, szukajka = false, osm = false } = {}) => {
     const b = plik.includes('/') ? '../' : '', nav = [['index.html', 'Rody'], ['skad-przyszlismy.html', 'Opowieść'], ['drzewo.html', 'Drzewo'], ['osoby.html', 'Osoby'], ['mapa.html', 'Mapa']];
     if (szukajka) skrypty = [...new Set([...DANE, ...skrypty])];
     const html = `<!DOCTYPE html>
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
-${seo ? '' : '<meta name="robots" content="noindex, nofollow">\n'}<meta name="referrer" content="no-referrer">${opis ? `<meta name="description" content="${e(opis)}">` : ''}
-<title>${e(tytul)}</title><link rel="icon" href="${b}css/znak.svg" type="image/svg+xml"><link rel="stylesheet" href="${b}css/strona.css?v=${wer}"></head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:${osm ? ' https://tile.openstreetmap.org' : ''}; connect-src 'none'; base-uri 'none'; form-action 'none'">
+${seo ? '' : '<meta name="robots" content="noindex, nofollow">\n'}<meta name="referrer" content="${osm ? 'strict-origin-when-cross-origin' : 'no-referrer'}">${opis ? `<meta name="description" content="${e(opis)}">` : ''}
+<title>${e(tytul)}</title><link rel="icon" href="${b}css/znak.svg" type="image/svg+xml">${osm ? `<link rel="stylesheet" href="${b}css/leaflet.css?v=${wer}">` : ''}<link rel="stylesheet" href="${b}css/strona.css?v=${wer}"></head>
 <body class="${klasa}" data-baza="${b}"><a class="skok" href="#tresc">Przejdź do treści</a>
 ${fikcja ? '<p class="fikcja" role="note">Wersja pokazowa: wszystkie osoby w drzewie są zmyślone.</p>\n' : ''}<nav class="menu" aria-label="Główne"><a class="marka" href="${b}index.html">Nasze rody</a>${szukajka ? '<div class="szukaj w-menu" data-szukaj><label class="ukryj-wzrok" for="qm">Znajdź osobę</label><input id="qm" type="search" autocomplete="off" placeholder="Znajdź osobę"></div>' : ''}<div class="dzialy">${nav.map(([h, n]) => `<a href="${b}${h}"${h === dzial ? ` aria-current="${h === plik ? 'page' : 'true'}"` : ''}>${n}</a>`).join('')}</div></nav>
 <main id="tresc">${tresc}</main>
@@ -163,7 +163,7 @@ ${wstep ? `<section class="pas pole"><div class="in proza">${markdown(wstep)}</d
 <aside>${sp.length ? `<h2>Połączone rody</h2><ul class="lista">${sp.map(x => `<li><a href="${x.slug}.html">${e(x.nazwa)}</a><br><span>${e(x.opis)}</span></li>`).join('')}</ul>` : ''}${t.includes('\n## ') || t.startsWith('## ') ? `<h2>W tej historii</h2><ul class="lista">${spis(t)}</ul>` : ''}</aside></div></section>
 ${maMape(r) ? `<section class="pas pole" id="wedrowka"><div class="in"><h2>Wędrówka rodu</h2><div data-mapa="${r.slug}"></div><p><a href="../mapa.html#${r.slug}">Porównaj z innymi rodami na dużej mapie</a></p></div></section>` : ''}
 <section class="pas" id="osoby"><div class="in"><h2>Osoby w drzewie</h2>${l.length ? `<ul class="lista szeroka">${l.map(i => `<li><a href="../osoba.html#${i}">${e(nazwa(i))}</a> <span>${e(O[i].l || (O[i].u ? 'bez szczegółów' : ''))}</span></li>`).join('')}</ul>` : '<p>W drzewie nie ma jeszcze osób o tym nazwisku.</p>'}</div></section>
-<nav class="pas pole sasiedzi" aria-label="Inne rody"><div class="in"><a href="${pop.slug}.html"><small>Poprzedni ród</small>${e(pop.nazwa)}</a><a href="${nas.slug}.html"><small>Następny ród</small>${e(nas.nazwa)}</a></div></nav>`, { opis: `${r.nazwa}: historia rodu i lista osób.`, dzial: 'index.html', szukajka: true, js: maMape(r) ? ['dane/migracje.js', 'js/mapa.js'] : [] });
+<nav class="pas pole sasiedzi" aria-label="Inne rody"><div class="in"><a href="${pop.slug}.html"><small>Poprzedni ród</small>${e(pop.nazwa)}</a><a href="${nas.slug}.html"><small>Następny ród</small>${e(nas.nazwa)}</a></div></nav>`, { opis: `${r.nazwa}: historia rodu i lista osób.`, dzial: 'index.html', szukajka: true, js: maMape(r) ? ['dane/migracje.js', 'js/leaflet.js', 'js/mapa.js'] : [], osm: maMape(r) });
   }
 
   // Wydruki: osobne strony złożone jak dokument A4; przeglądarka zapisuje je jako PDF.
@@ -215,7 +215,7 @@ ${l.length ? `<section data-czesc="osoby"><${h}>Osoby</${h}><table><thead><tr><t
   strona('osoby.html', 'Osoby. Nasze rody', `<header class="pas az glowa"><div class="in"><h1>Wszystkie osoby</h1><div class="szukaj"><label for="filtr">Nazwisko, imię, miejscowość lub rok</label><input id="filtr" type="search" autocomplete="off"></div>
 <div class="filtry"><label>Ród <select id="rod"><option value="">wszystkie</option>${rody.map(r => `<option value="${r.slug}">${e(r.nazwa)}</option>`).join('')}</select></label></div></div></header>
 <section class="pas"><div class="in"><p id="ile" aria-live="polite"></p><ul class="lista szeroka" id="wyniki"></ul><button id="wiecej" class="guzik ciemny" hidden>Pokaż następne</button></div></section>`, { js: [...DANE, 'js/osoby.js'] });
-  strona('mapa.html', 'Mapa wędrówek. Nasze rody', `<section class="pas az mapa"><div class="in"><h1>Jak rodziny wędrowały</h1><div id="mapa"><p>Mapa czeka na dane o miejscach. Dodaj je w pliku tresci/migracje.json.</p></div></div></section>`, { js: ['dane/migracje.js', 'js/mapa.js'], szukajka: true });
+  strona('mapa.html', 'Mapa wędrówek. Nasze rody', `<section class="pas az mapa"><div class="in"><h1>Jak rodziny wędrowały</h1><div id="mapa"><p>Mapa czeka na dane o miejscach. Dodaj je w pliku tresci/migracje.json.</p></div></div></section>`, { js: ['dane/migracje.js', 'js/leaflet.js', 'js/mapa.js'], szukajka: true, osm: true });
   strona('edytor.html', 'Edytor. Nasze rody', czytaj('strona/edytor.html'), { js: ['js/edytor.js'], klasa: 'str-edytor' });
   strona('404.html', 'Nie ma takiej strony', '<div class="pas"><div class="in"><h1>Nie ma takiej strony</h1><p>Wróć do <a href="index.html">listy rodów</a>.</p></div></div>');
 

@@ -83,10 +83,15 @@ test('strony nie da się zbudować z pełnego pliku ani z pliku w innym trybie',
   assert.throws(() => sprawdzPubliczny(T, ust('jawnie')), /wariant publiczny/);
   const p = publicznyWariant(parsuj(T), ust('jawnie'), 2026).tekst; assert.throws(() => sprawdzPubliczny(p, ust('ukryj')), /trybie/); assert.throws(() => sprawdzPubliczny(p, ust('jawnie', ['I9'])), /Wyjątek I9/);
 });
-test('strona nie korzysta z zewnętrznych usług i używa ścieżek względnych', () => {
+test('strona nie korzysta z zewnętrznych usług poza podkładem mapy i używa ścieżek względnych', () => {
   const w = zbuduj(ust('jawnie'));
   for (const [f, t] of Object.entries(w.pliki)) if (/\.(html|css)$/.test(f)) { assert.doesNotMatch(t, /src="(?:https?:)?\/\/|<link[^>]*href="(?:https?:)?\/\//, f); assert.doesNotMatch(t, /(?:src|href)="\//, f); assert.doesNotMatch(t, /@import|url\(/, f); }
   for (const [f, t] of Object.entries(w.pliki)) if (/\.js$/.test(f)) assert.doesNotMatch(t, /\bfetch\(|XMLHttpRequest|sendBeacon|WebSocket|localStorage/, f);
+  // jedyny dozwolony obcy adres w regule CSP: kafle OpenStreetMap, i to tylko na stronach z mapą
+  for (const [f, t] of Object.entries(w.pliki)) if (/\.html$/.test(f)) {
+    const csp = t.match(/Content-Security-Policy" content="([^"]*)"/)[1], obce = csp.match(/https?:[^\s;]+/g) || [], mapa = t.includes('js/leaflet.js');
+    assert.deepEqual(obce, mapa ? ['https://tile.openstreetmap.org'] : [], f); assert.equal(t.includes('content="no-referrer"'), !mapa, f); if (/^(druk\/|osob|drzewo|index|edytor)/.test(f)) assert.ok(!mapa, f);
+  }
   assert.doesNotMatch(w.pliki['sitemap.xml'], /osoba/);
 });
 test('workflow działa tylko ręcznie, a .gitignore chroni pełny plik', () => {

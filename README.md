@@ -93,7 +93,7 @@ Praktyczny wniosek: wybierz jedno miejsce, w którym wprowadzasz zmiany. Jeśli 
 
 ## Teksty i mapa
 
-Teksty rodów są w `tresci/rody/`, po jednym pliku na ród. `## ` zaczyna nagłówek, `- ` listę, `> ` uwagę. Lista rodów i przypisane nazwiska są w `tresci/rody.json`, a miejsca na mapie w `tresci/migracje.json`. Po zmianie uruchom `node skrypty/wczytaj.mjs`.
+Teksty rodów są w `tresci/rody/`, po jednym pliku na ród. `## ` zaczyna nagłówek, `- ` listę, `> ` uwagę. Lista rodów i przypisane nazwiska są w `tresci/rody.json`, a miejsca na mapie w `tresci/migracje.json` (szerokość, długość, nazwa i ewentualna uwaga o położeniu). Po zmianie uruchom `node skrypty/wczytaj.mjs`.
 
 ## Testy
 
@@ -102,3 +102,5 @@ Teksty rodów są w `tresci/rody/`, po jednym pliku na ród. `## ` zaczyna nagł
 ## Wydruki
 
 Każdy ród ma stronę `druk/<ród>.html` z przyciskiem „Drukuj lub zapisz PDF”. Powstaje automatycznie przy budowaniu, z tekstów w `tresci/rody/`, mapy i drzewa. Całość jest w `druk/wszystkie-rody.html`.
+
+Mapa na stronach działa na bibliotece Leaflet 1.9.4 (kopia w `strona/js/leaflet.js`, licencja BSD-2 obok) i podkładzie OpenStreetMap, który przeglądarka czytelnika pobiera z `tile.openstreetmap.org`. Podpisu „© autorzy OpenStreetMap” nie wolno usuwać ([zasady](https://operations.osmfoundation.org/policies/tiles/)). Strony z mapą wysyłają adres witryny (Referer), bo wymagają tego te zasady. Wydruki mają rysunek schematyczny i niczego z zewnątrz nie pobierają.
