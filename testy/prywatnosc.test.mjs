@@ -85,7 +85,7 @@ test('strony nie da się zbudować z pełnego pliku ani z pliku w innym trybie',
 });
 test('strona nie korzysta z zewnętrznych usług i używa ścieżek względnych', () => {
   const w = zbuduj(ust('jawnie'));
-  for (const [f, t] of Object.entries(w.pliki)) if (/\.(html|css)$/.test(f)) { assert.doesNotMatch(t, /(?:src|href)="(?:https?:)?\/\//, f); assert.doesNotMatch(t, /(?:src|href)="\//, f); assert.doesNotMatch(t, /@import|url\(/, f); }
+  for (const [f, t] of Object.entries(w.pliki)) if (/\.(html|css)$/.test(f)) { assert.doesNotMatch(t, /src="(?:https?:)?\/\/|<link[^>]*href="(?:https?:)?\/\//, f); assert.doesNotMatch(t, /(?:src|href)="\//, f); assert.doesNotMatch(t, /@import|url\(/, f); }
   for (const [f, t] of Object.entries(w.pliki)) if (/\.js$/.test(f)) assert.doesNotMatch(t, /\bfetch\(|XMLHttpRequest|sendBeacon|WebSocket|localStorage/, f);
   assert.doesNotMatch(w.pliki['sitemap.xml'], /osoba/);
 });

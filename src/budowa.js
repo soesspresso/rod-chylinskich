@@ -19,6 +19,10 @@ export function markdown(t) {
   const w = s => e(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\[([^\]]+)\]\((https?:[^)\s]+|[\w./#-]+)\)/g, '<a href="$2">$1</a>');
   return t.replace(/\r/g, '').split(/\n{2,}/).map(b => b.trim()).filter(Boolean).map(b => {
     const h = /^(#{2,3}) (.*)$/.exec(b); if (h) return `<h${h[1].length} id="${kotwica(h[2])}">${w(h[2])}</h${h[1].length}>`;
+    if (/^\|.*\|$/m.test(b) && /^\|[-| :]+\|$/m.test(b)) {
+      const [gl, , ...w2] = b.split('\n').map(l => l.replace(/^\||\|$/g, '').split('|').map(k => w(k.trim())));
+      return `<div class="tabela"><table><thead><tr>${gl.map(k => `<th>${k}</th>`).join('')}</tr></thead><tbody>${w2.map(r => `<tr>${r.map(k => `<td>${k}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    }
     if (/^- /.test(b)) return '<ul>' + b.split(/\n(?=- )/).map(l => `<li>${w(l.slice(2).replace(/\n/g, ' '))}</li>`).join('') + '</ul>';
     if (/^> /.test(b)) return `<p class="uwaga">${w(b.replace(/^> ?/gm, '').replace(/\n/g, ' '))}</p>`;
     return `<p>${w(b.replace(/\n/g, ' '))}</p>`;

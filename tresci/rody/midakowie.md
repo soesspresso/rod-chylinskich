@@ -1,15 +1,60 @@
 ## Nazwisko w księgach od XVIII wieku
 
-Indeksy parafii Wawrzyszew zapisują urodzenia Midaków od 1779 r. Od 1821 r. nazwisko występuje w Wólce Węglowej, a później także w Burakowie, Młocinach, na Bródnie i w Białołęce.
+Indeksy parafii Wawrzyszew zapisują Midaków od 1779 r. Urodziły się wtedy Katarzyna, córka Pawła i Barbary, oraz Krystyna, córka Walentego i Magdaleny. W następnych latach pojawiają się rodziny Kazimierza, Macieja i Bartłomieja. Córki wychodziły za Głoskowskich, Augustyniaków, Cuprzaków i Owczarków.
+
+Od 1821 r. nazwisko występuje w Wólce Węglowej, a później także w Burakowie, Młocinach, na Bródnie i w Białołęce. Dla całej Warszawy indeks ma kilkaset wpisów.
 
 ## Władysław i Regina
 
-Władysław Midak urodził się 7 lipca 1928 r. w Warszawie. Muzeum Powstania Warszawskiego zapisuje go jako żołnierza Armii Krajowej w Grupie „Kampinos”, syna Franciszka i Kunegundy. Jego żona Regina z domu Horoś zmarła w lutym 2022 r. Oboje spoczywają na Cmentarzu Wawrzyszewskim.
+Władysław Midak urodził się 7 lipca 1928 r. w Warszawie. Był synem Franciszka i Kunegundy. Muzeum Powstania Warszawskiego zapisuje go jako żołnierza Armii Krajowej w Grupie „Kampinos”. Latem 1944 r. miał szesnaście lat.
 
-> Władysława nie połączyliśmy jeszcze aktami ze starszymi rodzinami Midaków z Wawrzyszewa.
+Ożenił się z Reginą z domu Horoś. W tym samym roku 1944 straciła w Truskawiu ojca i brata. Zmarła 24 lutego 2022 r., mając 92 lata. Oboje spoczywają na Cmentarzu Wawrzyszewskim.
 
-## Kajszczakowie z Gaci
+> Władysława nie połączyliśmy jeszcze aktami ze starszymi rodzinami Midaków z Wawrzyszewa. Brakuje jego aktu urodzenia i ślubu rodziców.
 
-Paweł Kajszczak i Florentyna Kordek, oboje urodzeni w Gaci w latach 60. XIX w., pobrali się w 1889 r. w Babicach. W 1900 r. urodziła im się córka Kunegunda. Matka Władysława Midaka też miała na imię Kunegunda.
+## Jeszcze jeden powstaniec
 
-> Czy to ta sama osoba, nie wiadomo. Brakuje aktu, który by to rozstrzygnął.
+W zbiorach tego samego muzeum jest Tadeusz Bociański „Bomba” (1925–2004), syn Bronisława i Stanisławy z Midaków, żołnierz Praskiego Batalionu Saperów. Nie wiemy, jak blisko był spokrewniony.
+
+## Kajszczakowie i Kordkowie z Gaci
+
+29 stycznia 1889 r. w Babicach pobrali się Paweł Kajszczak i Florentyna Ludwika Kordek. On miał 24 lata i był synem Józefa i Katarzyny z Sucharskich. Ona miała 20 lat i była córką Wincentego i Franciszki ze Smolińskich. Oboje urodzili się w Gaci: Paweł 25 czerwca 1865 r., Florentyna 4 sierpnia 1867 r. Gać to dzisiejsze Radiowo.
+
+Latem 1900 r. urodziła im się córka Kunegunda. Rodzina pamięta Kunegundę z Kajszczaków pochowaną na Wawrzyszewie, a matka Władysława Midaka też miała na imię Kunegunda.
+
+> Czy to ta sama osoba, nie wiadomo. Dopóki nie znajdziemy aktu, traktujemy to jako trop, nie fakt.
+
+## „Oni władali tą ziemią”
+
+Rodzina pamięta, że na Wawrzyszewie leży wielu Midaków i Horosiów i że to oni władali kiedyś tą ziemią. Wieś miała w różnych czasach innych właścicieli, między innymi warszawskie zakonnice. Chodzi więc zapewne o gospodarstwa, które chłopi dostali na własność po 1864 r. albo uprawiali od pokoleń.
+
+## Tło: wsie, do których przyszło miasto
+
+Wawrzyszew, Wólka Węglowa i Gać leżały na północ od dawnej Warszawy, w okolicach dzisiejszych Bielan i Młocin. Bliskość stolicy sprawiała, że część mieszkańców pracowała poza gospodarstwem. Wawrzyszew wszedł w granice miasta 14 maja 1951 r.
+
+## Kronika rodu
+
+| Rok | Wydarzenie |
+|---|---|
+| 1779 | Pierwsze znane zapisy nazwiska w Wawrzyszewie |
+| 1821 | Midakowie w Wólce Węglowej |
+| 1889 | Ślub Pawła Kajszczaka z Florentyną Kordek |
+| 1900 | Rodzi się Kunegunda Kajszczak |
+| 1928 | Rodzi się Władysław |
+| 1944 | Władysław w Grupie „Kampinos” |
+| 2022 | Umiera Regina |
+
+## Skąd to wiemy
+
+| Dokument | Pewność |
+|---|---|
+| Babice, ślub 8/1889 | odczytany |
+| Babice, urodzenia 78/1865, 103/1867, 177/1900 | odczytane |
+| Biogramy Władysława Midaka i Tadeusza Bociańskiego | Muzeum Powstania Warszawskiego |
+| Midakowie w Wawrzyszewie od 1779 r. | z indeksu |
+
+## Czego jeszcze szukamy
+
+- Aktu urodzenia Władysława z 1928 r. Trzeba zamówić odpis.
+- Ślubu Franciszka i Kunegundy. Nie ma go w Wawrzyszewie w 1918 i w latach 1923–1928, więc zapewne pobrali się w Babicach lub gdzie indziej między 1919 a 1922 r.
+- Wspomnień o tym, jak Władysław trafił do AK i jak poznał Reginę.
