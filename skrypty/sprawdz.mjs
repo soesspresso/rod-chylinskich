@@ -22,7 +22,8 @@ try {
     const m = zbudujModel(parsuj(dekoduj(fs.readFileSync(pelny)))), { tryby } = ustalTryby(m, ust), s = przygotujSzukanie(m, tryby);
     const pliki = [...sledzone.filter(f => fs.existsSync(P(f))), ...(fs.existsSync(P('_site')) ? plikiW(P('_site')).map(f => '_site/' + f) : [])];
     for (const f of pliki) for (const x of szukajPrzeciekow(s, f, f + '\n' + fs.readFileSync(P(f), 'utf8'))) bl.push(`${x.plik}: ${x.id}, ${x.co}`);
-    for (const x of hist ? szukajPrzeciekow(s, 'historia git', hist) : []) bl.push(`historia git: ${x.id}, ${x.co}`);
+    // wiersze zapisu zmian rozdzielone, żeby nie łączyć imienia z jednego z nazwiskiem z drugiego
+    for (const x of hist ? szukajPrzeciekow(s, 'historia git', hist.replace(/\n/g, '\n########## ')) : []) bl.push(`historia git: ${x.id}, ${x.co}`);
     console.log(`Sprawdzono plików: ${pliki.length}${hist ? ' oraz historię git' : ''}, wzorców: ${s.cele.length}.`);
   } else console.log('Brak pełnego pliku w katalogu prywatne: sprawdzono tylko rodzaj plików i oznaczenia wariantu publicznego.');
   if (bl.length) throw new Error('\n' + [...new Set(bl)].slice(0, 40).join('\n'));
