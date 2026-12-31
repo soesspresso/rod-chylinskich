@@ -4,7 +4,7 @@ import { zbudujModel, ustalZyjacych, norm, kid } from './model.js';
 import { parsujDate, dataPl } from './daty.js';
 
 export const TRYBY = ['jawnie', 'bez-szczegolow', 'ukryj'];
-const ZNANE = ['trybZyjacych', 'ukryjNiepelnoletnich', 'wyjatki', 'publikujDaneKontaktowe', 'publikujOdnosnikiDoZdjec', 'indeksowanieWWyszukiwarkach', 'osobaStartowa', 'adres'];
+const ZNANE = ['trybZyjacych', 'ukryjNiepelnoletnich', 'wyjatki', 'publikujDaneKontaktowe', 'publikujPrzyczynyZgonu', 'publikujOdnosnikiDoZdjec', 'indeksowanieWWyszukiwarkach', 'osobaStartowa', 'adres'];
 
 // Literówka w ustawieniach ma zatrzymać pracę, a nie po cichu ujawnić dane.
 export function sprawdzUstawienia(u) {
@@ -74,7 +74,7 @@ export function publicznyWariant(dok, ustawienia, rok = new Date().getFullYear()
   const { tryby, zyjacy } = ustalTryby(model, ustawienia, rok);
   const ograniczone = [...tryby].filter(([, t]) => t !== 'jawnie').map(([id]) => model.osoby.get(id));
   const ukryty = id => tryby.get(id) !== 'jawnie';
-  const usuniete = { kontakt: 0, zdjecia: 0, teksty: [], zrodlaObce: 0 };
+  const usuniete = { kontakt: 0, zdjecia: 0, teksty: [], zrodlaObce: 0, przyczyny: 0 };
 
   // Tekst wolny odrzucamy w całości, jeśli wspomina osobę ograniczoną (imię w dowolnej odmianie, data, _UID).
   const imiona = wzor(ograniczone.flatMap(o => o.nazwy.flatMap(n => [...n.imiona.split(/[\s-]+/), ...n.przydomek.split(/\s+/)])).flatMap(rdzenie));
@@ -95,6 +95,8 @@ export function publicznyWariant(dok, ustawienia, rok = new Date().getFullYear()
   // Kopia pola z filtrem; null = pole odrzucone
   const kopia = (w, gdzie, zywy) => {
     if (w.tag === 'OBJE' && !ustawienia.publikujOdnosnikiDoZdjec) { usuniete.zdjecia++; return null; }
+    // Przyczyna zgonu to wrażliwa informacja rodzinna: zostaje tylko w pliku prywatnym.
+    if (w.tag === 'CAUS' && ustawienia.publikujPrzyczynyZgonu !== true) { usuniete.przyczyny++; return null; }
     if (w.tag === 'PERSONALPHOTO' || w.tag === 'SUBM' || w.tag === 'ANCI' || w.tag === 'DESI') return null;
     if ((POLA_KONTAKTOWE.has(w.tag) || (w.tag === 'ADDR' && zywy)) && !ustawienia.publikujDaneKontaktowe) { usuniete.kontakt++; return null; }
     let t;
@@ -105,6 +107,7 @@ export function publicznyWariant(dok, ustawienia, rok = new Date().getFullYear()
       t = null;
     } else {
       t = tekst(w);
+      if (w.tag === 'NOTE' || w.tag === 'TEXT') t = bezHtml(t);
       if ((!POLA_STRUKTURY.has(w.tag) || (w.tag === 'DATE' && t.includes('('))) && zdradza(t)) { usuniete.teksty.push(`${gdzie}, pole ${w.tag}`); return null; }
       if (!ustawienia.publikujDaneKontaktowe && !POLA_STRUKTURY.has(w.tag) && KONTAKT.test(t)) { usuniete.kontakt++; t = t.replace(new RegExp(KONTAKT, 'g'), '[dane kontaktowe usunięte]'); }
     }
@@ -136,7 +139,7 @@ export function publicznyWariant(dok, ustawienia, rok = new Date().getFullYear()
       rekordy.push(wezel(0, 'SOUR', '', [wezel(1, 'TITL', 'Drzewo innego użytkownika MyHeritage (dane właściciela pominięte)')], r.xref));
     } else {
       const zywy = r.tag === 'INDI' ? zyjacy.has(id) : r.tag === 'FAM' && [...dzieci(r, 'HUSB'), ...dzieci(r, 'WIFE')].some(c => zyjacy.has(kid(c.value)));
-      const n = r.tag === 'NOTE' ? wezelTekstowy(0, 'NOTE', kontaktPrecz(tekst(r)), r.xref) : wezel(0, r.tag, r.value, [], r.xref);
+      const n = r.tag === 'NOTE' ? wezelTekstowy(0, 'NOTE', kontaktPrecz(bezHtml(tekst(r))), r.xref) : wezel(0, r.tag, r.value, [], r.xref);
       for (const c of r.children) if (!KON.has(c.tag)) { const k = kopia(c, `${r.tag} ${id}`, zywy); if (k) n.children.push(k); }
       rekordy.push(n);
     }
@@ -161,9 +164,17 @@ export function publicznyWariant(dok, ustawienia, rok = new Date().getFullYear()
   return { tekst: zapisz(nowy), tryby, zyjacy, usuniete, model };
 }
 
+// MyHeritage zapisuje notatki jako HTML (<p>, &oacute;). Na stronie ma być zwykły tekst.
+const ENCJE = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', oacute: 'ó', Oacute: 'Ó', ndash: '–', mdash: '—', bdquo: '„', rdquo: '”', ldquo: '“', rsquo: '’', lsquo: '‘', hellip: '…' };
+export function bezHtml(t) {
+  if (!/<\/?[a-z][^>]*>|&(?:#\d+|#x[\da-f]+|\w+);/i.test(t)) return t;
+  return t.replace(/<br\s*\/?>|<\/p>\s*<p[^>]*>/gi, '\n').replace(/<\/?(?:p|b|i|u|em|strong|span|div|a|ul|ol|li|font|h\d)(?:\s[^>]*)?>/gi, '')
+    .replace(/&(#x[\da-f]+|#\d+|\w+);/gi, (c, k) => (k[0] === '#' ? String.fromCodePoint(/^#x/i.test(k) ? parseInt(k.slice(2), 16) : +k.slice(1)) : ENCJE[k] ?? c)).trim();
+}
+
 function obceDrzewo(r) {
-  if (/smart/i.test(wartosc(r, '_TYPE'))) return true;
-  return /family tree:\s*\d|family site:/i.test([tekst(dziecko(r, 'TEXT')), tekst(dziecko(r, 'PUBL'))].join('\n'));
+  if (/smart|discovery/i.test(wartosc(r, '_TYPE'))) return true;
+  return /family tree:\s*\d|family site:|witryna rodo?wa:|witryna rodzinna:|drzewo genealogiczne:\s*\d/i.test([tekst(dziecko(r, 'TEXT')), tekst(dziecko(r, 'PUBL'))].join('\n'));
 }
 
 // Kontrola pliku publicznego przed budowaniem (także w GitHub Actions, gdzie pełnego pliku nie ma).

@@ -53,7 +53,7 @@ try {
   console.log(`\nTryb dla osób żyjących: ${ust.trybZyjacych}\n${opisZyjacych(wynik.zyjacy)}`);
   const bezWieku = ust.ukryjNiepelnoletnich ? [...tryby].filter(([id, t]) => t === 'bez-szczegolow' || t === 'jawnie').map(([id]) => id).filter(id => zyjacy.has(id) && !wyj.has(id) && wiekOsoby(model.osoby.get(id), new Date().getFullYear()) === 'nieznany') : [];
   if (bezWieku.length) console.log(`Uwaga: możliwie żyjący bez daty urodzenia (${bezWieku.length}). Skrypt nie wie, czy to dzieci; dzieci dopisz do wyjątków:\n` + bezWieku.map(id => `  ${id}: ${pelneImie(model.osoby.get(id))}`).join('\n'));
-  console.log(`Pominięto w wersji publicznej: dane kontaktowe ${usuniete.kontakt}, odnośniki do zdjęć ${usuniete.zdjecia}, cudze drzewa Smart Match ${usuniete.zrodlaObce}, teksty wspominające osoby ograniczone ${usuniete.teksty.length}.`);
+  console.log(`Pominięto w wersji publicznej: przyczyny zgonu ${usuniete.przyczyny}, dane kontaktowe ${usuniete.kontakt}, odnośniki do zdjęć ${usuniete.zdjecia}, cudze drzewa Smart Match ${usuniete.zrodlaObce}, teksty wspominające osoby ograniczone ${usuniete.teksty.length}.`);
   if (usuniete.teksty.length) fs.writeFileSync(P('prywatne/pominiete-teksty.txt'), usuniete.teksty.join('\n') + '\n');
   if (szuk.imiennicy.size) console.log(`Uwaga: osoby ukryte, które mają imiennika wśród osób jawnych: ${[...szuk.imiennicy].join(', ')}. Dla nich automat nie sprawdzi imienia i nazwiska, obejrzyj stronę samodzielnie.`);
   console.log(`Kontrola przecieków: ${szuk.cele.length ? `sprawdzono ${szuk.cele.length} wzorców, nic nie znaleziono` : 'tryb jawny i brak wyjątków, nie ma czego szukać'}.`);

@@ -52,7 +52,7 @@ Pojedyncze osoby można potraktować inaczej, podając ich identyfikator z drzew
 
 Nie wpisuj tu nazwisk, bo ten plik trafia do repozytorium. Po każdej zmianie ustawień uruchom ponownie `node skrypty/wczytaj.mjs`. Identyfikatory mogą się zmienić po nowym eksporcie, dlatego skrypt wypisuje nazwiska wyjątków i zatrzymuje się, gdy pod numerem jest ktoś inny.
 
-W każdym trybie pomijane są: e-maile, telefony, adresy osób żyjących, odnośniki do zdjęć oraz nazwiska właścicieli cudzych drzew z dopasowań Smart Match. Dane kontaktowe i odnośniki do zdjęć można włączyć ustawieniami `publikujDaneKontaktowe` i `publikujOdnosnikiDoZdjec`.
+W każdym trybie pomijane są: przyczyny zgonu, e-maile, telefony, adresy osób żyjących, odnośniki do zdjęć oraz nazwiska właścicieli cudzych drzew z dopasowań Smart Match. Dane kontaktowe i odnośniki do zdjęć można włączyć ustawieniami `publikujDaneKontaktowe` i `publikujOdnosnikiDoZdjec`.
 
 **Historia zostaje.** Git pamięta każdą zapisaną wersję. Jeśli ktoś poprosi o ukrycie po upublicznieniu repozytorium, zmiana ustawień usunie go ze strony, ale stary zapis nadal będzie w historii. Dlatego wyjątki najlepiej ustalić, zanim prawdziwe drzewo trafi do repozytorium. Wyczyszczenie historii oznacza w praktyce założenie repozytorium od nowa.
 

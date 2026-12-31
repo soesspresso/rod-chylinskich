@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { parsuj, zapisz, dekoduj } from '../src/gedcom.js';
 import { zbudujModel, norm } from '../src/model.js';
-import { publicznyWariant, sprawdzPubliczny, sprawdzUstawienia, rdzenie } from '../src/prywatnosc.js';
+import { publicznyWariant, sprawdzPubliczny, sprawdzUstawienia, rdzenie, bezHtml } from '../src/prywatnosc.js';
 import { przygotujSzukanie, szukajPrzeciekow } from '../src/przecieki.js';
 import { sprawdzSpojnosc } from '../src/spojnosc.js';
 import { budujStrone, plikiW, KAT } from '../src/budowa.js';
@@ -63,6 +63,11 @@ test('skaner naprawdę wykrywa podłożony przeciek', () => {
 });
 test('wariant publiczny jest poprawnym GEDCOM i ma spójne powiązania', () => {
   for (const t of ['jawnie', 'bez-szczegolow', 'ukryj']) { const { tekst } = publicznyWariant(parsuj(T), ust(t), 2026), d = parsuj(tekst); assert.equal(zapisz(d), tekst); assert.match(tekst, /2 DATE @#DJULIAN@ 5 JAN 1944/); assert.deepEqual(sprawdzSpojnosc(d, 2026).filter(w => w.poziom === 'blad'), []); assert.equal(zbudujModel(d).osoby.size, 15); }
+});
+test('polski eksport MyHeritage: bez przyczyn zgonu i właściciela cudzego drzewa, notatki bez HTML', () => {
+  const g = ['0 HEAD', '1 GEDC', '2 VERS 5.5.1', '1 CHAR UTF-8', '0 @I1@ INDI', '1 NAME Atrapa /Testowa/', '1 DEAT Y', '2 DATE 1950', '2 CAUS KANAREKCAUS', '1 NOTE <p>w W&oacute;lce</p><p>drugi</p>', '1 SOUR @S1@', '0 @S1@ SOUR', '1 AUTH Obca Kanarkowa', '1 TITL Rodzina Obcych', '1 TEXT <p>Witryna rodowa: X</p>Drzewo genealogiczne: 123-4', '1 _TYPE Discovery', '1 _MEDI 123-4', '0 TRLR', ''].join('\n');
+  const { tekst } = publicznyWariant(parsuj(g), ust('jawnie'), 2026);
+  assert.doesNotMatch(tekst, /KANAREKCAUS|Obca|Obcych|123-4|<p>|oacute/); assert.match(tekst, /w Wólce\r\n2 CONT drugi/); assert.equal(bezHtml('a < b & c'), 'a < b & c');
 });
 test('odmiana imion', () => {
   for (const [a, b] of [['Jadwiga', 'jadwidze'], ['Marek', 'marka'], ['Robert', 'robercie'], ['Anna', 'annie'], ['Paweł', 'pawła'], ['Dorota', 'dorocie']]) assert.ok(rdzenie(a).some(r => norm(b).startsWith(r)), a);

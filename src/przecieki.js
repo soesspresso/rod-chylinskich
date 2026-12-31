@@ -7,7 +7,7 @@ export function przygotujSzukanie(model, tryby) {
   const jawni = [...model.osoby.values()].filter(o => tryby.get(o.id) === 'jawnie'), ogr = [...model.osoby.values()].filter(o => tryby.get(o.id) !== 'jawnie');
   const pary = o => o.nazwy.flatMap(n => n.imiona.split(/\s+/).filter(Boolean).flatMap(i => [n.nazwisko, ...n.poMezu].filter(Boolean).map(s => [i, s])));
   const klucz = ([i, s]) => rdzenie(i)[0] + '|' + rdzenie(s)[0];
-  const jawnePary = new Set(jawni.flatMap(pary).map(klucz)), jawneDaty = new Set(jawni.flatMap(datyDoSzukania));
+  const jawnePary = new Set([...model.osoby.values()].filter(o => tryby.get(o.id) !== 'ukryj').flatMap(pary).map(klucz)), jawneDaty = new Set(jawni.flatMap(datyDoSzukania));
   const teksty = o => [...o.notatki, ...o.zdarzenia.flatMap(e => [...e.notatki, e.miejsce, e.wartosc])].map(t => norm(t).replace(/\s+/g, ' ').trim()).filter(t => t.length >= 8).map(t => t.slice(0, 60));
   const jawneTeksty = jawni.flatMap(teksty).join('\n') + '\n' + [...model.rodziny.values()].flatMap(f => [f.maz, f.zona].flat().every(i => tryby.get(i) === 'jawnie') ? f.zdarzenia.map(e => norm(e.miejsce)) : []).join('\n');
   const cele = [], imiennicy = new Set();
