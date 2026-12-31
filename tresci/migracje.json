@@ -1,13 +1,514 @@
 {
- "uwaga": "Mapa schematyczna, położenie wsi przybliżone. Linia przerywana prowadzi od gniazda rodu, którego związku z naszą linią nie udowodniono.",
+ "uwaga": "Mapa schematyczna: rzeki i położenie wsi są przybliżone. Linia przerywana prowadzi od gniazda rodu, którego związku z naszą linią nie udowodniono.",
+ "rzeki": [
+  [
+   "Wisła",
+   [
+    [
+     51.42,
+     21.95
+    ],
+    [
+     51.56,
+     21.8
+    ],
+    [
+     51.75,
+     21.5
+    ],
+    [
+     51.9,
+     21.28
+    ],
+    [
+     52.05,
+     21.2
+    ],
+    [
+     52.17,
+     21.13
+    ],
+    [
+     52.25,
+     21.03
+    ],
+    [
+     52.36,
+     20.9
+    ],
+    [
+     52.43,
+     20.68
+    ],
+    [
+     52.38,
+     20.25
+    ],
+    [
+     52.54,
+     19.69
+    ],
+    [
+     52.65,
+     19.05
+    ]
+   ]
+  ],
+  [
+   "Narew",
+   [
+    [
+     53.08,
+     21.57
+    ],
+    [
+     52.98,
+     21.5
+    ],
+    [
+     52.89,
+     21.38
+    ],
+    [
+     52.76,
+     21.2
+    ],
+    [
+     52.7,
+     21.09
+    ],
+    [
+     52.6,
+     21.07
+    ],
+    [
+     52.51,
+     21.06
+    ],
+    [
+     52.46,
+     20.85
+    ],
+    [
+     52.43,
+     20.68
+    ]
+   ]
+  ],
+  [
+   "Bug",
+   [
+    [
+     52.68,
+     22.1
+    ],
+    [
+     52.68,
+     21.85
+    ],
+    [
+     52.59,
+     21.46
+    ],
+    [
+     52.55,
+     21.25
+    ],
+    [
+     52.51,
+     21.06
+    ]
+   ]
+  ]
+ ],
+ "miasta": [
+  [
+   52.24,
+   21.01,
+   "Warszawa"
+  ],
+  [
+   52.7,
+   21.09,
+   "Pułtusk"
+  ],
+  [
+   52.59,
+   21.46,
+   "Wyszków"
+  ],
+  [
+   52.23,
+   19.36,
+   "Kutno"
+  ],
+  [
+   51.93,
+   22.38,
+   "Łuków"
+  ],
+  [
+   52.86,
+   21.1,
+   "Maków Maz."
+  ],
+  [
+   52.62,
+   20.38,
+   "Płońsk"
+  ]
+ ],
  "miejsca": {
-  "nm":[52.65,20.63,"Nowe Miasto"],"wy":[52.69,20.80,"Wyrzyki Wielkie"],"gl":[52.62,20.84,"Głodowo"],"mp":[52.62,20.98,"Mieszki Przybyły"],"pc":[52.66,21.00,"Poniaty Cibory"],
-  "gz":[52.75,20.93,"Gzy"],"pu":[52.70,21.08,"Pułtusk"],"pn":[52.58,21.13,"Pniewo"],"wp":[52.57,21.04,"Wypychy"],"ob":[52.72,21.24,"Obryte"],"ch":[52.88,21.13,"Chyliny"],"ro":[52.98,20.82,"Romany"],"wo":[52.63,21.56,"Wólka Wojciechówek"]
+  "nm": [
+   52.656,
+   20.628,
+   "Nowe Miasto"
+  ],
+  "wy": [
+   52.684,
+   20.741,
+   "Wyrzyki Wielkie"
+  ],
+  "gl": [
+   52.66,
+   20.8,
+   "Głodowo"
+  ],
+  "mp": [
+   52.604,
+   20.957,
+   "Mieszki Przybyły"
+  ],
+  "pc": [
+   52.616,
+   20.881,
+   "Poniaty Cibory"
+  ],
+  "pu": [
+   52.7,
+   21.09,
+   "Pułtusk"
+  ],
+  "ch": [
+   52.842,
+   21.143,
+   "Chyliny"
+  ],
+  "ro": [
+   52.98,
+   20.82,
+   "Romany"
+  ],
+  "wi": [
+   52.63,
+   21.22,
+   "Wielądki"
+  ],
+  "zd": [
+   52.594,
+   21.285,
+   "Zdziebórz"
+  ],
+  "wp": [
+   52.619,
+   21.292,
+   "Wypychy"
+  ],
+  "ob": [
+   52.717,
+   21.25,
+   "Obryte"
+  ],
+  "wg": [
+   52.689,
+   21.232,
+   "Wielgolas"
+  ],
+  "po": [
+   52.698,
+   21.424,
+   "Porządzie"
+  ],
+  "wl": [
+   52.761,
+   21.396,
+   "Wólka Lubielska"
+  ],
+  "wo": [
+   52.785,
+   21.391,
+   "Wólka Wojciechówek"
+  ],
+  "ze": [
+   52.009,
+   21.896,
+   "Żebraczka"
+  ],
+  "pt": [
+   51.904,
+   21.22,
+   "Potycz"
+  ],
+  "pi": [
+   51.822,
+   21.193,
+   "Piaseczno pod Warką"
+  ],
+  "sk": [
+   52.09,
+   21.08,
+   "Skolimów"
+  ],
+  "mo": [
+   52.2,
+   21.02,
+   "Mokotów"
+  ],
+  "wa": [
+   52.245,
+   21.0,
+   "Warszawa"
+  ],
+  "wn": [
+   52.226,
+   19.189,
+   "Wola Nowska"
+  ],
+  "wz": [
+   52.283,
+   20.94,
+   "Wawrzyszew"
+  ],
+  "ww": [
+   52.301,
+   20.894,
+   "Wólka Węglowa"
+  ],
+  "ga": [
+   52.284,
+   20.87,
+   "Gać (Radiowo)"
+  ],
+  "tr": [
+   52.304,
+   20.776,
+   "Truskaw"
+  ]
  },
  "rody": [
-  {"nazwa":"Chylińscy","kolor":"#ffb020","kroki":[{"miejsce":"nm","kiedy":"ok. 1844","opis":"Rodzi się Aleksander Teofil. Które to Nowe Miasto, nie wiemy na pewno."},{"miejsce":"wy","kiedy":"1874–1877","opis":"Tu rodzą się jego dzieci, Klementyna i Jan Andrzej."},{"miejsce":"pc","kiedy":"do 1923","opis":"Rodzina gospodaruje w parafii Winnica. W 1919 r. rodzi się tu Tadeusz."},{"miejsce":"pu","kiedy":"1923","opis":"Jan Andrzej umiera w szpitalu w Pułtusku."}],"gniazdo":{"miejsce":"ch","kiedy":"XVII–XVIII w.","opis":"Gniazdo Chylińskich herbu Jastrzębiec. Związek z naszą linią nieudowodniony."}},
-  {"nazwa":"Romanowie","kolor":"#ff8a8a","kroki":[{"miejsce":"mp","kiedy":"1809","opis":"Rodzi się Rajmund."},{"miejsce":"gl","kiedy":"1832–1842","opis":"Rodzina siedzi na części szlacheckiej."},{"miejsce":"wy","kiedy":"od 1832","opis":"Rajmund żeni się z Jadwigą Wyrzykowską."}],"gniazdo":{"miejsce":"ro","kiedy":"od 1422","opis":"Gniazdo Romanów herbu Ślepowron. Związek prawdopodobny, nieudowodniony."}},
-  {"nazwa":"Królowie i Dygowie","kolor":"#c9a0ff","kroki":[{"miejsce":"ob","kiedy":"1853","opis":"Ślub Macieja Dygi z Małgorzatą Borkowską."},{"miejsce":"pn","kiedy":"1834–1908","opis":"Kolejne śluby Królów i Dygów w parafii Pniewo."},{"miejsce":"wp","kiedy":"od 1908","opis":"Władysław i Marianna zakładają dom. W 1923 r. rodzi się Aleksandra."}]},
-  {"nazwa":"Mrozowie","kolor":"#5fd3ff","kroki":[{"miejsce":"wo","kiedy":"XX w.","opis":"Tu mieszkają Czesław i Jadwiga."}]}
+  {
+   "nazwa": "Chylińscy",
+   "kolor": "#ffb020",
+   "kroki": [
+    {
+     "miejsce": "nm",
+     "kiedy": "ok. 1844",
+     "opis": "Rodzi się Aleksander Teofil. Które to Nowe Miasto, nie wiemy na pewno."
+    },
+    {
+     "miejsce": "wy",
+     "kiedy": "1874–1877",
+     "opis": "Tu rodzą się jego dzieci, Klementyna i Jan Andrzej."
+    },
+    {
+     "miejsce": "pc",
+     "kiedy": "do 1923",
+     "opis": "Rodzina gospodaruje w parafii Winnica. W 1919 r. rodzi się tu Tadeusz."
+    },
+    {
+     "miejsce": "pu",
+     "kiedy": "1923",
+     "opis": "Jan Andrzej umiera w szpitalu."
+    }
+   ],
+   "gniazdo": {
+    "miejsce": "ch",
+    "kiedy": "XVII–XVIII w.",
+    "opis": "Gniazdo Chylińskich herbu Jastrzębiec. Związek z naszą linią nieudowodniony."
+   }
+  },
+  {
+   "nazwa": "Romanowie",
+   "kolor": "#ff8a8a",
+   "kroki": [
+    {
+     "miejsce": "mp",
+     "kiedy": "1809",
+     "opis": "Rodzi się Rajmund."
+    },
+    {
+     "miejsce": "gl",
+     "kiedy": "do 1842",
+     "opis": "Umiera tu Marianna z Mieszkowskich, najstarsza osoba w drzewie."
+    },
+    {
+     "miejsce": "wy",
+     "kiedy": "od 1832",
+     "opis": "Stąd pochodzi żona Rajmunda, Jadwiga Wyrzykowska."
+    }
+   ],
+   "gniazdo": {
+    "miejsce": "ro",
+    "kiedy": "od 1422",
+    "opis": "Gniazdo Romanów herbu Ślepowron. Związek prawdopodobny, nieudowodniony."
+   }
+  },
+  {
+   "nazwa": "Królowie",
+   "kolor": "#c9a0ff",
+   "kroki": [
+    {
+     "miejsce": "wi",
+     "kiedy": "ok. 1856–1876",
+     "opis": "Rodzi się Jan, syn Józefa. Józef jest tu rolnikiem."
+    },
+    {
+     "miejsce": "zd",
+     "kiedy": "ok. 1883–1929",
+     "opis": "Dom Jana. Tu rodzi się Władysław."
+    },
+    {
+     "miejsce": "wp",
+     "kiedy": "od 1908",
+     "opis": "Władysław i Marianna z Dygów zakładają dom. W 1923 r. rodzi się Aleksandra."
+    }
+   ]
+  },
+  {
+   "nazwa": "Dygowie",
+   "kolor": "#f59ad5",
+   "kroki": [
+    {
+     "miejsce": "ob",
+     "kiedy": "1853",
+     "opis": "Ślub Macieja Dygi z Małgorzatą Borkowską."
+    },
+    {
+     "miejsce": "wg",
+     "kiedy": "ok. 1889",
+     "opis": "Rodzi się Marianna."
+    },
+    {
+     "miejsce": "wp",
+     "kiedy": "od 1908",
+     "opis": "Marianna wychodzi za Władysława Króla."
+    }
+   ]
+  },
+  {
+   "nazwa": "Mrozowie",
+   "kolor": "#5fd3ff",
+   "kroki": [
+    {
+     "miejsce": "po",
+     "kiedy": "1854",
+     "opis": "Rodzi się Walenty, syn Józefa i Marianny."
+    },
+    {
+     "miejsce": "wl",
+     "kiedy": "od ok. 1880",
+     "opis": "Walenty osiada tu z ojcem. W 1922 r. rodzi się Czesław, a rok później Jadwiga Szulejewska."
+    },
+    {
+     "miejsce": "wo",
+     "kiedy": "XX w.",
+     "opis": "Dom Czesława i Jadwigi."
+    }
+   ]
+  },
+  {
+   "nazwa": "Gajewscy",
+   "kolor": "#8be08b",
+   "kroki": [
+    {
+     "miejsce": "ze",
+     "kiedy": "1818–1856",
+     "opis": "Jan Gajowniczek gospodaruje pod Łukowem. W 1835 r. rodzi się Feliks."
+    },
+    {
+     "miejsce": "pt",
+     "kiedy": "1861",
+     "opis": "Feliks jest lokajem, potem kamerdynerem."
+    },
+    {
+     "miejsce": "pi",
+     "kiedy": "1870",
+     "opis": "Dzierżawi wyszynk."
+    },
+    {
+     "miejsce": "sk",
+     "kiedy": "1877",
+     "opis": "Jest szynkarzem. Rodzi się Aleksander Gabriel."
+    },
+    {
+     "miejsce": "pt",
+     "kiedy": "1879–1882",
+     "opis": "Wraca do służby i tu umiera."
+    },
+    {
+     "miejsce": "mo",
+     "kiedy": "ok. 1901–1903",
+     "opis": "Synowie, stolarze, mieszkają pod miastem."
+    },
+    {
+     "miejsce": "wa",
+     "kiedy": "XX w.",
+     "opis": "Nowolipie, Smocza, Nowomiejska. W 1944 r. Aleksander Wiktor walczy w Powstaniu."
+    }
+   ]
+  },
+  {
+   "nazwa": "Wasiakowie",
+   "kolor": "#ffe66b",
+   "kroki": [
+    {
+     "miejsce": "wn",
+     "kiedy": "ok. 1857",
+     "opis": "Rodzi się Adam."
+    },
+    {
+     "miejsce": "wa",
+     "kiedy": "od 1884",
+     "opis": "Adam bierze ślub i zostaje w mieście. Rodzina mieszka przy Chmielnej."
+    }
+   ]
+  },
+  {
+   "nazwa": "Midakowie",
+   "kolor": "#ff9f6b",
+   "kroki": [
+    {
+     "miejsce": "wz",
+     "kiedy": "od 1779",
+     "opis": "Najstarsze zapisy nazwiska w parafii."
+    },
+    {
+     "miejsce": "ww",
+     "kiedy": "od 1821",
+     "opis": "Midakowie pojawiają się w Wólce, później także w Burakowie i Młocinach. Władysława, urodzonego w 1928 r. w Warszawie, nie połączyliśmy z nimi jeszcze aktami."
+    }
+   ]
+  },
+  {
+   "nazwa": "Horosiowie",
+   "kolor": "#7be0d0",
+   "kroki": [
+    {
+     "miejsce": "ww",
+     "kiedy": "od lat 30. XIX w.",
+     "opis": "Dom Grzegorza i Marianny, potem ich syna Michała."
+    },
+    {
+     "miejsce": "ga",
+     "kiedy": "1925",
+     "opis": "Bronisław, robotnik z Gaci, żeni się z Michaliną Glinką."
+    },
+    {
+     "miejsce": "tr",
+     "kiedy": "6 sierpnia 1944",
+     "opis": "Giną Bronisław i jego syn Serafin."
+    }
+   ]
+  }
  ]
 }

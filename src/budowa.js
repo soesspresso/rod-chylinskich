@@ -92,7 +92,7 @@ export function budujStrone(tekstPubliczny, ustawienia, cel) {
   const mig = jesli('tresci/migracje.json');
   const seo = ustawienia.indeksowanieWWyszukiwarkach;
   const strona = (plik, tytul, tresc, { js: skrypty = [], klasa = '', opis = '' } = {}) => {
-    const b = plik.includes('/') ? '../' : '', nav = [['index.html', 'Rody'], ['drzewo.html', 'Drzewo'], ['osoby.html', 'Osoby'], ['mapa.html', 'Mapa'], ['edytor.html', 'Edytor']];
+    const b = plik.includes('/') ? '../' : '', nav = [['index.html', 'Rody'], ['skad-przyszlismy.html', 'Skąd przyszliśmy'], ['drzewo.html', 'Drzewo'], ['osoby.html', 'Osoby'], ['mapa.html', 'Mapa'], ['edytor.html', 'Edytor']];
     const html = `<!DOCTYPE html>
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
@@ -119,14 +119,19 @@ ${skrypty.map(s => `<script src="${b}${s}"></script>`).join('\n')}</body></html>
 
   const glowne = rody.filter(r => r.glowny), bok = rody.filter(r => !r.glowny);
   const kafel = r => { const l = czl[r.slug], od = lat(l); return `<li><a href="rody/${r.slug}.html"><b>${e(r.nazwa)}</b><span>${e(r.opis)}</span><small>${l.length ? osob(l.length) + (od ? `, najstarszy zapis ${od} r.` : '') : 'jeszcze bez osób w drzewie'}</small></a></li>`; };
-  const wstep = jesli('tresci/wstep.md');
+  const wstep = jesli('tresci/wstep.md'), opowiesc = jesli('tresci/skad-przyszlismy.md');
   strona('index.html', 'Nasze rody', `
 <header class="pas az glowa"><div class="in"><h1>Chylińscy, Królowie, Mrozowie, Gajewscy i Midakowie</h1>
 <p>Rody, z których wyrosła nasza rodzina. W drzewie jest ${osob(ids.length)}.</p>${szukaj}
-<p><a class="guzik" href="drzewo.html">Otwórz drzewo</a></p></div></header>
+<p><a class="guzik" href="drzewo.html">Otwórz drzewo</a> ${opowiesc ? '<a class="guzik obrys" href="skad-przyszlismy.html">Skąd przyszliśmy</a>' : ''}</p></div></header>
 <section class="pas"><div class="in"><h2>Rody</h2><ul class="rody">${glowne.map(kafel).join('')}</ul>
 <h3>Rodziny spokrewnione</h3><ul class="rody male">${bok.map(kafel).join('')}</ul></div></section>
 ${wstep ? `<section class="pas pole"><div class="in proza">${markdown(wstep)}</div></section>` : ''}`, { js: DANE, opis: 'Strona rodowa z interaktywnym drzewem genealogicznym.' });
+
+  strona('skad-przyszlismy.html', 'Skąd przyszliśmy. Nasze rody', `
+<header class="pas az glowa"><div class="in"><h1>Skąd przyszliśmy</h1><p>Opowieść o Chylińskich, Królach, Mrozach, Gajewskich i Midakach</p>
+<p><a class="guzik" href="mapa.html">Zobacz mapę wędrówek</a></p></div></header>
+<section class="pas"><div class="in proza opowiesc">${opowiesc ? markdown(opowiesc) : '<p>Tekst jest w przygotowaniu.</p>'}</div></section>`, { opis: 'Skąd pochodzą nasze rody i dlaczego się przenosiły.' });
 
   for (const r of rody) {
     const l = czl[r.slug].sort((a, b) => (O[a].r ?? 9999) - (O[b].r ?? 9999) || O[a].i.localeCompare(O[b].i, 'pl')), t = jesli(`tresci/rody/${r.slug}.md`);
@@ -158,7 +163,7 @@ ${sp.length ? `<h2>Połączone rody</h2><ul class="lista">${sp.map(x => `<li><a 
 
   fs.writeFileSync(path.join(cel, 'robots.txt'), seo ? `User-agent: *\nAllow: /\nSitemap: ${ustawienia.adres}sitemap.xml\n` : 'User-agent: *\nDisallow: /\n');
   // Mapa strony wymienia tylko strony ogólne, nigdy pojedyncze osoby.
-  if (seo) fs.writeFileSync(path.join(cel, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', 'drzewo.html', 'osoby.html', 'mapa.html', ...rody.map(r => `rody/${r.slug}.html`)].map(p => `<url><loc>${e(ustawienia.adres + p)}</loc></url>`).join('')}</urlset>\n`);
+  if (seo) fs.writeFileSync(path.join(cel, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', 'skad-przyszlismy.html', 'drzewo.html', 'osoby.html', 'mapa.html', ...rody.map(r => `rody/${r.slug}.html`)].map(p => `<url><loc>${e(ustawienia.adres + p)}</loc></url>`).join('')}</urlset>\n`);
   return { osob: ids.length, rodzin: model.rodziny.size, zyjacy: podsumujZyjacych(model, zyjacy), fikcja };
 }
 
