@@ -1,0 +1,283 @@
+﻿0 HEAD
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG Polish
+1 SOUR MYHERITAGE
+2 NAME MyHeritage Family Tree Builder
+2 VERS 5.5.1
+2 _RTLSAVE RTL
+2 CORP MyHeritage.com
+1 DEST MYHERITAGE
+1 DATE 01 JAN 2020
+2 _TIMEZONE 1
+1 FILE Plik testowy: wszystkie osoby zmyślone
+1 _PROJECT_GUID 00000000TESTPROJEKTKANAREK
+1 _EXPORTED_FROM_SITE_ID 000000001
+1 _RODY_FIKCYJNE Y
+0 @I1@ INDI
+1 _UPD 1 JAN 2020 12:00:00 GMT +0100
+1 NAME Testomir /Chyliński/
+2 GIVN Testomir
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 _UID AAAA0001
+2 RIN MH:IF1
+2 DATE ABT 1846
+2 PLAC Zmyślonka, Polska
+1 DEAT
+2 DATE 28 FEB 1916
+2 PLAC Atrapowo, Polska
+2 AGE 72
+2 CAUS starość
+2 SOUR @S1@
+3 PAGE Zgon 9/1916
+3 QUAY 3
+3 DATA
+4 DATE 1 MAR 1916
+4 TEXT Odpis testowy aktu
+1 OCCU rolnik
+2 DATE FROM 1874 TO 1916
+1 NOTE @N1@
+1 RIN MH:I1
+1 _UID 00000000000000000000000000000001
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Próbomira /Roman/
+2 GIVN Próbomira
+2 SURN Roman
+2 _MARNM Chylińska
+1 NAME Probomira /Romanówna/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE BET 1848 AND 1849
+1 DEAT
+2 DATE BEF 1919
+1 BURI
+2 DATE 15 MAY 1918
+2 PLAC Atrapowo, Polska
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Fikcjan /Chyliński/
+2 GIVN Fikcjan
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 DATE 2 NOV 1878
+2 PLAC Zmyślonka, Polska
+2 SOUR @S1@
+3 PAGE Urodzenie 55/1878, https://example.org/akt/55
+3 QUAY 2
+1 DEAT
+2 DATE AUG 1924
+1 OBJE
+2 FORM jpg
+2 FILE https://example.org/zdjecie-testowe.jpg
+2 _FILESIZE 12345
+2 _PRIM Y
+2 _PHOTO_RIN MH:P1
+1 NOTE Notatka z długim tekstem, który program podzielił w połowie wyr
+2 CONC azu, a potem
+2 CONT przeniósł do nowej linii. Adres testowy: test@@example.org.
+2 CONT 
+2 CONT Koniec.
+1 FAMC @F1@
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Wzorsława /Król/
+2 GIVN Wzorsława
+2 SURN Król
+2 _MARNM Chylińska
+1 SEX F
+1 FAMS @F2@
+0 @I5@ INDI
+1 NAME Makietosław /Chyliński/
+2 GIVN Makietosław
+2 SURN Chyliński
+2 NICK Makieta
+1 SEX M
+1 BIRT
+2 DATE 3 FEB 1905
+2 PLAC Atrapowo, Polska
+1 RESI
+2 DATE FROM 1930
+2 PLAC Przykładów, Polska
+1 EVEN
+2 TYPE Służba wojskowa
+2 DATE 1926
+1 NOTE Gospodarstwo oddał Zyndramirowi w 1985 roku.
+1 NOTE Był sołtysem Atrapowa.
+1 SOUR @S3@
+2 PAGE Drzewo testowe
+1 _ULUBIONY_KOLOR zielony
+2 _ODCIEN butelkowy
+1 FAMC @F2@
+1 FAMS @F3@
+0 @I6@ INDI
+1 NAME Symulina /Mróz/
+2 GIVN Symulina
+2 SURN Mróz
+2 _MARNM Chylińska
+2 _MARNM Gajewska
+1 SEX F
+1 BIRT
+2 DATE 4 MAR 1925
+2 PLAC Wymyślin, Polska
+1 DEAT Y
+1 FAMC @F5@
+1 FAMS @F6@
+1 FAMS @F3@
+0 @I7@ INDI
+1 NAME Zyndramir /Chyliński/
+2 GIVN Zyndramir
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 DATE 12 MAY 1960
+2 PLAC Kanarkowo Tajne, Polska
+2 SOUR @S2@
+3 PAGE Akt kanarkowy 77/1960
+1 RESI
+2 ADDR ul. Kanarkowa 7
+3 CITY Kanarkowo Tajne
+2 EMAIL zyndramir@@kanarek.example
+2 PHON 600 700 800
+1 OCCU kanarkotreser
+1 NOTE Notatka kanarkowa o osobie żyjącej.
+1 _UID KANAREKUID0007
+1 FAMC @F3@
+1 FAMS @F4@
+0 @I8@ INDI
+1 NAME Telimenka /Kanarkowska/
+2 GIVN Telimenka
+2 SURN Kanarkowska
+2 _MARNM Chylińska
+1 SEX F
+1 BIRT
+2 DATE 3 AUG 1962
+2 PLAC Kanarkowo Tajne, Polska
+1 FAMS @F4@
+0 @I9@ INDI
+1 NAME Bogumysł /Chyliński/
+2 GIVN Bogumysł
+2 SURN Chyliński
+1 SEX M
+1 BIRT
+2 DATE 7 SEP 2015
+2 PLAC Kanarkowo Tajne, Polska
+1 FAMC @F4@
+0 @I10@ INDI
+1 NAME Niewiadomir /Bezdatny/
+1 SEX M
+0 @I11@ INDI
+1 NAME Pozorant /Gajewski/
+2 GIVN Pozorant
+2 SURN Gajewski
+1 SEX M
+1 BIRT
+2 DATE 1920
+1 DEAT
+2 DATE @#DJULIAN@ 5 JAN 1944
+1 FAMS @F6@
+0 @I12@ INDI
+1 NAME Dubler /Gajewski/
+2 GIVN Dubler
+2 SURN Gajewski
+1 SEX M
+1 BIRT
+2 DATE 9 OCT 1943
+1 DEAT
+2 DATE 2001
+2 NOTE (data z pamięci)
+1 FAMC @F6@
+1 FAMC @F3@
+2 PEDI adopted
+0 @I13@ INDI
+1 NAME Szkicomir /Mróz/
+2 GIVN Szkicomir
+2 SURN Mróz
+1 SEX M
+1 BIRT
+2 DATE AFT 1890
+1 DEAT
+2 DATE INT 1950 (według rodziny)
+1 FAMS @F5@
+0 @I14@ INDI
+1 NAME Regulina /Szulejewska/
+2 GIVN Regulina
+2 SURN Szulejewska
+1 SEX F
+1 BIRT
+2 DATE 1899
+1 FAMS @F5@
+0 @I15@ INDI
+1 NAME Prototyp /Midak/
+2 GIVN Prototyp
+2 SURN Midak
+1 SEX M
+1 BIRT
+2 DATE 1888
+1 DEAT
+2 DATE 1961
+0 @F1@ FAM
+1 _UPD 1 JAN 2020 12:00:00 GMT +0100
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 MARR
+2 DATE 11 JUL 1872
+2 PLAC Atrapowo, Polska
+2 _UID AAAAF001
+1 RIN MH:F1
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 CHIL @I5@
+0 @F3@ FAM
+1 HUSB @I5@
+1 WIFE @I6@
+1 CHIL @I7@
+1 CHIL @I12@
+2 _FREL Adopted
+1 MARR
+2 DATE 1950
+0 @F4@ FAM
+1 HUSB @I7@
+1 WIFE @I8@
+1 CHIL @I9@
+1 MARR
+2 DATE 15 JUN 1985
+2 PLAC Kanarkowo Weselne, Polska
+0 @F5@ FAM
+1 HUSB @I13@
+1 WIFE @I14@
+1 CHIL @I6@
+0 @F6@ FAM
+1 HUSB @I11@
+1 WIFE @I6@
+1 CHIL @I12@
+1 MARR
+2 DATE 1942
+1 DIV N
+0 @S1@ SOUR
+1 TITL Księga testowa parafii Atrapowo
+1 AUTH Archiwum Testowe
+1 PUBL Wydanie fikcyjne
+1 _TYPE document
+0 @S2@ SOUR
+1 TITL Kanarkowa księga urodzeń 1960
+0 @S3@ SOUR
+1 TITL Kanarek Obcy Web Site
+1 AUTH Właściciel Obcegodrzewa
+1 TEXT MyHeritage.com family tree Family site: Kanarek Obcy Family tree: 123-1
+1 _TYPE smartmatching
+0 @N1@ NOTE Notatka jako osobny rekord.
+1 CONT Druga linia ze znakami żółć i & < >.
+0 @A1@ _ALBUM
+1 TITL Album testowy
+0  _PUBLISH
+1 _USTAWIENIE test
+0 TRLR

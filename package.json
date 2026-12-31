@@ -1,0 +1,15 @@
+{
+  "name": "rod-chylinskich",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Strona rodowa budowana z pliku GEDCOM (MyHeritage)",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "wczytaj": "node skrypty/wczytaj.mjs",
+    "buduj": "node skrypty/buduj.mjs",
+    "sprawdz": "node skrypty/sprawdz.mjs",
+    "podglad": "node skrypty/podglad.mjs",
+    "test": "node --test testy/*.test.mjs"
+  }
+}

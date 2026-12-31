@@ -1,0 +1,34 @@
+# Publikacja strony. Uruchamia się WYŁĄCZNIE ręcznie: Actions > Publikacja strony > Run workflow.
+# Buduje tylko z dane/drzewo-publiczne.ged; pełnego pliku GEDCOM w repozytorium nie ma.
+name: Publikacja strony
+on:
+  workflow_dispatch:
+    inputs:
+      potwierdzenie:
+        description: 'Strona będzie widoczna dla wszystkich w internecie. Wpisz: PUBLIKUJ'
+        required: true
+        default: ''
+permissions:
+  contents: read
+jobs:
+  buduj:
+    if: inputs.potwierdzenie == 'PUBLIKUJ'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test testy/*.test.mjs
+      - run: node skrypty/sprawdz.mjs
+      - run: node skrypty/buduj.mjs --publikacja
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site, include-hidden-files: true }
+  publikuj:
+    needs: buduj
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.p.outputs.page_url }}' }
+    steps:
+      - id: p
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,15 @@
+# Pełne dane rodziny: NIGDY do repozytorium
+prywatne/*
+!prywatne/CZYTAJ.txt
+*.ged
+*.GED
+*.gedcom
+*.zip
+!dane/drzewo-publiczne.ged
+!testy/fikcyjne/*.ged
+# Wyniki budowania i pliki robocze
+_site/
+zrzuty/
+node_modules/
+.DS_Store
+Thumbs.db

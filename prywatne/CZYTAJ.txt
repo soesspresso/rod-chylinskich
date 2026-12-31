@@ -1,0 +1,3 @@
+Ten katalog jest pomijany przez git (poza tym plikiem).
+Tu trafia pełny plik GEDCOM, jego kopie oraz raport spójności z nazwiskami.
+Nie kopiuj stąd niczego do innych katalogów repozytorium.

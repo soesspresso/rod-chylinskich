@@ -1,0 +1,20 @@
+<header class="pas az glowa"><div class="in"><h1>Edytor drzewa</h1>
+<p>Otwórz pełny plik GEDCOM z dysku, popraw dane i pobierz nową wersję. Plik zostaje na Twoim komputerze, strona nigdzie go nie wysyła.</p>
+<div class="pasek-ed"><label class="guzik" for="plik">Otwórz plik GEDCOM</label><input id="plik" type="file" accept=".ged,.gedcom" class="ukryj-wzrok"><button id="pobierz" class="guzik obrys" disabled>Pobierz zmieniony plik</button><button id="cofnij" class="guzik obrys" disabled>Cofnij ostatnią zmianę</button></div>
+<p id="stan" role="status">Nie otwarto jeszcze pliku.</p></div></header>
+<section class="pas" id="praca" hidden><div class="in ed">
+<div><label for="edq">Znajdź osobę</label><input id="edq" type="search" autocomplete="off"><ul id="edl" class="lista"></ul><button id="nowa" class="guzik ciemny">Dodaj osobę</button></div>
+<div><form id="form" hidden><h2 id="edt"></h2>
+<div class="pola"><label>Imiona<input name="imiona"></label><label>Nazwisko rodowe<input name="nazwisko"></label><label>Nazwisko po mężu<input name="poMezu"></label>
+<label>Płeć<select name="plec"><option value="">nie podano</option><option value="M">mężczyzna</option><option value="F">kobieta</option><option value="U">nieznana</option></select></label>
+<label>Data urodzenia<input name="urData" placeholder="np. 12.05.1919 albo ok. 1844"></label><label>Miejsce urodzenia<input name="urMiejsce"></label>
+<label class="ptak"><input type="checkbox" name="zmarl"> Osoba nie żyje</label><span></span>
+<label>Data śmierci<input name="zmData"></label><label>Miejsce śmierci<input name="zmMiejsce"></label></div>
+<label>Notatka<textarea name="notatka" rows="4"></textarea></label>
+<p class="blad" id="blad" role="alert"></p><button class="guzik ciemny">Zapisz osobę</button></form>
+<div id="relacje" hidden><h2>Rodzina</h2><div id="rel"></div>
+<div class="pola"><label>Dodaj jako<select id="rrodz"><option value="rodzic">rodzica</option><option value="malzonek">małżonka</option><option value="dziecko">dziecko</option></select></label>
+<label id="rfaml" hidden>Drugi rodzic<select id="rfam"></select></label><label>Osoba<input id="rkto" list="osobyl" placeholder="wybierz z listy albo zostaw puste"></label><datalist id="osobyl"></datalist></div>
+<button id="rdodaj" class="guzik ciemny">Dodaj powiązanie</button><p class="mala">Puste pole „Osoba” otworzy formularz nowej osoby.</p></div></div>
+<div class="szeroki"><h2>Kontrola spójności</h2><button id="kontrola" class="guzik ciemny">Sprawdź drzewo</button><div id="wynk"></div></div>
+</div></section>

@@ -1,0 +1,13 @@
+[
+ {"slug":"chylinscy","nazwa":"Chylińscy","glowny":true,"opis":"Drobna szlachta zagrodowa północnego Mazowsza","nazwiska":["Chyliński"],"spokrewnione":["romanowie","krolowie"]},
+ {"slug":"krolowie","nazwa":"Królowie","glowny":true,"opis":"Trzy pokolenia w parafii Pniewo koło Pułtuska","nazwiska":["Król","Królak"],"spokrewnione":["dygowie","chylinscy"]},
+ {"slug":"mrozowie","nazwa":"Mrozowie","glowny":true,"opis":"Chłopi z okolic Wyszkowa, osiedli w Wólce Lubielskiej","nazwiska":["Mróz"],"spokrewnione":["szulejewscy"]},
+ {"slug":"gajewscy","nazwa":"Gajewscy","glowny":true,"opis":"Od wsi pod Łukowem do Warszawy","nazwiska":["Gajewski","Gajowniczek"],"spokrewnione":["wasiakowie","godlewscy"]},
+ {"slug":"midakowie","nazwa":"Midakowie","glowny":true,"opis":"Wawrzyszew, Wólka Węglowa i Gać","nazwiska":["Midak"],"spokrewnione":["horosiowie"]},
+ {"slug":"romanowie","nazwa":"Romanowie i Wyrzykowscy","glowny":false,"opis":"Szlachta cząstkowa z Głodowa i Wyrzyk Wielkich","nazwiska":["Roman","Wyrzykowski"],"spokrewnione":["chylinscy"]},
+ {"slug":"dygowie","nazwa":"Dygowie i Szczęśni","glowny":false,"opis":"Okolice Obrytego i Pniewa","nazwiska":["Dyga","Szczęsny"],"spokrewnione":["krolowie"]},
+ {"slug":"szulejewscy","nazwa":"Szulejewscy","glowny":false,"opis":"Wólka Lubielska","nazwiska":["Szulejewski"],"spokrewnione":["mrozowie"]},
+ {"slug":"wasiakowie","nazwa":"Wasiakowie","glowny":false,"opis":"Z okolic Kutna do Warszawy","nazwiska":["Wasiak"],"spokrewnione":["gajewscy"]},
+ {"slug":"godlewscy","nazwa":"Godlewscy","glowny":false,"opis":"Warszawski Czerniaków","nazwiska":["Godlewski"],"spokrewnione":["gajewscy"]},
+ {"slug":"horosiowie","nazwa":"Horosiowie","glowny":false,"opis":"Wólka Węglowa, zapisywani też jako Chorosiowie","nazwiska":["Horoś","Choroś","Horosz","Chorosz"],"spokrewnione":["midakowie"]}
+]
