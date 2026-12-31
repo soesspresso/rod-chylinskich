@@ -1,6 +1,7 @@
 // Buduje statyczną stronę wyłącznie z publicznego wariantu GEDCOM.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { wartosc } from './gedcom.js';
 import { zbudujModel, ustalZyjacych, ZDARZENIA, norm, pelneImie } from './model.js';
@@ -91,18 +92,21 @@ export function budujStrone(tekstPubliczny, ustawienia, cel) {
 
   const mig = jesli('tresci/migracje.json');
   const seo = ustawienia.indeksowanieWWyszukiwarkach;
+  // Znacznik wersji w adresach plików: po aktualizacji przeglądarka nie użyje starej kopii z pamięci.
+  const wersja = () => { const h = crypto.createHash('sha256'); for (const k of ['css', 'js', 'dane']) for (const f of fs.readdirSync(path.join(cel, k)).sort()) h.update(fs.readFileSync(path.join(cel, k, f))); return h.digest('hex').slice(0, 8); };
+  let wer = '';
   const strona = (plik, tytul, tresc, { js: skrypty = [], klasa = '', opis = '' } = {}) => {
     const b = plik.includes('/') ? '../' : '', nav = [['index.html', 'Rody'], ['skad-przyszlismy.html', 'Skąd przyszliśmy'], ['drzewo.html', 'Drzewo'], ['osoby.html', 'Osoby'], ['mapa.html', 'Mapa'], ['edytor.html', 'Edytor']];
     const html = `<!DOCTYPE html>
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 ${seo ? '' : '<meta name="robots" content="noindex, nofollow">\n'}<meta name="referrer" content="no-referrer">${opis ? `<meta name="description" content="${e(opis)}">` : ''}
-<title>${e(tytul)}</title><link rel="icon" href="${b}css/znak.svg" type="image/svg+xml"><link rel="stylesheet" href="${b}css/strona.css"></head>
+<title>${e(tytul)}</title><link rel="icon" href="${b}css/znak.svg" type="image/svg+xml"><link rel="stylesheet" href="${b}css/strona.css?v=${wer}"></head>
 <body class="${klasa}" data-baza="${b}"><a class="skok" href="#tresc">Przejdź do treści</a>
 ${fikcja ? '<p class="fikcja" role="note">Wersja pokazowa: wszystkie osoby w drzewie są zmyślone.</p>\n' : ''}<nav class="menu" aria-label="Główne"><a class="marka" href="${b}index.html">Nasze rody</a>${nav.map(([h, n]) => `<a href="${b}${h}"${h === plik ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
 <main id="tresc">${tresc}</main>
 <footer class="pas az"><div class="in"><p>Drzewo pochodzi z pliku GEDCOM zgodnego z MyHeritage. Stan z dnia ${new Date().toLocaleDateString('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' })}.</p></div></footer>
-${skrypty.map(s => `<script src="${b}${s}"></script>`).join('\n')}</body></html>\n`;
+${skrypty.map(s => `<script src="${b}${s}?v=${wer}"></script>`).join('\n')}</body></html>\n`;
     const p = path.join(cel, plik); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, html);
   };
   const DANE = ['dane/drzewo.js', 'js/wspolne.js'];
@@ -116,6 +120,7 @@ ${skrypty.map(s => `<script src="${b}${s}"></script>`).join('\n')}</body></html>
   fs.writeFileSync(path.join(cel, 'dane/drzewo.js'), `window.RODY=${js({ ...d, start, rody: Object.fromEntries(rody.map(r => [r.slug, r.nazwa])) })};\n`);
   fs.writeFileSync(path.join(cel, 'dane/migracje.js'), `window.MIGRACJE=${mig ? js(JSON.parse(mig)) : 'null'};\n`);
   fs.writeFileSync(path.join(cel, '.nojekyll'), '');
+  wer = wersja();
 
   const glowne = rody.filter(r => r.glowny), bok = rody.filter(r => !r.glowny);
   const kafel = r => { const l = czl[r.slug], od = lat(l); return `<li><a href="rody/${r.slug}.html"><b>${e(r.nazwa)}</b><span>${e(r.opis)}</span><small>${l.length ? osob(l.length) + (od ? `, najstarszy zapis ${od} r.` : '') : 'jeszcze bez osób w drzewie'}</small></a></li>`; };
