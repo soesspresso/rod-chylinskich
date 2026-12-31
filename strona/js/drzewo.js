@@ -83,7 +83,7 @@
     z = innerWidth < 700 ? .8 : 1; vx = b.width / 2 - (u.g0.x + W / 2) * z; vy = b.height * (widok === 'przodkowie' ? .78 : widok === 'potomkowie' ? .12 : .45) - H / 2 * z;
     wybierz(u.g0.k, { panelMob: false }); rysuj();
     const h = '#' + id + (widok === 'rodzina' ? '' : '/' + widok); if (historia && location.hash !== h) history.pushState(null, '', h);
-    document.title = `${imie(id)}. Drzewo`;
+    document.title = `${imie(id)}. Drzewo`; $('rod').value = R.seniorzy[O[id].g] === id ? O[id].g : '';
   }
   function zAdresu() { let [id, w] = decodeURIComponent(location.hash.slice(1)).split('/'); if (['przodkowie', 'potomkowie'].includes(w)) $('widok').value = w; else if (id) $('widok').value = 'rodzina'; ustaw(ma(O, id) ? id : R.start, false); }
 
@@ -112,6 +112,7 @@
   });
   panel.addEventListener('click', e => { const b = e.target.closest('button,a[data-os]'); if (!b) return; if (b.classList.contains('zamknij')) { panel.classList.remove('otwarty'); plotno.focus(); return; } const id = b.dataset.centrum || b.dataset.os; if (id) { e.preventDefault(); ustaw(id, true); } });
   $('plus').onclick = () => skala(z * 1.3); $('minus').onclick = () => skala(z / 1.3); $('calosc').onclick = calosc;
+  $('rod').onchange = e => { const id = R.seniorzy[e.target.value]; if (!id) return; $('widok').value = 'potomkowie'; ustaw(id, true); };
   $('widok').onchange = $('pokolenia').onchange = () => ustaw(centrum, true);
   document.querySelectorAll('[data-szukaj]').forEach(el => pole(el, id => { ustaw(id, true); plotno.focus({ preventScroll: true }); }));
   addEventListener('popstate', zAdresu); addEventListener('resize', odswiez);

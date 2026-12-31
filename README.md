@@ -98,3 +98,7 @@ Teksty rodów są w `tresci/rody/`, po jednym pliku na ród. `## ` zaczyna nagł
 ## Testy
 
 `node --test testy/*.test.mjs`
+
+## Wydruki
+
+Każdy ród ma stronę `druk/<ród>.html` z przyciskiem „Drukuj lub zapisz PDF”. Powstaje automatycznie przy budowaniu, z tekstów w `tresci/rody/`, mapy i drzewa. Całość jest w `druk/wszystkie-rody.html`.

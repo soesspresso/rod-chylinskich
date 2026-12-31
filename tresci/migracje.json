@@ -325,7 +325,8 @@
     "miejsce": "ch",
     "kiedy": "XVII–XVIII w.",
     "opis": "Gniazdo Chylińskich herbu Jastrzębiec. Związek z naszą linią nieudowodniony."
-   }
+   },
+   "slug": "chylinscy"
   },
   {
    "nazwa": "Romanowie",
@@ -351,7 +352,8 @@
     "miejsce": "ro",
     "kiedy": "od 1422",
     "opis": "Gniazdo Romanów herbu Ślepowron. Związek prawdopodobny, nieudowodniony."
-   }
+   },
+   "slug": "romanowie"
   },
   {
    "nazwa": "Królowie",
@@ -372,7 +374,8 @@
      "kiedy": "od 1908",
      "opis": "Władysław i Marianna z Dygów zakładają dom. W 1923 r. rodzi się Aleksandra."
     }
-   ]
+   ],
+   "slug": "krolowie"
   },
   {
    "nazwa": "Dygowie",
@@ -393,7 +396,8 @@
      "kiedy": "od 1908",
      "opis": "Marianna wychodzi za Władysława Króla."
     }
-   ]
+   ],
+   "slug": "dygowie"
   },
   {
    "nazwa": "Mrozowie",
@@ -414,7 +418,8 @@
      "kiedy": "XX w.",
      "opis": "Dom Czesława i Jadwigi."
     }
-   ]
+   ],
+   "slug": "mrozowie"
   },
   {
    "nazwa": "Gajewscy",
@@ -455,7 +460,8 @@
      "kiedy": "XX w.",
      "opis": "Nowolipie, Smocza, Nowomiejska. W 1944 r. Aleksander Wiktor walczy w Powstaniu."
     }
-   ]
+   ],
+   "slug": "gajewscy"
   },
   {
    "nazwa": "Wasiakowie",
@@ -471,7 +477,8 @@
      "kiedy": "od 1884",
      "opis": "Adam bierze ślub i zostaje w mieście. Rodzina mieszka przy Chmielnej."
     }
-   ]
+   ],
+   "slug": "wasiakowie"
   },
   {
    "nazwa": "Midakowie",
@@ -487,7 +494,8 @@
      "kiedy": "od 1821",
      "opis": "Midakowie pojawiają się w Wólce, później także w Burakowie i Młocinach. Władysława, urodzonego w 1928 r. w Warszawie, nie połączyliśmy z nimi jeszcze aktami."
     }
-   ]
+   ],
+   "slug": "midakowie"
   },
   {
    "nazwa": "Horosiowie",
@@ -508,7 +516,8 @@
      "kiedy": "6 sierpnia 1944",
      "opis": "Giną Bronisław i jego syn Serafin."
     }
-   ]
+   ],
+   "slug": "horosiowie"
   }
  ]
 }
