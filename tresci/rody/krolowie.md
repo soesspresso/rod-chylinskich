@@ -16,7 +16,7 @@ Z Józefą miał jeszcze co najmniej dziesięcioro dzieci: Antoninę (1890), Sta
 
 ## Władysław i Marianna w Wypychach
 
-Władysław, syn Jana i Małgorzaty, urodził się około 1883 r. w Zdzieborzu. We wrześniu 1908 r. poślubił w Pniewie Mariannę Dygę, urodzoną około 1889 r. w Wielgolesie w parafii Obryte. Do ślubu mieszkał przy ojcu.
+Władysław, syn Jana i Małgorzaty, urodził się 14 lutego 1883 r. w Zdzieborzu, w domu pod numerem pierwszym. Ojciec miał 27 lat, matka 25. Do chrztu trzymali go Teofil Skoczeń i Weronika Sobolewska. Skoczniowie weszli potem do rodziny: sześć lat później Jan, już wdowiec, ożenił się z Józefą Skoczeń. We wrześniu 1908 r. poślubił w Pniewie Mariannę Dygę, urodzoną około 1889 r. w Wielgolesie w parafii Obryte. Do ślubu mieszkał przy ojcu.
 
 Zamieszkali w Wypychach. Znamy lata urodzenia sześciorga dzieci: Bolesława Stanisława (1909), Czesława Wacława (1910), Kazimierza (1912), Antoniny (1914), Józefa (1916) i Aleksandry (1923). W drzewie jest jeszcze siedmioro innych, bez dat.
 
@@ -45,7 +45,7 @@ Ukaz z 1864 r. dał chłopom ziemię na własność. Gospodarstwa były jednak m
 | 1834 | Ślub Józefa Króla z Małgorzatą Makowską |
 | ok. 1855 | Rodzi się Jan |
 | 1876 | Ślub Jana z Małgorzatą Garnowską |
-| ok. 1883 | Rodzi się Władysław |
+| 1883 | Rodzi się Władysław |
 | 1889 | Umiera Małgorzata, Jan żeni się z Józefą Skoczeń |
 | 1907 | Rodzi się Bolesław Piotr |
 | 1908 | Ślub Władysława z Marianną Dygą |

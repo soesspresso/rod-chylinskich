@@ -191,7 +191,7 @@
 2 SURN Król
 1 SEX M
 1 BIRT
-2 DATE ABT 1883
+2 DATE 14 FEB 1883
 2 PLAC Zdziebórz, parafia Pniewo
 1 DEAT Y
 1 FAMS @F500007@
@@ -204,6 +204,9 @@
 2 EVEN Discovery
 1 RIN MH:I500017
 1 _UID 5C5746FE2540C208EED60F1C71FF3051
+1 SOUR @S500006@
+2 PAGE Urodzenia, akt 37/1883
+2 QUAY 3
 0 @I500018@ INDI
 1 _UPD 27 DEC 2026 09:30:50 GMT -0600 
 1 NAME Marianna /Dyga/
@@ -3774,4 +3777,7 @@
 0 @S500005@ SOUR
 1 TITL Parafia Pokrzywnica, księgi metrykalne
 1 PUBL Skanoteka PTG, metryki.genealodzy.pl, zespół 78
+0 @S500006@ SOUR
+1 TITL Parafia Pniewo, księgi metrykalne
+1 PUBL Skanoteka PTG, metryki.genealodzy.pl, zespół 4
 0 TRLR
