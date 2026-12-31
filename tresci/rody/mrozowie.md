@@ -1,0 +1,13 @@
+## Z Porządzia do Wólki Lubielskiej
+
+Józef Mróz poślubił Mariannę Świderek w 1851 r. w Wyszkowie. Ich syn Walenty urodził się w 1854 r. w Porządziu. W listopadzie 1880 r. poślubił w Lubielu Mariannę Postek z Ciółkowa, córkę Józefa Postka i Jadwigi z Wróblów. Walenty zmarł w 1900 r.
+
+## Stanisław i Rozalia
+
+Stanisław Mróz, syn Walentego, urodził się w 1886 r. w Wólce Lubielskiej. W 1908 r. poślubił w Długosiodle Rozalię Nisio z Sieczych. Ich dzieci to Antoni, Regina, Czesława i Czesław.
+
+## Czesław
+
+Czesław Mróz urodził się 3 sierpnia 1922 r. w Wólce Lubielskiej. Z żoną Jadwigą z domu Szulejewską mieszkał w Wólce Wojciechówek.
+
+> Data i rodzice pochodzą z aktu z 1922 r. To, że jest to właśnie nasz Czesław, wiemy od rodziny, nie z dokumentu.

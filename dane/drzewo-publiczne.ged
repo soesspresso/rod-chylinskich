@@ -6,7 +6,7 @@
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
 1 _RODY_WARIANT publiczny
-1 _RODY_TRYB jawnie
+1 _RODY_TRYB bez-szczegolow
 1 _RODY_FIKCYJNE Y
 0 @SUBM1@ SUBM
 1 NAME Strona rodowa
@@ -95,7 +95,6 @@
 1 EVEN
 2 TYPE Służba wojskowa
 2 DATE 1926
-1 NOTE Gospodarstwo oddał Zyndramirowi w 1985 roku.
 1 NOTE Był sołtysem Atrapowa.
 1 SOUR @S3@
 2 PAGE Drzewo testowe
@@ -122,15 +121,7 @@
 2 GIVN Zyndramir
 2 SURN Chyliński
 1 SEX M
-1 BIRT
-2 DATE 12 MAY 1960
-2 PLAC Kanarkowo Tajne, Polska
-2 SOUR @S2@
-3 PAGE Akt kanarkowy 77/1960
-1 RESI
-1 OCCU kanarkotreser
-1 NOTE Notatka kanarkowa o osobie żyjącej.
-1 _UID KANAREKUID0007
+1 RESN privacy
 1 FAMC @F3@
 1 FAMS @F4@
 0 @I8@ INDI
@@ -139,22 +130,16 @@
 2 SURN Kanarkowska
 2 _MARNM Chylińska
 1 SEX F
-1 BIRT
-2 DATE 3 AUG 1962
-2 PLAC Kanarkowo Tajne, Polska
+1 RESN privacy
 1 FAMS @F4@
 0 @I9@ INDI
-1 NAME Bogumysł /Chyliński/
-2 GIVN Bogumysł
-2 SURN Chyliński
-1 SEX M
-1 BIRT
-2 DATE 7 SEP 2015
-2 PLAC Kanarkowo Tajne, Polska
+1 NAME osoba żyjąca
+1 RESN privacy
 1 FAMC @F4@
 0 @I10@ INDI
 1 NAME Niewiadomir /Bezdatny/
 1 SEX M
+1 RESN privacy
 0 @I11@ INDI
 1 NAME Pozorant /Gajewski/
 2 GIVN Pozorant
@@ -231,9 +216,6 @@
 1 HUSB @I7@
 1 WIFE @I8@
 1 CHIL @I9@
-1 MARR
-2 DATE 15 JUN 1985
-2 PLAC Kanarkowo Weselne, Polska
 0 @F5@ FAM
 1 HUSB @I13@
 1 WIFE @I14@
@@ -250,8 +232,6 @@
 1 AUTH Archiwum Testowe
 1 PUBL Wydanie fikcyjne
 1 _TYPE document
-0 @S2@ SOUR
-1 TITL Kanarkowa księga urodzeń 1960
 0 @S3@ SOUR
 1 TITL Drzewo innego użytkownika MyHeritage (dane właściciela pominięte)
 0 @N1@ NOTE Notatka jako osobny rekord.

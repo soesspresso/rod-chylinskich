@@ -1,0 +1,13 @@
+{
+ "uwaga": "Mapa schematyczna, położenie wsi przybliżone. Linia przerywana prowadzi od gniazda rodu, którego związku z naszą linią nie udowodniono.",
+ "miejsca": {
+  "nm":[52.65,20.63,"Nowe Miasto"],"wy":[52.69,20.80,"Wyrzyki Wielkie"],"gl":[52.62,20.84,"Głodowo"],"mp":[52.62,20.98,"Mieszki Przybyły"],"pc":[52.66,21.00,"Poniaty Cibory"],
+  "gz":[52.75,20.93,"Gzy"],"pu":[52.70,21.08,"Pułtusk"],"pn":[52.58,21.13,"Pniewo"],"wp":[52.57,21.04,"Wypychy"],"ob":[52.72,21.24,"Obryte"],"ch":[52.88,21.13,"Chyliny"],"ro":[52.98,20.82,"Romany"],"wo":[52.63,21.56,"Wólka Wojciechówek"]
+ },
+ "rody": [
+  {"nazwa":"Chylińscy","kolor":"#ffb020","kroki":[{"miejsce":"nm","kiedy":"ok. 1844","opis":"Rodzi się Aleksander Teofil. Które to Nowe Miasto, nie wiemy na pewno."},{"miejsce":"wy","kiedy":"1874–1877","opis":"Tu rodzą się jego dzieci, Klementyna i Jan Andrzej."},{"miejsce":"pc","kiedy":"do 1923","opis":"Rodzina gospodaruje w parafii Winnica. W 1919 r. rodzi się tu Tadeusz."},{"miejsce":"pu","kiedy":"1923","opis":"Jan Andrzej umiera w szpitalu w Pułtusku."}],"gniazdo":{"miejsce":"ch","kiedy":"XVII–XVIII w.","opis":"Gniazdo Chylińskich herbu Jastrzębiec. Związek z naszą linią nieudowodniony."}},
+  {"nazwa":"Romanowie","kolor":"#ff8a8a","kroki":[{"miejsce":"mp","kiedy":"1809","opis":"Rodzi się Rajmund."},{"miejsce":"gl","kiedy":"1832–1842","opis":"Rodzina siedzi na części szlacheckiej."},{"miejsce":"wy","kiedy":"od 1832","opis":"Rajmund żeni się z Jadwigą Wyrzykowską."}],"gniazdo":{"miejsce":"ro","kiedy":"od 1422","opis":"Gniazdo Romanów herbu Ślepowron. Związek prawdopodobny, nieudowodniony."}},
+  {"nazwa":"Królowie i Dygowie","kolor":"#c9a0ff","kroki":[{"miejsce":"ob","kiedy":"1853","opis":"Ślub Macieja Dygi z Małgorzatą Borkowską."},{"miejsce":"pn","kiedy":"1834–1908","opis":"Kolejne śluby Królów i Dygów w parafii Pniewo."},{"miejsce":"wp","kiedy":"od 1908","opis":"Władysław i Marianna zakładają dom. W 1923 r. rodzi się Aleksandra."}]},
+  {"nazwa":"Mrozowie","kolor":"#5fd3ff","kroki":[{"miejsce":"wo","kiedy":"XX w.","opis":"Tu mieszkają Czesław i Jadwiga."}]}
+ ]
+}

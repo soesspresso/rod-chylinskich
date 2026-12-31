@@ -4,12 +4,13 @@ import { zbudujModel, ustalZyjacych, norm, kid } from './model.js';
 import { parsujDate, dataPl } from './daty.js';
 
 export const TRYBY = ['jawnie', 'bez-szczegolow', 'ukryj'];
-const ZNANE = ['trybZyjacych', 'wyjatki', 'publikujDaneKontaktowe', 'publikujOdnosnikiDoZdjec', 'indeksowanieWWyszukiwarkach', 'osobaStartowa', 'adres'];
+const ZNANE = ['trybZyjacych', 'ukryjNiepelnoletnich', 'wyjatki', 'publikujDaneKontaktowe', 'publikujOdnosnikiDoZdjec', 'indeksowanieWWyszukiwarkach', 'osobaStartowa', 'adres'];
 
 // Literówka w ustawieniach ma zatrzymać pracę, a nie po cichu ujawnić dane.
 export function sprawdzUstawienia(u) {
   if (!TRYBY.includes(u?.trybZyjacych)) throw new Error(`ustawienia.json: "trybZyjacych" musi mieć jedną z wartości: ${TRYBY.join(', ')}. Jest: ${JSON.stringify(u?.trybZyjacych)}.`);
   for (const k of Object.keys(u)) if (!ZNANE.includes(k)) throw new Error(`ustawienia.json: nieznane ustawienie "${k}" (literówka?).`);
+  if ('ukryjNiepelnoletnich' in u && typeof u.ukryjNiepelnoletnich !== 'boolean') throw new Error('ustawienia.json: "ukryjNiepelnoletnich" musi mieć wartość true albo false.');
   if (!Array.isArray(u.wyjatki)) throw new Error('ustawienia.json: "wyjatki" musi być listą.');
   const w = new Map();
   for (const x of u.wyjatki) {
@@ -21,12 +22,22 @@ export function sprawdzUstawienia(u) {
   return w;
 }
 
+// Wiek liczony ostrożnie: przy samym roku urodzenia osoba uchodzi za dziecko do końca roku, w którym kończy 18 lat.
+export function wiekOsoby(o, rok) {
+  const u = o.zdarzenia.filter(e => ['BIRT', 'CHR', 'BAPM'].includes(e.tag)).map(e => e.data?.rMax).filter(r => r != null);
+  return !u.length ? 'nieznany' : rok - Math.max(...u) < 19 ? 'dziecko' : 'dorosly';
+}
+
 export function ustalTryby(model, ustawienia, rok) {
   const wyj = sprawdzUstawienia(ustawienia), zyjacy = ustalZyjacych(model, rok);
   const brak = [...wyj.keys()].filter(id => !model.osoby.has(id));
   if (brak.length) throw new Error(`Wyjątki z ustawienia.json, których nie ma w pliku GEDCOM: ${brak.join(', ')}. Sprawdź identyfikatory, bo po nowym eksporcie mogły się zmienić.`);
   const tryby = new Map();
-  for (const id of model.osoby.keys()) tryby.set(id, wyj.get(id) || (zyjacy.has(id) ? ustawienia.trybZyjacych : 'jawnie'));
+  const r = rok ?? new Date().getFullYear();
+  for (const [id, o] of model.osoby) {
+    const dziecko = ustawienia.ukryjNiepelnoletnich && zyjacy.has(id) && wiekOsoby(o, r) === 'dziecko';
+    tryby.set(id, wyj.get(id) || (dziecko ? 'ukryj' : zyjacy.has(id) ? ustawienia.trybZyjacych : 'jawnie'));
+  }
   return { tryby, zyjacy };
 }
 

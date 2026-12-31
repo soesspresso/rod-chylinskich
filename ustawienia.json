@@ -1,5 +1,6 @@
 {
-  "trybZyjacych": "jawnie",
+  "trybZyjacych": "bez-szczegolow",
+  "ukryjNiepelnoletnich": true,
   "wyjatki": [],
   "publikujDaneKontaktowe": false,
   "publikujOdnosnikiDoZdjec": false,

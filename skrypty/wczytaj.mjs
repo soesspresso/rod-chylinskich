@@ -4,7 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { dekoduj, parsuj, zapisz, wartosc } from '../src/gedcom.js';
 import { sprawdzSpojnosc, raportHtml, POZIOMY } from '../src/spojnosc.js';
-import { publicznyWariant, sprawdzUstawienia } from '../src/prywatnosc.js';
+import { publicznyWariant, sprawdzUstawienia, wiekOsoby } from '../src/prywatnosc.js';
 import { pelneImie, zdarzenie } from '../src/model.js';
 import { przygotujSzukanie, szukajPrzeciekow } from '../src/przecieki.js';
 import { KAT, budujStrone, opisZyjacych, plikiW } from '../src/budowa.js';
@@ -22,7 +22,7 @@ try {
   console.log(`Wczytano ${path.basename(zr)}: rekordów ${dok.rekordy.length}. Odczyt i zapis bez strat: zgodne co do bajta.`);
 
   const ust = JSON.parse(fs.readFileSync(P('ustawienia.json'), 'utf8')), wyj = sprawdzUstawienia(ust);
-  const { tekst: pub, tryby, usuniete, model } = publicznyWariant(dok, ust);
+  const { tekst: pub, tryby, zyjacy, usuniete, model } = publicznyWariant(dok, ust);
   fs.mkdirSync(PRYW, { recursive: true });
 
   // Identyfikatory mogą się zmienić po nowym eksporcie. Wyjątek nie może po cichu przejść na inną osobę.
@@ -51,6 +51,8 @@ try {
   fs.rmSync(P('_site'), { recursive: true, force: true }); fs.renameSync(tmp, P('_site'));
 
   console.log(`\nTryb dla osób żyjących: ${ust.trybZyjacych}\n${opisZyjacych(wynik.zyjacy)}`);
+  const bezWieku = ust.ukryjNiepelnoletnich ? [...tryby].filter(([id, t]) => t === 'bez-szczegolow' || t === 'jawnie').map(([id]) => id).filter(id => zyjacy.has(id) && !wyj.has(id) && wiekOsoby(model.osoby.get(id), new Date().getFullYear()) === 'nieznany') : [];
+  if (bezWieku.length) console.log(`Uwaga: możliwie żyjący bez daty urodzenia (${bezWieku.length}). Skrypt nie wie, czy to dzieci; dzieci dopisz do wyjątków:\n` + bezWieku.map(id => `  ${id}: ${pelneImie(model.osoby.get(id))}`).join('\n'));
   console.log(`Pominięto w wersji publicznej: dane kontaktowe ${usuniete.kontakt}, odnośniki do zdjęć ${usuniete.zdjecia}, cudze drzewa Smart Match ${usuniete.zrodlaObce}, teksty wspominające osoby ograniczone ${usuniete.teksty.length}.`);
   if (usuniete.teksty.length) fs.writeFileSync(P('prywatne/pominiete-teksty.txt'), usuniete.teksty.join('\n') + '\n');
   if (szuk.imiennicy.size) console.log(`Uwaga: osoby ukryte, które mają imiennika wśród osób jawnych: ${[...szuk.imiennicy].join(', ')}. Dla nich automat nie sprawdzi imienia i nazwiska, obejrzyj stronę samodzielnie.`);

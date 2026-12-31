@@ -36,6 +36,14 @@ test('tryb „bez-szczegolow”: imię, nazwisko i relacje, bez dat, miejsc i no
   assert.deepEqual(Object.entries(w.pliki).flatMap(([f, t]) => szukajPrzeciekow(w.szuk, f, t)), []);
   assert.match(w.pliki['dane/drzewo.js'], /Telimenka/); assert.equal(w.wynik.zyjacy.bezSzczegolow, 4);
 });
+test('dzieci są ukryte automatycznie, a dorośli żyjący bez szczegółów', () => {
+  const w = zbuduj({ ...ust('bez-szczegolow'), ukryjNiepelnoletnich: true });
+  assert.deepEqual(kanarki(w.pliki, [...SZCZEGOLY.filter(s => s !== 'Zyndramirowi'), 'Bogumysł']), []);
+  assert.deepEqual(Object.entries(w.pliki).flatMap(([f, t]) => szukajPrzeciekow(w.szuk, f, t)), []);
+  assert.equal(w.tryby.get('I9'), 'ukryj'); assert.match(w.pliki['dane/drzewo.js'], /Telimenka/);
+  assert.equal(w.wynik.zyjacy.ukryte, 1); assert.equal(w.wynik.zyjacy.bezSzczegolow, 3);
+  assert.throws(() => sprawdzUstawienia({ ...ust('jawnie'), ukryjNiepelnoletnich: 'tak' }), /true albo false/);
+});
 test('tryb „jawnie”: pełne dane, ale bez kontaktów, zdjęć i właścicieli cudzych drzew', () => {
   const w = zbuduj(ust('jawnie')), d = w.pliki['dane/drzewo.js'];
   assert.match(d, /12 maja 1960/); assert.match(d, /Notatka kanarkowa/); assert.match(d, /oddał Zyndramirowi/);

@@ -38,9 +38,11 @@ Za zmarłą uznawana jest tylko osoba, która ma wpisaną śmierć lub pochówek
 
 W `ustawienia.json` pole `trybZyjacych` przyjmuje jedną z wartości:
 
-- `jawnie`: pełne dane (ustawione teraz),
-- `bez-szczegolow`: imię, nazwisko i relacje, bez dat, miejsc i notatek,
+- `jawnie`: pełne dane,
+- `bez-szczegolow`: imię, nazwisko i relacje, bez dat, miejsc i notatek (ustawione teraz),
 - `ukryj`: tylko napis „osoba żyjąca”.
+
+Pole `ukryjNiepelnoletnich` (teraz `true`) dodatkowo ukrywa dzieci jako „osoba żyjąca”, do końca roku, w którym kończą 18 lat. Wiek liczony jest z daty urodzenia. Osoby bez tej daty skrypt wypisuje po wczytaniu; jeśli są wśród nich dzieci, dopisz je do wyjątków.
 
 Pojedyncze osoby można potraktować inaczej, podając ich identyfikator z drzewa (widać go w edytorze, w nawiasie):
 
