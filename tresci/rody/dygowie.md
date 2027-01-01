@@ -16,7 +16,7 @@ Miejsca ich urodzenia pokazują drogę rodziny: najpierw parafia Pniewo, potem W
 
 ## Szczęśni i Markowscy
 
-Marianna Szczęsna była córką Jana Szczęsnego i Ewy Markowskiej, którzy pobrali się w Pniewie w 1862 r. O pokolenie wyżej stoją dwie pary: Franciszek Szczęsny z Ewą z Chmielów oraz Jan Markowski z Katarzyną z Szymańskich.
+Marianna Szczęsna była córką Jana Szczęsnego i Ewy Markowskiej, którzy pobrali się w Pniewie w 1862 r. Była najstarsza z jedenaściorga znanych dzieci. Urodziła się w 1864 r. w Komorowie, a po niej Józef (1866), Stanisław (1869), Adam (1874), Wojciech Tomasz (1876), Ewa (1878), Katarzyna (1880), Piotr (1882), Małgorzata (1884), Helena (1886) i Anna (1888). O pokolenie wyżej stoją dwie pary: Franciszek Szczęsny z Ewą z Chmielów oraz Jan Markowski z Katarzyną z Szymańskich.
 
 Przez Dygów i Szczęsnych sięgamy więc do ludzi urodzonych zapewne na początku XIX wieku.
 
@@ -29,7 +29,9 @@ Obie parafie sąsiadują ze sobą po wschodniej stronie Narwi. Małżeństwa zaw
 | Rok | Wydarzenie |
 |---|---|
 | 1853 | Ślub Macieja Dygi z Małgorzatą Borkowską w Obrytem |
+| 1855 | Rodzi się Józef Dyga |
 | 1862 | Ślub Jana Szczęsnego z Ewą Markowską w Pniewie |
+| 1864 | Rodzi się Marianna Szczęsna |
 | 1884 | Ślub Józefa Dygi z Marianną Szczęsną w Pniewie |
 | ok. 1889 | W Wielgolesie rodzi się Marianna |
 | 1908 | Marianna wychodzi za Władysława Króla |
@@ -40,6 +42,6 @@ Obie parafie sąsiadują ze sobą po wschodniej stronie Narwi. Małżeństwa zaw
 |---|---|
 | [Pniewo, ślub 55/1908](https://metryki.genealodzy.pl/index.php?op=pg&id=2737&sy=1908&kt=2&plik=55-56.jpg) | odczytany |
 | Śluby z 1853, 1862 i 1884 r. | z indeksu |
-| Urodzenia dzieci Macieja i Józefa, 1855–1905 | z indeksu |
+| Urodzenia Dygów i Szczęsnych, 1855–1905 | z indeksu |
 
 > Dwóch ślubów nie da się na razie potwierdzić. Karty z aktem z 1884 r. brakuje w skanach, a rocznika 1862 nie ma w internecie.

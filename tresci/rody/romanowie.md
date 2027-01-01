@@ -28,7 +28,7 @@ Rajmund i Jadwiga zaczynali w Głodowie, w parafii Nasielsk. Według indeksu ksi
 
 ## Wyrzykowscy z Wyrzyk Wielkich
 
-Jadwiga była córką Józefa Wyrzykowskiego, dziedzica części szlacheckiej, i Konstancji z Cybulskich. Rodzina nosiła nazwisko od wsi, w której mieszkała. Gospodarstwo w Wyrzykach Wielkich stało się domem Romanów, a potem Chylińskich.
+Jadwiga była córką Józefa Wyrzykowskiego, dziedzica części szlacheckiej, i Konstancji z Cybulskich. Według indeksu urodziła się w 1814 r. w Wyrzykach Wielkich, szła więc do ślubu jako osiemnastolatka. Miała braci Macieja Antoniego (1812) i Macieja Konstantego (1829). Rodzina nosiła nazwisko od wsi, w której mieszkała. Gospodarstwo w Wyrzykach Wielkich stało się domem Romanów, a potem Chylińskich.
 
 Wsi o tej nazwie było obok siebie kilka. Dawny słownik geograficzny wymienia Wyrzyki Duże, Małe, Odoje i Pękale. Wszystkie należały do parafii Klukowo z drewnianym kościołem z 1693 r.
 
@@ -52,6 +52,7 @@ Mazowiecki ród Romanów z Romanów koło Przasnysza nosił herb Ślepowron. Wyr
 |---|---|
 | ok. 1759 | Rodzi się Marianna Mieszkowska |
 | 1809 | Rodzi się Rajmund Roman |
+| 1814 | Rodzi się Jadwiga Wyrzykowska |
 | 1832 | Ślub Rajmunda z Jadwigą Wyrzykowską |
 | 1842 | Marianna umiera w Głodowie, ma 83 lata |
 | 1851 | W Głodowie rodzi się Katarzyna Elżbieta |

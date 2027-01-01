@@ -1,6 +1,8 @@
 ## Z Porządzia do Wólki Lubielskiej
 
-Mrozowie to chłopi z okolic Wyszkowa. Józef Mróz poślubił w 1851 r. w Wyszkowie Mariannę Świderek. W 1854 r. w Porządziu urodził się ich syn Walenty, a w 1857 r. córka Józefa, po mężu Prus. Był jeszcze brat Franciszek, który zmarł w 1915 r.
+Mrozowie to chłopi z okolic Wyszkowa. Józef Mróz poślubił w 1851 r. w Wyszkowie Mariannę Świderek. W 1854 r. w Porządziu urodził się ich syn Walenty, a potem, już w Sieczychach w parafii Długosiodło, Józefa (1857), po mężu Prus, Franciszek (1860), zmarły w 1915 r., i Anna (1863).
+
+Z Sieczych pochodziła też Rozalia Nisio, którą pół wieku później poślubił syn Walentego. Być może rodziny pamiętały się jeszcze z tamtych lat.
 
 Około 1880 r. rodzina była już w Wólce Lubielskiej w parafii Lubiel. Marianna wtedy nie żyła, a Walenty mieszkał przy ojcu.
 
