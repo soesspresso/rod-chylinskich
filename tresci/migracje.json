@@ -79,6 +79,7 @@
   "wn": [52.2274, 19.1883, "Wola Nowska"],
   "wz": [52.2864, 20.9394, "Wawrzyszew"],
   "ww": [52.301, 20.894, "Wólka Węglowa"],
+  "dz": [52.366, 20.843, "Dziekanów", "Położenie przybliżone: dzisiejszy Dziekanów Polski."],
   "ga": [52.2845, 20.8979, "Gać (Radiowo)"],
   "tr": [52.304, 20.776, "Truskaw"]
  },
@@ -294,14 +295,19 @@
    "kolor": "#7be0d0",
    "kroki": [
     {
+     "miejsce": "dz",
+     "kiedy": "ok. 1801",
+     "opis": "Rodzi się Grzegorz, syn Szczepana i Teresy."
+    },
+    {
      "miejsce": "ww",
-     "kiedy": "od lat 30. XIX w.",
-     "opis": "Dom Grzegorza i Marianny, potem ich syna Michała."
+     "kiedy": "od 1828",
+     "opis": "Grzegorz, parobek, żeni się z Marianną Pachołek. Tu rodzą się Michał (1848) i Józef (1877)."
     },
     {
      "miejsce": "ga",
-     "kiedy": "1925",
-     "opis": "Bronisław, robotnik z Gaci, żeni się z Michaliną Glinką."
+     "kiedy": "od ok. 1899",
+     "opis": "Józef żeni się z Marianną Gryziewską z Gaci. W 1901 r. rodzi się tu Bronisław."
     },
     {
      "miejsce": "tr",

@@ -22,7 +22,7 @@ Akty urodzenia dzieci pokazują, jak mu się wiodło:
 | 1886 | Feliks, 27 sierpnia | urzędnik komory celnej |
 | 1888 | Zofia, 14 lipca | prywatny oficjalista |
 
-Rodzina mieszkała przy Chmielnej, a w 1903 r. przy Mylnej 7. Pod koniec życia Adam był robotnikiem. Zmarł 18 czerwca 1922 r. o wpół do pierwszej w południe w mieszkaniu przy Żelaznej. Zgon zgłosili Feliks Wasiak, zapewne brat, i Klemens Gajewski, brat zięcia.
+Rodzina mieszkała przy Chmielnej, a w 1903 r. przy Mylnej 7. Pod koniec życia Adam był robotnikiem. Zmarł 18 czerwca 1922 r. o wpół do pierwszej w południe w mieszkaniu przy Żelaznej. Zgon zgłosili Feliks Wasiak, brat albo syn o tym samym imieniu, i Klemens Gajewski, brat zięcia.
 
 ## Anna z Piechalaków
 
@@ -70,4 +70,4 @@ Warszawa była miastem w zaborze rosyjskim, z garnizonem i szybko rosnącą ludn
 - Miejsca pochówku Marianny Gajewskiej z Wasiaków.
 - Pochodzenia imienia Baltazar.
 - Rodziców Kazimierza, może w Drozdowie.
-- Losów Feliksa i Zofii, rodzeństwa Marianny.
+- Losów Zofii, siostry Marianny. O Feliksie wiemy z indeksu, że w 1915 r. ożenił się z Klotyldą Olszewską i miał dwoje dzieci.

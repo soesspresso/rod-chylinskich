@@ -46,11 +46,19 @@ Feliks, urodzony w 1835 r., nie został przy pługu. Był lokajem i kamerdynerem
 
 Synowie zostali stolarzami i zamieszkali w Warszawie. Wnuk, Aleksander Wiktor, ożenił się w czerwcu 1943 r. z Marią [Godlewską](rody/godlewscy.html), w okupowanym mieście, w kościele na Czerniakowie. Rok później poszedł do Powstania. Miał pseudonim „Gniew”.
 
-Jego dziadek ze strony matki, Adam z rodu [Wasiaków](rody/wasiakowie.html), też przyszedł z daleka, jak na tę rodzinę: aż spod Kutna.
+Maria była córką robotnika z Solca. Jej rodziców, Aleksandra i Natalię, znaliśmy od dawna, ale dziadków, Andrzeja i Paulinę, wskazała dopiero ciotka, która w 1910 r. zaniosła do chrztu jej najstarszą siostrę.
+
+Dziadek „Gniewa” ze strony matki, Adam z rodu [Wasiaków](rody/wasiakowie.html), też przyszedł z daleka, jak na tę rodzinę: aż spod Kutna.
 
 ## Ci, do których przyszło miasto
 
-[Midakowie](rody/midakowie.html) i [Horosiowie](rody/horosiowie.html) nie musieli nigdzie iść. W Wawrzyszewie nazwisko Midak pojawia się w 1779 r., w Wólce Węglowej w 1821 r. Horosiowie gospodarowali tam od lat trzydziestych XIX wieku. Warszawa była wtedy gdzieś za polami. Potem pola się skończyły.
+[Midakowie](rody/midakowie.html) nie musieli nigdzie iść. W Wawrzyszewie ich nazwisko pojawia się w 1779 r., w Wólce Węglowej w 1821 r. Warszawa była wtedy gdzieś za polami.
+
+[Horosiowie](rody/horosiowie.html) przyszli z bliska i z niczym. Grzegorz, syn gospodarzy z Dziekanowa, służył w Wólce jako parobek. W listopadzie 1828 r. ożenił się z Marianną Pachołek, córką miejscowych gospodarzy, i został na zawsze. Gdy dwadzieścia lat później rodził się jego syn Michał, ksiądz zapisał Grzegorza już jako rolnika. Od Michała przez Józefa prowadzi prosta droga do Bronisława, robotnika z Gaci.
+
+Ci ludzie żyli ze sobą drzwi w drzwi. W 1844 r. Jędrzej Midak świadkował na ślubie Pawła Gołąbka, pradziadka Reginy Horoś. Sto lat później Regina wyszła za Midaka.
+
+Potem pola się skończyły i miasto stanęło na progu.
 
 6 sierpnia 1944 r., w szóstym dniu Powstania, w Truskawiu na skraju puszczy zginęli Bronisław Horoś i jego piętnastoletni syn Serafin. Córka Bronisława, Regina, przeżyła. Wyszła za Władysława Midaka, który tamtego lata, mając szesnaście lat, był żołnierzem Armii Krajowej w Grupie „Kampinos”. Dożyła dziewięćdziesięciu dwóch lat.
 

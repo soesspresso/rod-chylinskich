@@ -10,7 +10,7 @@ Władysław Midak urodził się 7 lipca 1928 r. w Warszawie. Był synem Francisz
 
 Ożenił się z Reginą z domu Horoś. W tym samym roku 1944 straciła w Truskawiu ojca i brata. Zmarła 24 lutego 2022 r., mając 92 lata. Oboje spoczywają na Cmentarzu Wawrzyszewskim.
 
-> Władysława nie połączyliśmy jeszcze aktami ze starszymi rodzinami Midaków z Wawrzyszewa. Brakuje jego aktu urodzenia i ślubu rodziców.
+> Władysława nie połączyliśmy jeszcze aktami ze starszymi rodzinami Midaków z Wawrzyszewa. Brakuje jego aktu urodzenia i ślubu rodziców. Ojcem mógł być Franciszek urodzony w Wawrzyszewie w marcu 1893 r., syn Józefa i Antoniny z Krawczyków. To na razie tylko trop.
 
 ## Jeszcze jeden powstaniec
 
@@ -19,6 +19,8 @@ W zbiorach tego samego muzeum jest Tadeusz Bociański „Bomba” (1925–2004),
 ## Kajszczakowie i Kordkowie z Gaci
 
 29 stycznia 1889 r. w Babicach pobrali się Paweł Kajszczak i Florentyna Ludwika Kordek. On miał 24 lata i był synem Józefa i Katarzyny z Sucharskich. Ona miała 20 lat i była córką Wincentego i Franciszki ze Smolińskich. Oboje urodzili się w Gaci: Paweł 25 czerwca 1865 r., Florentyna 4 sierpnia 1867 r. Gać to dzisiejsze Radiowo.
+
+Rodzice Florentyny pobrali się w Babicach 8 listopada 1846 r. Wincenty był synem Stefana Kordka i Katarzyny z Wójcików, a Franciszka córką Wawrzyńca Smolińskiego i Julianny z Głodków, gospodarzy z Gaci.
 
 Latem 1900 r. urodziła im się córka Kunegunda. Miała starsze siostry: Rozalię (1889), Feliksę (1893), Władysławę (1895) i Bronisławę (1898). Rodzina pamięta Kunegundę z Kajszczaków pochowaną na Wawrzyszewie, a matka Władysława Midaka też miała na imię Kunegunda.
 
@@ -38,6 +40,7 @@ Wawrzyszew, Wólka Węglowa i Gać leżały na północ od dawnej Warszawy, w ok
 |---|---|
 | 1779 | Pierwsze znane zapisy nazwiska w Wawrzyszewie |
 | 1821 | Midakowie w Wólce Węglowej |
+| 1846 | Ślub Wincentego Kordka z Franciszką Smolińską |
 | 1889 | Ślub Pawła Kajszczaka z Florentyną Kordek |
 | 1900 | Rodzi się Kunegunda Kajszczak |
 | 1928 | Rodzi się Władysław |
@@ -49,6 +52,8 @@ Wawrzyszew, Wólka Węglowa i Gać leżały na północ od dawnej Warszawy, w ok
 | Dokument | Pewność |
 |---|---|
 | Babice, ślub 8/1889 | odczytany |
+| [Babice, ślub 15/1846](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1846&kt=2&plik=15-18.jpg) | odczytany |
+| [Wawrzyszew, urodzenie 74/1893](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1893&kt=1&plik=071-074.jpg) | odczytany, związek niepewny |
 | Babice, urodzenia 78/1865, 103/1867, 177/1900 | odczytane |
 | Biogramy Władysława Midaka i Tadeusza Bociańskiego | Muzeum Powstania Warszawskiego |
 | Midakowie w Wawrzyszewie od 1779 r. | z indeksu |
