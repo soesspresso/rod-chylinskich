@@ -46,7 +46,7 @@ Zamieszkali w Wypychach. Znamy daty urodzenia sześciorga dzieci:
 - Józef, 4 stycznia 1916 r., zmarł w 1984 r. w Nowych Wielątkach,
 - Aleksandra, 28 czerwca 1923 r.
 
-W drzewie jest jeszcze sześcioro lub siedmioro innych, bez dat. Marian jest wpisany dwa razy i nie wiemy, czy to dwaj bracia, czy pomyłka.
+W drzewie jest jeszcze sześcioro innych, bez dat: Marian, Genowefa, Piotr, Stanisław, Stanisława i Czesława.
 
 Aleksandra urodziła się 28 czerwca 1923 r. Została żoną Tadeusza Chylińskiego. Według rodziny mniej więcej w połowie lat 70. przeprowadzili się razem do Warszawy, na Białołękę. Zmarła 21 czerwca 2019 r. w Nowych Pieścirogach, tydzień przed 96. urodzinami.
 
