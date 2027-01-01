@@ -56,7 +56,7 @@
   "bi": [52.3418, 20.9995, "Białołęka, ul. Ambaras"],
   "nm": [52.656, 20.628, "Nowe Miasto"],
   "wy": [52.684, 20.741, "Wyrzyki Wielkie"],
-  "gl": [52.6047, 20.844, "Głodowo", "Położenie przybliżone: dzisiejsze Głodowo Wielkie, najbliższe Mieszkom."],
+  "gl": [52.6047, 20.844, "Głodowo"],
   "mp": [52.6044, 20.9568, "Mieszki Przybyły", "Położenie przybliżone: grupa wsi Mieszki, tej jednej nie ma dziś na mapie."],
   "pc": [52.616, 20.881, "Poniaty Cibory"],
   "pu": [52.7, 21.09, "Pułtusk"],
@@ -131,8 +131,8 @@
     },
     {
      "miejsce": "gl",
-     "kiedy": "do 1842",
-     "opis": "Umiera tu Marianna z Mieszkowskich, najstarsza osoba w drzewie."
+     "kiedy": "1833–1851",
+     "opis": "Rodzi się tu dziewięcioro dzieci Rajmunda i Jadwigi, w tym Katarzyna. W 1842 r. umiera Marianna z Mieszkowskich, najstarsza osoba w drzewie."
     },
     {
      "miejsce": "wy",

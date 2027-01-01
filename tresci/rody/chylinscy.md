@@ -16,7 +16,7 @@ Zamieszkali w Wyrzykach Wielkich. Między marcem 1882 a czerwcem 1884 r. przenie
 | Jan Andrzej | 1 grudnia 1877, Wyrzyki Wielkie | nasz przodek, urodzony o dziesiątej rano |
 | Adam Marian | 9 grudnia 1879, Wyrzyki Wielkie | w 1905 ożenił się z Marią Aleksandrą Lachowską z Witek |
 | Marianna | 23 marca 1882, Wyrzyki Wielkie | w 1902 wyszła za Stanisława Chrzanowskiego z Warszawy |
-| Adolfa | 17 czerwca 1884, Poniaty Cibory | w 1906 wyszła za Wincentego Makowskiego z Warszawy |
+| Adolfa | 17 czerwca 1884, Poniaty Cibory | w 1906 wyszła za Wincentego Makowskiego z Warszawy; dzieci: Apolonia Marcjanna (1908) i Roman Alojzy (1912) |
 | Bronisław | 8 sierpnia 1886, Poniaty Cibory | dalszych losów nie znamy |
 | Władysław | 17 listopada 1888, Poniaty Cibory | zmarł 1 lutego 1889 |
 | Julia | 1 stycznia 1890, Poniaty Cibory | zmarła 1 września 1890 |
@@ -70,7 +70,7 @@ Jan Andrzej zmarł 14 lipca 1923 r. o ósmej rano w szpitalu w Pułtusku. Miał 
 
 Przy chrztach powtarzają się te same nazwiska: Edward Ślubowski, Szczepan Drążdżewski, Stanisław Chojnacki. To sąsiedzi, którzy szli z ojcem do Winnicy i świadczyli przy zapisie.
 
-W tej samej wsi mieszkał brat Jana Andrzeja, Adam, z żoną Marią z Lachowskich. Był świadkiem przy aktach Janiny i Heleny, a Jan i Ksawera zostali chrzestnymi jego syna Ryszarda.
+W tej samej wsi mieszkał brat Jana Andrzeja, Adam, z żoną Marią z Lachowskich. Był świadkiem przy aktach Janiny i Heleny, a Jan i Ksawera zostali chrzestnymi jego syna Ryszarda. Indeks ksiąg wymienia sześcioro dzieci Adama i Marii z tych lat: Michała (1906), Helenę (1908), Henryka (1909), Stanisława (1910), Zygmunta (1912) i Ryszarda Stefana (1915). W 1920 r. urodziła się jeszcze Anna.
 
 Rodzeństwo trzymało się razem. Chrzestną Heleny, Wacława i Apolonii była siostra Jana Andrzeja, Klementyna Chmielewska. Tadeusza trzymali do chrztu Wacław Chyliński i Maria Chrzanowska, najpewniej stryj i ciotka. Chrzestnym małego Wacława był Władysław, najpewniej też stryj.
 
@@ -148,5 +148,4 @@ Każdy spadek dzielono między synów, więc działki malały z pokolenia na pok
 - Potwierdzenia, że Modest był bratem Teofila, i prawdziwego nazwiska ich matki.
 - Potomków Klementyny Chmielewskiej, Marianny Chrzanowskiej, Adolfy Makowskiej, Adama, Bronisława, Władysława i Wacława.
 - Dokumentu, który łączyłby nas z Chylinami albo temu zaprzeczył.
-- Miejsca urodzenia Katarzyny: akt ślubu podaje Głodowo, akt zgonu Wyrzyki.
 - Odpowiedzi z archiwum w Pułtusku, do którego wysłaliśmy pytanie o Chylińskich i Poniaty Cibory.

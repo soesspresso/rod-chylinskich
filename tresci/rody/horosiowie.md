@@ -16,7 +16,9 @@ Skoro rodzina gospodarowała w Wólce od lat 30. XIX wieku, mogła być wśród 
 
 ## Bronisław i Michalina
 
-13 września 1925 r. w Wawrzyszewie Bronisław Choroś, 21-letni robotnik z Gaci, ożenił się z Michaliną Glinką, 23-letnią panną z Wólki. Jego rodzicami byli Józef i Marianna z Gryziewskich, jej Franciszek i Magdalena Glinkowie.
+13 września 1925 r. w Wawrzyszewie Bronisław Choroś, robotnik z Gaci, ożenił się z Michaliną Glinką, 23-letnią panną z Wólki. Jego rodzicami byli Józef i Marianna z Gryziewskich, jej Franciszek i Magdalena Glinkowie.
+
+Bronisław urodził się 3 września 1901 r. o piątej po południu w Gaci, dzisiejszym Radiowie. Na marginesie aktu urodzenia ksiądz dopisał po latach jego ślub z Michaliną, więc to na pewno on. Miał młodsze rodzeństwo: Stanisława (1903) i Józefę (1905).
 
 > Józef to być może syn Michała i Wiktorii, urodzony w 1877 r. Nie mamy na to dokumentu.
 
@@ -38,6 +40,7 @@ Regina przeżyła. Wyszła za Władysława Midaka i dożyła 92 lat.
 | 1828 | Ślub Grzegorza z Marianną Pachołek |
 | 1832–1848 | W Wólce Węglowej rodzi się siedmioro dzieci |
 | 1870 | Ślub Michała z Wiktorią Szczygulską |
+| 1901 | W Gaci rodzi się Bronisław |
 | 1925 | Ślub Bronisława z Michaliną Glinką |
 | 1933 | Umiera Michał |
 | 1944 | W Truskawiu giną Bronisław i Serafin |
@@ -47,6 +50,7 @@ Regina przeżyła. Wyszła za Władysława Midaka i dożyła 92 lat.
 
 | Dokument | Pewność |
 |---|---|
+| [Babice, urodzenie 213/1901](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1901&kt=1&plik=211-214.jpg) | odczytany |
 | Wawrzyszew, ślub 8/1925 | odczytany |
 | Zgony z Truskawia, zapisane w 1945 r. | z ksiąg |
 | Okoliczności śmierci | rodzina i wspomnienia mieszkańców |

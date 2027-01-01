@@ -8,7 +8,11 @@ Jadwiga wyszła za Czesława Mroza i mieszkała w Wólce Wojciechówek. Tam zmar
 
 ## Rodzice: Jan i Franciszka
 
-Pobrali się 9 lutego 1914 r. w Lubielu, pół roku przed wybuchem I wojny światowej. Jan miał 25 lat i pochodził z Drozdowa, Franciszka 18 lat i pochodziła z Plewicy.
+Pobrali się 9 lutego 1914 r. w Lubielu, pół roku przed wybuchem I wojny światowej. Jan miał 25 lat, Franciszka 18.
+
+Jan urodził się 9 marca 1888 r. o dziesiątej rano. Akt urodzenia podaje Lubiel, a akt ślubu pobliskie Drozdowo. Do chrztu trzymali go Aleksander i Antonina Kamińscy. Franciszka urodziła się 13 kwietnia 1895 r. o dziesiątej wieczorem w Plewicy.
+
+Oboje wyrośli w dużych rodzinach. Indeks ksiąg Lubiela wymienia rodzeństwo Jana: Annę (1886), Franciszka (1891), Józefa (1894), Mariannę (1896), Stefanię (1899), Piotra (1902) i Antoniego (1906). Franciszka miała siostry Magdalenę (1890), Annę (1892) i Mariannę (1899) oraz braci Zygmunta (1898), Feliksa (1901) i Władysława (1911).
 
 ## Dziadkowie Szulejewscy
 
@@ -35,7 +39,9 @@ Rodzina przekazuje, że Jadwiga pochodziła z Olsztynka i że w czasie wojny pra
 | 1848 | Ślub Antoniego Ampulskiego z Ludwiką Rurką |
 | 1861 | Ślub Stanisława Makarewicza z Ewą Piecychną |
 | 1881 | Ślub Antoniego Szulejewskiego z Katarzyną Górską |
+| 1888 | Rodzi się Jan |
 | 1890 | Ślub Konstantego Ampulskiego z Julianną Makarewicz |
+| 1895 | Rodzi się Franciszka |
 | 1914 | Ślub Jana Szulejewskiego z Franciszką Ampulską |
 | 1916 | Umiera Antoni |
 | 1920 | Rodzi się Zofia |
@@ -52,7 +58,10 @@ Rodzina przekazuje, że Jadwiga pochodziła z Olsztynka i że w czasie wojny pra
 | [Lubiel, ślub 30/1890](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1890&kt=2&plik=30-31.jpg) | odczytany |
 | [Lubiel, ślub 28/1881](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1881&kt=2&plik=28-29.jpg) | odczytany |
 | [Lubiel, zgon 22/1916](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1916&kt=3&plik=019-022.jpg) | odczytany |
+| [Lubiel, urodzenie 33/1888](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1888&kt=1&plik=031-034.jpg) | odczytany |
+| [Lubiel, urodzenie 59/1895](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1895&kt=1&plik=055-058.jpg) | odczytany |
 | Lubiel, urodzenie 117/1920 | odczytany |
+| Rodzeństwo Jana i Franciszki | z indeksu |
 | Śluby z 1848 i 1861 r. | z indeksu |
 
 ## Czego jeszcze szukamy

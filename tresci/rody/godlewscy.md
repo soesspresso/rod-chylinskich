@@ -2,7 +2,7 @@
 
 Aleksander Godlewski (1882–1945) był robotnikiem. W 1922 r. mieszkał z rodziną przy Chełmskiej 21. Jego żoną była Natalia z Górków (1891–1968).
 
-Znamy troje ich dzieci: Marię, urodzoną 3 czerwca 1920 r., Feliksa Jerzego, urodzonego 18 maja 1922 r. przy Chełmskiej, i Apolonię, po mężu Tomczykowską.
+Znamy siedmioro ich dzieci. Najstarsze zapisano w parafii św. Trójcy: Irenę (1910), Wacławę Wandę (1912), Melanię (1913), Apolonię (1914), po mężu Tomczykowską, i Halinę Natalię (1918). Potem urodzili się Maria, 3 czerwca 1920 r., i Feliks Jerzy, 18 maja 1922 r. przy Chełmskiej.
 
 ## Maria i „Gniew”
 
@@ -41,6 +41,7 @@ Aleksander Godlewski zmarł w 1945 r., w roku końca wojny.
 |---|---|
 | [Czerniaków, urodzenie 326/1922](https://metryki.genealodzy.pl/index.php?op=pg&id=1007&sy=1922&kt=1&plik=323-326.jpg) | odczytany |
 | Ślub z 13 czerwca 1943 r. | z indeksu |
+| Urodzenia dzieci z lat 1910–1918 | z indeksu |
 | Daty Aleksandra i Natalii | dane rodzinne i cmentarne |
 
 ## Czego jeszcze szukamy

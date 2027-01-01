@@ -12,13 +12,41 @@ Syn Józefa, Jan, urodził się około 1855 r. w Wielądkach. 6 lutego 1876 r. o
 
 18 lipca 1889 r. Małgorzata zmarła. Jan został z dziećmi, wśród nich z sześcioletnim Władysławem. Dziesięć tygodni później, 30 września 1889 r., ożenił się w Barcicach z Józefą Skoczeń z Płud, 24-letnią córką Piotra i Marianny. Tak szybki drugi ślub był wtedy częsty: gospodarstwo i małe dzieci potrzebowały dwojga dorosłych.
 
-Z Józefą miał jeszcze co najmniej dziesięcioro dzieci: Antoninę (1890), Stanisława (1892), Małgorzatę (1894), Józefa (1896), Mariana (1899), Wacława (1900), Czesława (1902), Genowefę (1903), Franciszka (1905) i Bolesława Piotra (1907). Jan zmarł w 1929 r.
+Jan miał z dwiema żonami co najmniej piętnaścioro dzieci. Daty czternaściorga odczytaliśmy z aktów. Wszystkie urodziły się w Zdzieborzu.
+
+| Dziecko | Urodzone | Co wiemy dalej |
+|---|---|---|
+| Marianna | 21 lipca 1877 | po mężu Dana |
+| Adam | 25 sierpnia 1879 | zapewne chrzestny bratanka Kazimierza w 1912 |
+| Władysław | 14 lutego 1883 | ojciec Aleksandry |
+| Zygmunt | 24 kwietnia 1886 | |
+| Antonina | 9 sierpnia 1890 | po mężu Jackowska, zm. 1967 |
+| Stanisław | 16 sierpnia 1892 | |
+| Małgorzata | 19 lutego 1894 | po mężu Kalinowska |
+| Józef | 26 kwietnia 1896 | zm. 22 marca 1984 w Zdzieborzu |
+| Marian | 26 marca 1899 | zm. 1989 |
+| Wacław | 4 września 1900 | zm. ok. 1989 w Zdzieborzu |
+| Czesław | 10 stycznia 1902 | zm. 10 stycznia 1973, w 71. urodziny |
+| Genowefa | 15 października 1903 | |
+| Franciszek | 7 sierpnia 1905 | zm. 7 lutego 1993 w Woli Mystkowskiej |
+| Bolesław Piotr | 24 maja 1907 | ojciec księdza Zdzisława, zm. 1990 |
+
+Matką pierwszych czworga była Małgorzata, następnych Józefa. Między najstarszą Marianną a najmłodszym Bolesławem było 30 lat różnicy. Drzewo wymienia jeszcze Eugenię, ale jej aktu nie znaleźliśmy. Jan zmarł w 1929 r.
 
 ## Władysław i Marianna w Wypychach
 
 Władysław, syn Jana i Małgorzaty, urodził się 14 lutego 1883 r. w Zdzieborzu, w domu pod numerem pierwszym. Ojciec miał 27 lat, matka 25. Do chrztu trzymali go Teofil Skoczeń i Weronika Sobolewska. Skoczniowie weszli potem do rodziny: sześć lat później Jan, już wdowiec, ożenił się z Józefą Skoczeń. We wrześniu 1908 r. poślubił w Pniewie Mariannę Dygę, urodzoną około 1889 r. w Wielgolesie w parafii Obryte. Do ślubu mieszkał przy ojcu.
 
-Zamieszkali w Wypychach. Znamy lata urodzenia sześciorga dzieci: Bolesława Stanisława (1909), Czesława Wacława (1910), Kazimierza (1912), Antoniny (1914), Józefa (1916) i Aleksandry (1923). W drzewie jest jeszcze siedmioro innych, bez dat.
+Zamieszkali w Wypychach. Znamy daty urodzenia sześciorga dzieci:
+
+- Bolesław Stanisław, 11 września 1909 r.,
+- Czesław Wacław, 24 września 1910 r., zmarł 5 kwietnia 1998 r. w Nowych Wypychach,
+- Kazimierz, 14 kwietnia 1912 r., zmarł w 1981 r.,
+- Antonina, 27 stycznia 1914 r.,
+- Józef, 4 stycznia 1916 r., zmarł w 1984 r. w Nowych Wielątkach,
+- Aleksandra, 28 czerwca 1923 r.
+
+W drzewie jest jeszcze siedmioro innych, bez dat.
 
 Aleksandra urodziła się 28 czerwca 1923 r. Została żoną Tadeusza Chylińskiego. Według rodziny mniej więcej w połowie lat 70. przeprowadzili się razem do Warszawy, na Białołękę. Zmarła 21 czerwca 2019 r. w Nowych Pieścirogach, tydzień przed 96. urodzinami.
 
@@ -65,7 +93,8 @@ Ukaz z 1864 r. dał chłopom ziemię na własność. Gospodarstwa były jednak m
 | [Pniewo, urodzenie 108/1907](https://metryki.genealodzy.pl/index.php?op=pg&id=2737&sy=1907&kt=1&plik=107-108.jpg) | odczytany |
 | [Pniewo, ślub 55/1908](https://metryki.genealodzy.pl/index.php?op=pg&id=2737&sy=1908&kt=2&plik=55-56.jpg) | odczytany |
 | Pniewo, ślub 31/1934 | odczytany |
-| Dzieci Jana i Józefy z lat 1890–1905 | z indeksu |
+| Pniewo, urodzenia dzieci Jana z lat 1877–1905 (13 aktów) | odczytane |
+| Pniewo, urodzenia dzieci Władysława z lat 1909–1916 (5 aktów) | odczytane |
 | Młodość ks. Zdzisława | artykuł biograficzny w czasopiśmie UKSW |
 
 ## Czego jeszcze szukamy

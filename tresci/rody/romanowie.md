@@ -8,7 +8,23 @@ Syn Marianny i Stanisława, Rajmund, urodził się 19 stycznia 1809 r. w Mieszka
 
 28 listopada 1832 r. ożenił się w Klukowie z Jadwigą Wyrzykowską i sam podpisał akt. Na wsi było to wtedy rzadkością. Czterdzieści lat później jego córka i zięć podpisać się nie umieli.
 
-W 1873 r. Rajmund był właścicielem w Wyrzykach Wielkich i wdowcem. Jadwiga zmarła w 1868 r., on w 1881 r.
+W 1873 r. Rajmund był właścicielem w Wyrzykach Wielkich i wdowcem. Jadwiga zmarła w 1868 r. Ostatnie lata spędził przy synu w Kubicach i tam zmarł 13 października 1881 r. o dziesiątej wieczorem. Zgon zgłosili Józef Roman, czterdziestoletni dzierżawca z Kubic, i Jan Chmielewski.
+
+## Dzieci z Głodowa
+
+Rajmund i Jadwiga zaczynali w Głodowie, w parafii Nasielsk. Według indeksu ksiąg urodziło się im tam dziewięcioro dzieci. Troje chłopców zmarło w niemowlęctwie.
+
+| Dziecko | Urodzone | Dalsze losy |
+|---|---|---|
+| Ludwik | 1833 | zm. 1834 |
+| Feliks | 1835 | |
+| Michał | 1837 | zm. 1838 |
+| Zuzanna Agnieszka | 1839 | w 1865 wyszła za Jana Chmielewskiego, zm. 1901 |
+| Józef Meliton | 1841 | zm. 1904 w Andzinie |
+| Ludwika Antonina | 1844 | zm. 1875 |
+| Alojzy Jan | 1847 | zm. 1847 |
+| Antoni | 1848 | |
+| Katarzyna Elżbieta | 1851 | w 1873 wyszła za Aleksandra Teofila Chylińskiego |
 
 ## Wyrzykowscy z Wyrzyk Wielkich
 
@@ -18,7 +34,7 @@ Wsi o tej nazwie było obok siebie kilka. Dawny słownik geograficzny wymienia W
 
 ## Katarzyna Elżbieta
 
-Córka Rajmunda i Jadwigi, urodzona około 1851 r., wyszła w 1873 r. za Aleksandra Teofila Chylińskiego. Przy chrztach jej dzieci świadkiem był Józef Roman, w podobnym wieku co ona, zapewne brat. Chrzestną starszej córki była Marianna Roman. Zmarła w Poniatach Ciborach w czerwcu 1919 r.
+Córka Rajmunda i Jadwigi, urodzona w Głodowie w 1851 r., wyszła w 1873 r. za Aleksandra Teofila Chylińskiego. Przy chrztach jej dzieci świadkiem był Józef Roman, niemal na pewno jej starszy brat Józef Meliton. Chrzestną starszej córki była Marianna Roman. Zmarła w Poniatach Ciborach w czerwcu 1919 r.
 
 ## Czym była szlachta cząstkowa
 
@@ -38,10 +54,10 @@ Mazowiecki ród Romanów z Romanów koło Przasnysza nosił herb Ślepowron. Wyr
 | 1809 | Rodzi się Rajmund Roman |
 | 1832 | Ślub Rajmunda z Jadwigą Wyrzykowską |
 | 1842 | Marianna umiera w Głodowie, ma 83 lata |
-| ok. 1851 | Rodzi się Katarzyna Elżbieta |
+| 1851 | W Głodowie rodzi się Katarzyna Elżbieta |
 | 1868 | Umiera Jadwiga |
 | 1873 | Katarzyna wychodzi za Aleksandra Teofila Chylińskiego |
-| 1881 | Umiera Rajmund |
+| 1881 | Rajmund umiera w Kubicach |
 
 ## Skąd to wiemy
 
@@ -51,9 +67,11 @@ Mazowiecki ród Romanów z Romanów koło Przasnysza nosił herb Ślepowron. Wyr
 | Klukowo, ślub Rajmunda i Jadwigi, 28 listopada 1832 | odczytany |
 | Akt zgonu Marianny Mieszkowskiej, 19 grudnia 1842 | odczytany |
 | Klukowo, ślub 7/1873 | odczytany |
+| [Klukowo, zgon 34/1881](https://metryki.genealodzy.pl/index.php?op=pg&id=1309&sy=1881&kt=3&plik=033-034.jpg) | odczytany |
+| Nasielsk, urodzenia 1833–1851 | z indeksu |
 
 ## Czego jeszcze nie wiemy
 
-- Czy Józef i Marianna Romanowie z aktów chrztu to rodzeństwo Katarzyny.
+- Kim była Marianna Roman, chrzestna z aktów. W indeksie nie ma jej wśród rodzeństwa Katarzyny.
 - Skąd wziął się Stanisław Roman, mąż Marianny.
 - Czy któryś dokument potwierdza herb.

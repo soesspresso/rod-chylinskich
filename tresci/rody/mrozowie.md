@@ -30,6 +30,8 @@ Józef Postek, syn Piotra i Marianny, urodził się około 1811 r. w Obrytem. Ja
 
 Stanisław, syn Walentego, na przełomie stycznia i lutego 1908 r. ożenił się w Długosiodle z Rozalią Nisio z Sieczych. On miał 21 lat, ona 19. Rozalia była córką Stanisława Nisio i Katarzyny z Ordaków.
 
+Urodziła się 22 grudnia 1888 r. o czwartej rano, dwa dni przed Wigilią. Indeks ksiąg Długosiodła wymienia dziewięcioro jej rodzeństwa: Józefa (1883), Franciszka (1891), Antoniego (1893), Jana (1896), Wojciecha (1898), Aleksandra (1900), Józefę (1903) oraz Mariannę i Reginę (1906), zapewne bliźniaczki.
+
 Ksiądz pomylił się i wpisał panu młodemu ojca Józefa zamiast Walentego, czyli imię dziadka. Inne akty pozwoliły to wyprostować.
 
 Mieli czworo znanych dzieci: Antoniego (1909), Reginę (1910), Czesławę (1917) i Czesława (1922).
@@ -57,6 +59,7 @@ W drugiej połowie XIX wieku okolice Wyszkowa, Lubiela i Długosiodła należał
 | 1880 | Ślub Walentego z Marianną Postek w Lubielu |
 | 1886 | Rodzi się Stanisław |
 | 1900 | Umiera Walenty |
+| 1888 | W Sieczychach rodzi się Rozalia Nisio |
 | 1908 | Ślub Stanisława z Rozalią Nisio w Długosiodle |
 | 1922 | Rodzi się Czesław |
 

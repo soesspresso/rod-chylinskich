@@ -20,7 +20,7 @@ W zbiorach tego samego muzeum jest Tadeusz Bociański „Bomba” (1925–2004),
 
 29 stycznia 1889 r. w Babicach pobrali się Paweł Kajszczak i Florentyna Ludwika Kordek. On miał 24 lata i był synem Józefa i Katarzyny z Sucharskich. Ona miała 20 lat i była córką Wincentego i Franciszki ze Smolińskich. Oboje urodzili się w Gaci: Paweł 25 czerwca 1865 r., Florentyna 4 sierpnia 1867 r. Gać to dzisiejsze Radiowo.
 
-Latem 1900 r. urodziła im się córka Kunegunda. Rodzina pamięta Kunegundę z Kajszczaków pochowaną na Wawrzyszewie, a matka Władysława Midaka też miała na imię Kunegunda.
+Latem 1900 r. urodziła im się córka Kunegunda. Miała starsze siostry: Rozalię (1889), Feliksę (1893), Władysławę (1895) i Bronisławę (1898). Rodzina pamięta Kunegundę z Kajszczaków pochowaną na Wawrzyszewie, a matka Władysława Midaka też miała na imię Kunegunda.
 
 > Czy to ta sama osoba, nie wiadomo. Dopóki nie znajdziemy aktu, traktujemy to jako trop, nie fakt.
 

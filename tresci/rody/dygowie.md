@@ -6,6 +6,14 @@ Marianna Dyga urodziła się około 1889 r. w Wielgolesie w parafii Obryte. W 19
 
 W 1853 r. w Obrytem pobrali się Maciej Dyga i Małgorzata Borkowska. W 1884 r. w Pniewie Józef Dyga ożenił się z Marianną Szczęsną. To rodzice Marianny.
 
+Józef był najstarszym z siedmiorga znanych dzieci Macieja i Małgorzaty. Urodził się w 1855 r. w Psarach. Po nim przyszli na świat Jan (1861), Katarzyna (1863), Anna (1867), Marianna (1870), Paweł (1876) i Elżbieta (1879).
+
+## Rodzeństwo Marianny
+
+Józef i Marianna ze Szczęsnych mieli według indeksu co najmniej dziesięcioro innych dzieci: Annę (1885), Katarzynę (1886), Adama (1888), drugą Annę (1891), Małgorzatę (1893), Jadwigę (1895), Elżbietę (1897), Stanisława (1900), Jana (1902) i Wiktorię (1905).
+
+Miejsca ich urodzenia pokazują drogę rodziny: najpierw parafia Pniewo, potem Wielgolas, a od około 1895 r. Wypychy. Marianna mieszkała więc zapewne w Wypychach, zanim w 1908 r. wyszła za Władysława.
+
 ## Szczęśni i Markowscy
 
 Marianna Szczęsna była córką Jana Szczęsnego i Ewy Markowskiej, którzy pobrali się w Pniewie w 1862 r. O pokolenie wyżej stoją dwie pary: Franciszek Szczęsny z Ewą z Chmielów oraz Jan Markowski z Katarzyną z Szymańskich.
@@ -14,7 +22,7 @@ Przez Dygów i Szczęsnych sięgamy więc do ludzi urodzonych zapewne na począt
 
 ## Między Obrytem a Pniewem
 
-Obie parafie sąsiadują ze sobą po wschodniej stronie Narwi. Małżeństwa zawierano między wsiami oddalonymi o godzinę lub dwie marszu. Dziewczyna z Wielgolasu mogła poznać chłopaka ze Zdzieborza na odpuście, targu albo przez krewnych.
+Obie parafie sąsiadują ze sobą po wschodniej stronie Narwi. Małżeństwa zawierano między wsiami oddalonymi o godzinę lub dwie marszu. Młodzi z sąsiednich wsi spotykali się na odpuście, targu albo u krewnych.
 
 ## Kronika rodu
 
@@ -32,5 +40,6 @@ Obie parafie sąsiadują ze sobą po wschodniej stronie Narwi. Małżeństwa zaw
 |---|---|
 | [Pniewo, ślub 55/1908](https://metryki.genealodzy.pl/index.php?op=pg&id=2737&sy=1908&kt=2&plik=55-56.jpg) | odczytany |
 | Śluby z 1853, 1862 i 1884 r. | z indeksu |
+| Urodzenia dzieci Macieja i Józefa, 1855–1905 | z indeksu |
 
 > Dwóch ślubów nie da się na razie potwierdzić. Karty z aktem z 1884 r. brakuje w skanach, a rocznika 1862 nie ma w internecie.
