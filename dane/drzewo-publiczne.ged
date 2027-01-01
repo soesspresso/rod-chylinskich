@@ -3528,6 +3528,9 @@
 1 HUSB @I500107@
 1 WIFE @I500108@
 1 CHIL @I500010@
+1 CHIL @I500296@
+1 CHIL @I500297@
+1 CHIL @I500298@
 1 RIN MH:F500035
 1 _UID 6B30E807C20E70547A1085B1D1525441
 1 MARR
@@ -4626,6 +4629,35 @@
 1 SOUR @S500019@
 2 PAGE Ślub, akt 120/1915
 2 QUAY 3
+0 @I500296@ INDI
+1 NAME Alicja /Gajewska/
+2 GIVN Alicja
+2 SURN Gajewska
+1 SEX F
+1 DEAT Y
+2 PLAC Łódź, Bałuty
+1 FAMC @F500035@
+1 SOUR @S500022@
+2 PAGE Rozmowa z 1 stycznia 2027 r.
+2 QUAY 1
+0 @I500297@ INDI
+1 NAME Andrzej /Gajewski/
+2 GIVN Andrzej
+2 SURN Gajewski
+1 SEX M
+1 DEAT Y
+2 PLAC Łódź, Bałuty
+1 FAMC @F500035@
+1 SOUR @S500022@
+2 PAGE Rozmowa z 1 stycznia 2027 r.
+2 QUAY 1
+0 @I500298@ INDI
+1 NAME Urszula /Gajewska/
+2 GIVN Urszula
+2 SURN Gajewska
+1 SEX F
+1 RESN privacy
+1 FAMC @F500035@
 0 @F500106@ FAM
 1 HUSB @I500287@
 1 WIFE @I500288@
@@ -4700,4 +4732,6 @@
 0 @S500021@ SOUR
 1 TITL Parafia Nowe (gm. Krośniewice), księgi metrykalne
 1 PUBL Skanoteka PTG, metryki.genealodzy.pl, id 464
+0 @S500022@ SOUR
+1 TITL Relacja rodzinna
 0 TRLR
