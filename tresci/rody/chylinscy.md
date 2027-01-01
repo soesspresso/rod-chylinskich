@@ -10,9 +10,9 @@ Przez całe życie Teofil Chyliński był w aktach kimś, kto ma ziemię, ale ni
 
 Świadkami byli dwaj właściciele z Wyrzyk, ludzie w wieku pięćdziesięciu i czterdziestu lat. Zapowiedzi czytano w dwóch kościołach, w Klukowie i w Nowym Mieście, bo młodzi pochodzili z różnych parafii. Na końcu ksiądz dopisał, że nowożeńcy pisać nie umieją.
 
-W tym jednym akcie pan młody nazywa się Aleksander Teofil. Potem pierwsze imię niemal znika i do końca życia jest Teofilem. Nazwisko jego matki, Marianny, zapisano tak, że do dziś czytamy je z wahaniem: Perzynowska, może Pieranowska.
+W tym jednym akcie pan młody nazywa się Aleksander Teofil. Potem pierwsze imię niemal znika i do końca życia jest Teofilem. Jego matka, Marianna z domu Perzanowska, jeszcze żyła i mieszkała przy synu w Nowym Mieście. Perzanowscy byli w tamtejszej parafii już w 1800 r.
 
-## Brat z Nowego Miasta
+## Bracia z Nowego Miasta
 
 Kiedy w 1874 r. Teofil i Katarzyna chrzcili pierwsze dziecko, Klementynę, chrzestnym był Modest Chyliński. Przez następne dwadzieścia trzy lata Modest w naszych aktach milczy.
 
@@ -20,7 +20,11 @@ Odzywa się w lutym 1897 r. w Nowym Mieście, o szóstej wieczorem, jako pan mł
 
 Jego ojciec też miał na imię Franciszek, a wiek pasuje do starszego brata. Modest był więc najpewniej bratem Teofila.
 
-> Jedno się nie zgadza. Akt Modesta podaje, że matka była z domu Kozłowska, a akt Teofila, że Perzynowska. Franciszek mógł mieć dwie żony, ktoś mógł się pomylić albo chodzi o dwóch różnych Franciszków. Dlatego Modesta nie ma jeszcze w drzewie.
+Był też trzeci syn Franciszka i Marianny, Józef, urodzony w Nowym Mieście około 1845 r. Przez całe życie tam gospodarował. Z Barbarą Bisińską miał co najmniej dziesięcioro dzieci. Gdy owdowiał, 15 września 1906 r., mając 60 lat, ożenił się drugi raz, z Karoliną Gozdowską, wdową, która trudniła się handlem. Zmarł 1 kwietnia 1921 r. o dziewiątej rano. Zgon zgłosił zięć, Antoni Obrębski.
+
+Jeśli to rzeczywiście trzej bracia, widać, jak podzieliły się ich losy. Modest i Józef zostali w miasteczku, a Teofil ożenił się z panną z szlacheckich Wyrzyk i to od niego idzie nasza gałąź.
+
+> Jedno się nie zgadza. Akt Modesta podaje, że matka była z domu Kozłowska, a akt Teofila, że Perzanowska. Franciszek mógł mieć dwie żony albo ktoś się pomylił. Akt Józefa nazwiska matki nie podaje. Dlatego Modesta i Józefa nie ma jeszcze w drzewie.
 
 ## Jedenaścioro dzieci
 
@@ -108,7 +112,15 @@ Tadeusz zmarł 18 kwietnia 2007 r. Aleksandra przeżyła go o dwanaście lat i z
 
 Najpewniej Nowe Miasto nad Soną w powiecie płońskim. Tam mieszkał Modest, syn Franciszka Chylińskiego, i tam czytano zapowiedzi Teofila. Dawny słownik geograficzny opisuje je jako osadę, niegdyś miasteczko, przy drodze z Pułtuska do Płońska.
 
-Skany ksiąg tej parafii zaczynają się w internecie dopiero w 1871 r. Chrztu Teofila z lat 1843–1844 nie da się więc na razie przeczytać.
+Chrztu Teofila nie ma w internecie, ale wszystko wskazuje na to, że się zachował. Według katalogu genealogów księgi urodzeń Nowego Miasta z lat 1830–1865 leżą w Archiwum Diecezjalnym w Płocku. Są tam też zgony od 1858 r., a wśród nich może być akt Franciszka z imionami jego rodziców.
+
+## Skąd przyszedł Franciszek
+
+Dziś wygląda na to, że Chylińscy nie byli w Nowym Mieście od zawsze. W indeksie chrztów z lat 1758–1823 nie ma tam nikogo o tym nazwisku. Jest tylko jeden starszy ślad: 30 stycznia 1776 r. zmarł Antoni Chyliński, młodzieniec około 23 lat, pochowany w kościele. Ksiądz nazwał go „famatus”, sławetny, a tak tytułowano mieszczan.
+
+Franciszek przybył więc najpewniej z innej parafii. Kandydatów jest kilku. Jeden urodził się 1 kwietnia 1817 r. w Sarbiewie, jako syn gospodarza Floriana i Małgorzaty z Wawrzeńczaków. Inny, ochrzczony w 1794 r. w Makowie Mazowieckim, pasowałby do rodzinnej opowieści o Chylinach, bo w tej parafii leżą Chyliny Leśne.
+
+> Żadnego z tych tropów nie potwierdziliśmy. Rozstrzygnąć może dopiero akt zgonu Franciszka z Płocka.
 
 ## Przekaz o Chylinach
 
@@ -124,6 +136,7 @@ Każdy spadek dzielono między dzieci, więc działki malały z pokolenia na pok
 
 | Rok | Wydarzenie |
 |---|---|
+| 1776 | W Nowym Mieście umiera Antoni Chyliński, pokrewieństwo nieznane |
 | ok. 1844 | W Nowym Mieście rodzi się Aleksander Teofil |
 | 1873 | Ślub z Katarzyną Roman w Klukowie |
 | 1874–1882 | W Wyrzykach Wielkich rodzą się Klementyna, Jan Andrzej, Adam i Marianna |
@@ -134,6 +147,7 @@ Każdy spadek dzielono między dzieci, więc działki malały z pokolenia na pok
 | 1902 | Ślub Marianny ze Stanisławem Chrzanowskim |
 | 1905 | Dwa śluby w ciągu tygodnia: Adama w Pokrzywnicy i Jana Andrzeja w Gzach |
 | 1906 | Ślub Adolfy z Wincentym Makowskim |
+| 1906 | Józef Chyliński, wdowiec, żeni się w Nowym Mieście |
 | 1908–1920 | W Poniatach Ciborach rodzi się dziewięcioro dzieci |
 | 1917 | Umiera Teofil |
 | 1919 | Rodzi się Tadeusz, trzy tygodnie później umiera babcia Katarzyna |
@@ -154,6 +168,10 @@ Każdy spadek dzielono między dzieci, więc działki malały z pokolenia na pok
 | Winnica, śluby 21/1898, 15/1902, 38/1906, 2/1918 | odczytane |
 | Pokrzywnica, ślub 11/1905 | odczytany |
 | Nowe Miasto, ślub 12/1897 (Modest) | odczytany, pokrewieństwo prawdopodobne |
+| [Nowe Miasto, ślub 35/1906](https://metryki.genealodzy.pl/index.php?op=pg&id=1262&sy=1906&kt=2&plik=034-035.jpg) i [zgon 30/1921](https://metryki.genealodzy.pl/index.php?op=pg&id=1590&sy=1921&kt=3&plik=028-032.jpg) (Józef) | odczytane, pokrewieństwo prawdopodobne |
+| [Sarbiewo, chrzest 51/1817](https://metryki.genealodzy.pl/index.php?op=pg&id=1022&sy=1816&kt=1&plik=51-54.jpg) (Franciszek) | odczytany, związek z nami to hipoteza |
+| Nowe Miasto, zgon z 1776 r. (Antoni) | odczytany, pokrewieństwo nieznane |
+| Dzieci Józefa | z indeksu |
 | Gzy, ślub 10/1905 | z indeksu, skanu nie ma w internecie |
 | Winnica, urodzenia 65/1908, 95/1910, 91/1911, 3/1913, 81/1914, 105/1915, 31/1917, 45/1919, 101/1920 | odczytane |
 | Winnica, zgony 22/1917, 48/1919, 35/1923 | odczytane |
@@ -162,8 +180,8 @@ Każdy spadek dzielono między dzieci, więc działki malały z pokolenia na pok
 ## Czego jeszcze szukamy
 
 - Dokładnego roku przeprowadzki na Ambaras i daty śmierci Ksawery. Może ktoś z rodziny pamięta albo ma zdjęcie nagrobka?
-- Chrztu Aleksandra Teofila z lat 1843–1844 i śladu jego rodziców.
-- Potwierdzenia, że Modest był bratem Teofila, i prawdziwego nazwiska ich matki.
+- Chrztu Aleksandra Teofila, około 1844 r., i zgonu jego ojca Franciszka. Jedno i drugie najpewniej jest w Archiwum Diecezjalnym w Płocku.
+- Potwierdzenia, że Modest i Józef byli braćmi Teofila.
 - Potomków Klementyny Chmielewskiej, Marianny Chrzanowskiej, Adolfy Makowskiej, Adama, Bronisława, Władysława i Wacława.
 - Dokumentu, który łączyłby nas z Chylinami albo temu zaprzeczył.
 - Odpowiedzi z archiwum w Pułtusku, do którego wysłaliśmy pytanie o Chylińskich i Poniaty Cibory.
