@@ -492,6 +492,7 @@
 2 EVEN Discovery
 1 RIN MH:I500031
 1 _UID 5C574701D50D6229EED60F1C71FF3051
+1 NOTE Możliwy dubel wpisu I500023: oba dodane przez MyHeritage 3.02.2019 z tego samego drzewa, bez dat. Nierozstrzygnięte.
 0 @I500032@ INDI
 1 _UPD 3 FEB 2019 13:54:42 GMT -0600 
 1 NAME Czesława /Król/
@@ -588,6 +589,7 @@
 1 SOUR @S500006@
 2 PAGE Urodzenia, akt 97/1886
 2 QUAY 3
+1 FAMS @F500105@
 0 @I500037@ INDI
 1 _UPD 3 FEB 2019 13:54:43 GMT -0600 
 1 NAME Adam /Król/
@@ -4426,6 +4428,35 @@
 1 HUSB @I500282@
 1 WIFE @I500283@
 1 CHIL @I500131@
+0 @I500284@ INDI
+1 NAME Józefa /Bieńkowska/
+2 GIVN Józefa
+2 SURN Bieńkowska
+2 _MARNM Król
+1 SEX F
+1 BIRT
+2 DATE ABT 1891
+1 DEAT Y
+1 FAMS @F500105@
+0 @I500285@ INDI
+1 NAME Marianna /Król/
+2 GIVN Marianna
+2 SURN Król
+1 SEX F
+1 BIRT
+2 DATE 16 APR 1919
+2 PLAC Zielonka, parafia Pniewo
+1 DEAT Y
+2 DATE 21 NOV 1988
+2 PLAC Mystkówiec
+1 FAMC @F500105@
+1 SOUR @S500006@
+2 PAGE Urodzenia, akt 60/1919
+2 QUAY 3
+0 @F500105@ FAM
+1 HUSB @I500036@
+1 WIFE @I500284@
+1 CHIL @I500285@
 0 @S500001@ SOUR
 1 TITL Drzewo innego użytkownika MyHeritage (dane właściciela pominięte)
 0 @S500002@ SOUR

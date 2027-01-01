@@ -19,7 +19,7 @@ Jan miał z dwiema żonami co najmniej piętnaścioro dzieci. Daty czternaścior
 | Marianna | 21 lipca 1877 | po mężu Dana |
 | Adam | 25 sierpnia 1879 | zapewne chrzestny bratanka Kazimierza w 1912 |
 | Władysław | 14 lutego 1883 | ojciec Aleksandry |
-| Zygmunt | 24 kwietnia 1886 | |
+| Zygmunt | 24 kwietnia 1886 | gospodarz w Zielonce, mąż Józefy z Bieńkowskich |
 | Antonina | 9 sierpnia 1890 | po mężu Jackowska, zm. 1967 |
 | Stanisław | 16 sierpnia 1892 | |
 | Małgorzata | 19 lutego 1894 | po mężu Kalinowska |
@@ -46,7 +46,7 @@ Zamieszkali w Wypychach. Znamy daty urodzenia sześciorga dzieci:
 - Józef, 4 stycznia 1916 r., zmarł w 1984 r. w Nowych Wielątkach,
 - Aleksandra, 28 czerwca 1923 r.
 
-W drzewie jest jeszcze siedmioro innych, bez dat.
+W drzewie jest jeszcze sześcioro lub siedmioro innych, bez dat. Marian jest wpisany dwa razy i nie wiemy, czy to dwaj bracia, czy pomyłka.
 
 Aleksandra urodziła się 28 czerwca 1923 r. Została żoną Tadeusza Chylińskiego. Według rodziny mniej więcej w połowie lat 70. przeprowadzili się razem do Warszawy, na Białołękę. Zmarła 21 czerwca 2019 r. w Nowych Pieścirogach, tydzień przed 96. urodzinami.
 
@@ -101,4 +101,4 @@ Ukaz z 1864 r. dał chłopom ziemię na własność. Gospodarstwa były jednak m
 
 - Aktu urodzenia Aleksandry z 1923 r. Nie ma go w internecie, trzeba zamówić odpis.
 - Rodziców Józefa Króla i Małgorzaty Makowskiej.
-- Dat życia pozostałych siedmiorga rodzeństwa Aleksandry. Może ktoś z rodziny je pamięta?
+- Dat życia pozostałego rodzeństwa Aleksandry. W księgach z lat 1917–1921 ich nie ma. Może ktoś z rodziny je pamięta?
