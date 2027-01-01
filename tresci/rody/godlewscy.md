@@ -1,28 +1,56 @@
 ## Robotnicza rodzina z Solca i Czerniakowa
 
-Aleksander Godlewski urodził się 14 lipca 1882 r. o jedenastej na warszawskim Solcu. Był synem wyrobnika Andrzeja i Pauliny ze Snarskich. Miał młodsze rodzeństwo: Edwarda Jana (1885), Józefę (1888) i Apolonię (1889).
+Solec był kiedyś osobnym miasteczkiem nad Wisłą, z przystanią, składami soli i spichlerzami na zboże. W XIX wieku stał się częścią Powiśla, pierwszej przemysłowej dzielnicy Warszawy. Fabryki stawały przy rzece, bo potrzebowały wody, a obok nich wyrastały tanie domy. Pod koniec stulecia większość tych kamienic nie miała kanalizacji. Wodę brano z podwórza i na podwórzu były ustępy.
 
-> Skąd wiemy, że to on? Gdy w 1910 r. rodziła się jego najstarsza córka Irena, do chrztu trzymała ją Józefa Gębska, żona zduna. Dwa lata wcześniej Józefa Godlewska, córka Andrzeja i Pauliny, wyszła właśnie za zduna Gębskiego. Ciotka doprowadziła nas do dziadków. Aktu, który mówi to wprost, nie mamy, ale wątpliwości jest niewiele.
+W takim domu, pod numerem 37, 14 lipca 1882 r. o jedenastej urodził się Aleksander Godlewski. Ojciec, Andrzej, był wyrobnikiem, czyli brał pracę, jaka była. Matka, Paulina ze Snarskich, miała 29 lat. Aleksander doczekał się młodszego rodzeństwa: Edwarda Jana (1885), Józefy (1888) i Apolonii (1889).
 
-Aleksander był robotnikiem. Zmarł w 1945 r., okoliczności nie znamy. W 1922 r. mieszkał z rodziną przy Chełmskiej 21. Jego żoną była Natalia z Górków (1891–1968).
+Skąd Andrzej i Paulina przyszli na Solec, nie wiadomo. Ich ślubu nie ma w warszawskich ani mazowieckich indeksach.
 
-Znamy siedmioro ich dzieci. Najstarsze zapisano w parafii św. Trójcy: Irenę (27 maja 1910), Wacławę Wandę (1912), Melanię (1913), Apolonię (1914), która w 1935 r. wyszła za Władysława Tomczykowskiego, i Halinę Natalię (1918). Potem urodzili się Maria, 3 czerwca 1920 r., i Feliks Jerzy, 18 maja 1922 r. przy Chełmskiej.
+## Ciotka, która doprowadziła nas do dziadków
 
-## Maria i „Gniew”
+Długo nie wiedzieliśmy nawet, czy to ten Aleksander. Pomogła scena z maja 1910 r.
 
-13 czerwca 1943 r., dziesięć dni po 23. urodzinach, Maria wyszła za Aleksandra Wiktora Gajewskiego. Ślub odbył się w kościele św. Bonifacego na Czerniakowie, w okupowanej Warszawie. Rok później mąż walczył w Powstaniu, a po kapitulacji trafił do niewoli.
+W parafii św. Trójcy zgłoszono narodziny dziewczynki, Ireny. Nie zgłosił jej ojciec, Aleksander, wyrobnik, ani matka, dziewiętnastoletnia Natalia z Górków. Zrobiła to Józefa Gębska, żona zduna. Ona też trzymała dziecko do chrztu.
 
-W 1946 r. urodził się ich syn Ryszard Wojciech. Maria zmarła 23 marca 1988 r. Spoczywa na cmentarzu Czerniakowskim na Sadybie, tak jak jej rodzice.
+Dwa lata wcześniej, w styczniu 1908 r., w tym samym kościele brała ślub dziewiętnastoletnia Józefa Godlewska, córka Andrzeja i Pauliny. Panem młodym był dwudziestoletni zdun, Wacław Józef Gębski. Oboje podpisali się sami.
+
+Zdun to rzemieślnik od pieców. Nie ma wielu żon zdunów o nazwisku Gębska, które przynoszą do chrztu córkę Godlewskiego.
+
+> Aktu, który mówi wprost, że Aleksander i Józefa to rodzeństwo, nie mamy, ale wątpliwości jest niewiele. Nie zgadza się jedno: w 1910 r. Aleksander miał według aktu 30 lat, a z aktu urodzenia wychodzi 27.
+
+## Aleksander i Natalia
+
+Znamy siedmioro ich dzieci. Najstarsze zapisano w parafii św. Trójcy: Irenę (27 maja 1910), Wacławę Wandę (1912), Melanię (1913), Apolonię (1914), która w 1935 r. wyszła za Władysława Tomczykowskiego, i Halinę Natalię (1918). Potem urodzili się Maria, 3 czerwca 1920 r., i Feliks Jerzy, 18 maja 1922 r.
+
+Te daty obejmują całą wielką wojnę. Apolonia urodziła się w roku jej wybuchu, Halina w roku, w którym Warszawa przestała być miastem zaborców. Maria przyszła na świat dwa miesiące przed Bitwą Warszawską.
+
+W tym czasie rodzina przeszła z Solca na Czerniaków, kilka kilometrów w górę rzeki. W 1922 r. mieszkała przy Chełmskiej 21, a Aleksander był robotnikiem. Zmarł w 1945 r., okoliczności nie znamy. Natalia przeżyła go o dwadzieścia trzy lata. Zmarła w 1968 r.
 
 ## Kim była Natalia
 
-W parafii św. Barbary zapisano w 1891 r. narodziny dziewczynki, córki Antoniny Górki. Imię ojca dopisano na marginesie dopiero w 1953 r., sześćdziesiąt dwa lata później.
+W parafii św. Barbary w styczniu 1891 r. ochrzczono dziewczynkę o imieniu Natalia. Urodziła się 2 stycznia o dziewiątej rano. Matka, Antonina Górka, miała 25 lat i była służącą. Ojca nie podano. Do księdza przyszła z dzieckiem nie matka, lecz żona dozorcy domu. Antonina leżała chora po porodzie.
 
-> To być może nasza Natalia. Zgadzają się rok i nazwisko, ale tożsamość wymaga potwierdzenia.
+Przez sześćdziesiąt dwa lata w tym akcie nic się nie działo. Potem, latem 1953 r., urzędnik stanu cywilnego dopisał na marginesie, że na oświadczenie złożone w czerwcu wpisuje imię ojca: Antoni. Powojenne prawo pozwalało uzupełnić takie puste miejsce. Kobieta po sześćdziesiątce miała odtąd w papierach ojca, choćby tylko z imienia.
 
-## Tło: Czerniaków
+> To być może nasza Natalia. Zgadzają się rok, nazwisko i wiek z 1910 r., ale tożsamość wymaga potwierdzenia.
 
-Czerniaków leżał nad Wisłą, we wschodniej części Mokotowa. Przed wojną uchodził za ubogą dzielnicę. Mieszkańcy zaliczali go razem z Powiślem do „Dołu”, bo leży niżej niż centrum. We wrześniu 1944 r. toczyły się tu walki o przyczółek czerniakowski, w których obok powstańców brali udział żołnierze 1. Armii Wojska Polskiego.
+## Maria i „Gniew”
+
+13 czerwca 1943 r., dziesięć dni po 23. urodzinach, Maria wyszła za Aleksandra Wiktora [Gajewskiego](gajewscy.html), starszego od niej o osiem lat. Ślub odbył się w kościele św. Bonifacego na Czerniakowie, w okupowanej Warszawie. Minęły cztery tygodnie od upadku powstania w getcie. W jego zburzonej części leżała Smocza, ulica, na której urodził się pan młody.
+
+Rok później mąż walczył w Powstaniu, a po kapitulacji trafił do niewoli.
+
+We wrześniu 1944 r. na Czerniakowie, w rodzinnych stronach Marii, toczyły się walki o przyczółek, w których obok powstańców brali udział żołnierze 1. Armii Wojska Polskiego.
+
+> Nie wiemy, gdzie Maria była w czasie Powstania. Jeśli ktoś w rodzinie pamięta jej opowieść, to jedno z najcenniejszych brakujących zdań na tej stronie.
+
+Aleksander wrócił. W 1946 r. urodził się ich syn Ryszard Wojciech. Maria zmarła 23 marca 1988 r. Spoczywa na cmentarzu Czerniakowskim na Sadybie, tak jak jej rodzice.
+
+## Tło: „Dół”
+
+Warszawa ma dwa piętra. Na górze, na skarpie, stoją pałace, kościoły i eleganckie ulice. Na dole, nad rzeką, leżą Powiśle, Solec i Czerniaków. Mieszkańcy mówili po prostu „Dół”. Tam było taniej, wilgotniej i gorzej. Przed wojną Czerniaków uchodził za ubogą dzielnicę.
+
+Godlewscy przeżyli na Dole co najmniej sześćdziesiąt lat: od narodzin Aleksandra na Solcu w 1882 r. po ślub Marii w 1943 r.
 
 ## Kronika rodu
 

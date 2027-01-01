@@ -1,14 +1,24 @@
 ## Jadwiga
 
-Jadwiga Szulejewska urodziła się 22 lutego 1923 r. o piątej rano w Wólce Lubielskiej. Ojciec, Jan, gospodarz, miał 35 lat, matka, Franciszka z Ampulskich, 27. Świadkami przy zapisie byli Antoni Jastrzębski i Stanisław Mróz, jej przyszły teść.
+Jadwiga Szulejewska urodziła się 22 lutego 1923 r. o piątej rano w Wólce Lubielskiej. Ojciec, Jan, gospodarz, miał 35 lat, matka, Franciszka z Ampulskich, 27. Świadkami przy zapisie byli Antoni Jastrzębski i Stanisław Mróz. Ten drugi miał zostać kiedyś jej teściem.
 
-Miała starszą siostrę Zofię, urodzoną 30 sierpnia 1920 r. Według dopisku na akcie Zofia zmarła 13 kwietnia 2002 r. w Olsztynie.
+Miała starszą siostrę Zofię, urodzoną 30 sierpnia 1920 r., dwa tygodnie po Bitwie Warszawskiej. Według dopisku na akcie Zofia zmarła 13 kwietnia 2002 r. w Olsztynie.
 
-Jadwiga wyszła za Czesława Mroza. Aktu ślubu jeszcze nie znaleźliśmy, zapewne pobrali się krótko po wojnie. Mieszkała w Wólce Wojciechówek. Tam zmarła 21 grudnia 1996 r.
+Jadwiga wyszła za Czesława [Mroza](mrozowie.html). Aktu ślubu jeszcze nie znaleźliśmy, zapewne pobrali się krótko po wojnie. Mieszkała w Wólce Wojciechówek, o krótki spacer od miejsca, w którym się urodziła. Tam zmarła 21 grudnia 1996 r.
+
+## Olsztynek w rodzinnej pamięci
+
+Rodzina przekazuje, że Jadwiga pochodziła z Olsztynka i że w czasie wojny pracowała tam u niemieckiego gospodarza. Akt urodzenia wskazuje jednak Wólkę Lubielską.
+
+Olsztynek, wtedy Hohenstein, leżał w Prusach Wschodnich. Z północnego Mazowsza wywożono tam na gospodarstwa tysiące młodych ludzi. Jeśli Jadwiga tam trafiła, miała kilkanaście lat albo niewiele ponad dwadzieścia.
+
+> Możliwe, że Olsztynek to miejsce jej wojennej pracy, które z czasem zapamiętano jako rodzinne strony. Tak bywa z pamięcią: wnuki słyszą nazwę w opowieściach i robią z niej początek. To przypuszczenie.
 
 ## Rodzice: Jan i Franciszka
 
-Pobrali się 9 lutego 1914 r. w Lubielu, pół roku przed wybuchem I wojny światowej. Jan miał 25 lat, Franciszka 18.
+Pobrali się 9 lutego 1914 r. w Lubielu, pół roku przed wybuchem I wojny światowej. Jan miał 25 lat, Franciszka 18. Latem 1915 r. front przeszedł przez te strony i Rosjanie się wycofali. Pierwsze dziecko, o którym wiemy, urodziło się dopiero sześć lat po ślubie.
+
+> Nie wiemy, co działo się z nimi w tych sześciu latach. Może były wcześniej dzieci, których nie ma w przejrzanych zapisach, może Jan był w wojsku. Akty milczą.
 
 Jan urodził się 9 marca 1888 r. o dziesiątej rano. Akt urodzenia podaje Lubiel, a akt ślubu pobliskie Drozdowo. Do chrztu trzymali go Aleksander i Antonina Kamińscy. Franciszka urodziła się 13 kwietnia 1895 r. o dziesiątej wieczorem w Plewicy.
 
@@ -16,21 +26,25 @@ Oboje wyrośli w dużych rodzinach. Indeks ksiąg Lubiela wymienia rodzeństwo J
 
 ## Dziadkowie Szulejewscy
 
-Antoni Szulejewski, urodzony około 1861 r. w Janowie, ożenił się 21 listopada 1881 r. w Lubielu z Katarzyną Górską z Ostrówka. On miał 20 lat, ona 19. Antoni zmarł 18 lutego 1916 r. w Wólce Lubielskiej. Miał braci Józefa (zm. 1913) i Aleksandra (zm. 1918).
+Antoni Szulejewski, urodzony około 1861 r. w Janowie, ożenił się 21 listopada 1881 r. w Lubielu z Katarzyną Górską z Ostrówka. On miał 20 lat, ona 19. Tego samego dnia w Wólce Lubielskiej [Mrozom](mrozowie.html) urodziła się pierwsza córka. Była to Julianna, ciotka Czesława, za którego wyjdzie kiedyś Jadwiga.
 
-Rodzicami Antoniego byli Hieronim Szulejewski i Małgorzata z Jechnów, a Katarzyny Marcin Górski i Marianna z Kowalskich.
+Ich dzieci rodziły się przez dwadzieścia lat, od Anny w 1886 r. po Antoniego w 1906 r. Antoni ojciec zmarł 18 lutego 1916 r. w Wólce Lubielskiej, pod niemiecką okupacją, dwa lata po ślubie syna. Miał braci Józefa (zm. 1913) i Aleksandra (zm. 1918).
+
+Rodzicami Antoniego byli Hieronim Szulejewski i Małgorzata z Jechnów, a Katarzyny Marcin Górski i Marianna z Kowalskich. O Hieronimie wiemy mało. Indeks notuje zgon człowieka o tym imieniu i nazwisku w 1866 r. Jeśli to on, Antoni stracił ojca jako pięciolatek.
 
 ## Dziadkowie Ampulscy
 
 Konstanty Ampulski z Plewicy stracił pierwszą żonę, Józefę z Gołasiów. 17 listopada 1890 r., mając 30 lat, ożenił się z osiemnastoletnią Julianną Makarewicz. Zgodę na jej ślub dał dziadek, Jan Chmielewski, więc ojciec zapewne już nie żył.
 
-Rodzicami Konstantego byli Antoni Ampulski i Ludwika z Rurków, którzy pobrali się w 1848 r. Rodzicami Julianny byli Stanisław Makarewicz i Ewa z Piecychnów, małżeństwo od 1861 r.
+Oddawał wnuczkę wdowcowi starszemu od niej o dwanaście lat. Takie małżeństwa były na wsi częste.
 
-## Olsztynek w rodzinnej pamięci
+Julianna urodziła Konstantemu co najmniej ośmioro dzieci. Pierwszą córkę, Magdalenę, indeks notuje pod rokiem ślubu, ostatniego syna w 1911 r.
 
-Rodzina przekazuje, że Jadwiga pochodziła z Olsztynka i że w czasie wojny pracowała tam u niemieckiego gospodarza. Akt urodzenia wskazuje jednak Wólkę Lubielską.
+Rodzicami Konstantego byli Antoni Ampulski i Ludwika z Rurków, którzy pobrali się w 1848 r. Rodzicami Julianny byli Stanisław Makarewicz i Ewa z Piecychnów, małżeństwo od 1861 r. z Obrytego.
 
-> Możliwe, że Olsztynek to miejsce jej wojennej pracy, które z czasem zapamiętano jako rodzinne strony. To przypuszczenie.
+## Tło: jedna parafia nad Narwią
+
+Plewica, Janowo, Ostrówek, Wólka Lubielska: wszystkie te wsie leżą dziś w jednej gminie Rząśnik i da się je obejść w jeden dzień. Lubiel był ich wspólnym środkiem. Tu chrzczono, żeniono i grzebano, tu w niedzielę spotykali się ludzie z całej okolicy i tu, przy kościelnej bramie, zaczynała się zapewne niejedna z tych historii.
 
 ## Kronika rodu
 

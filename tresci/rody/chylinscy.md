@@ -1,16 +1,32 @@
 ## Na własnym zagonie
 
-Chylińscy żyli tak jak drobna szlachta zagrodowa północnego Mazowsza: na małym kawałku ziemi, uprawianym własnymi rękami. W aktach nazywa się ich rolnikami, gospodarzami, właścicielami cząstkowymi.
+Przez całe życie Teofil Chyliński był w aktach kimś, kto ma ziemię, ale niewiele. Pisano o nim „rolnik”, „właściciel”, „właściciel cząstkowy”. To ostatnie określenie mówi najwięcej. Oznacza człowieka, do którego należy kawałek wsi: kilka zagonów tu, kilka tam, między zagonami kuzynów i sąsiadów. Tak żyła drobna szlachta północnego Mazowsza. Na dworach patrzono na nią z góry, a ona sama patrzyła z góry na chłopów, choć orała taką samą ziemię takim samym pługiem.
 
-> Ich samych żaden odczytany akt nie nazywa szlachtą. Wprost mówią tak dopiero akty rodów, z których pochodziła Katarzyna, żona Teofila: [Romanów i Wyrzykowskich](romanowie.html). Szlachectwo Chylińskich jest więc prawdopodobne, ale niepotwierdzone.
+> Żaden odczytany akt nie nazywa samych Chylińskich szlachtą. Wprost mówią tak dopiero akty rodów, z których pochodziła Katarzyna, żona Teofila: [Romanów i Wyrzykowskich](romanowie.html). Szlachectwo Chylińskich jest więc prawdopodobne, ale niepotwierdzone.
 
-## Aleksander Teofil i Katarzyna
+## Ślub przed żniwami
 
-Aleksander Teofil Chyliński urodził się około 1844 r. w Nowym Mieście jako syn Franciszka i Marianny z Perzynowskich (nazwisko matki jest w akcie trudne do odczytania). W akcie ślubu ma na imię Aleksander Teofil, później zwykle po prostu Teofil.
+20 lipca 1873 r. w drewnianym kościele w Klukowie stanęli przed księdzem Stanisławem Waśniewskim Aleksander Teofil Chyliński i Katarzyna Elżbieta Roman. On miał 29 lat, ona 22. On przyszedł z Nowego Miasta, ona mieszkała przy ojcu, Rajmundzie Romanie, w Wyrzykach Wielkich. Jego ojciec, Franciszek, i jej matka, Jadwiga, tego dnia już nie doczekali.
 
-20 lipca 1873 r. ożenił się w Klukowie z Katarzyną Elżbietą Roman. On miał 29 lat i był rolnikiem, ona 22 lata i mieszkała przy ojcu, Rajmundzie Romanie, w Wyrzykach Wielkich. Jego ojciec i jej matka już nie żyli. Zapowiedzi ogłoszono w dwóch kościołach, w Klukowie i w Nowym Mieście. Ślubu udzielił ksiądz Stanisław Waśniewski. Oboje młodzi nie umieli pisać.
+Świadkami byli dwaj właściciele z Wyrzyk, ludzie w wieku pięćdziesięciu i czterdziestu lat. Zapowiedzi czytano w dwóch kościołach, w Klukowie i w Nowym Mieście, bo młodzi pochodzili z różnych parafii. Na końcu ksiądz dopisał, że nowożeńcy pisać nie umieją.
 
-Zamieszkali w Wyrzykach Wielkich. Między marcem 1882 a czerwcem 1884 r. przenieśli się do Poniatów Ciborów w parafii Winnica. Mieli jedenaścioro dzieci, choć nie wszystkie przeżyły:
+W tym jednym akcie pan młody nazywa się Aleksander Teofil. Potem pierwsze imię niemal znika i do końca życia jest Teofilem. Nazwisko jego matki, Marianny, zapisano tak, że do dziś czytamy je z wahaniem: Perzynowska, może Pieranowska.
+
+## Brat z Nowego Miasta
+
+Kiedy w 1874 r. Teofil i Katarzyna chrzcili pierwsze dziecko, Klementynę, chrzestnym był Modest Chyliński. Przez następne dwadzieścia trzy lata Modest w naszych aktach milczy.
+
+Odzywa się w lutym 1897 r. w Nowym Mieście, o szóstej wieczorem, jako pan młody. Ma 56 lat i jest kawalerem. Marianna Grzelak ma 26. Oboje uznają przy ślubie syna, Józefa Rafała, który urodził się im w 1892 r. Modest bierze pióro i podpisuje się własną ręką, czego Teofil nie potrafił.
+
+Jego ojciec też miał na imię Franciszek, a wiek pasuje do starszego brata. Modest był więc najpewniej bratem Teofila.
+
+> Jedno się nie zgadza. Akt Modesta podaje, że matka była z domu Kozłowska, a akt Teofila, że Perzynowska. Franciszek mógł mieć dwie żony, ktoś mógł się pomylić albo chodzi o dwóch różnych Franciszków. Dlatego Modesta nie ma jeszcze w drzewie.
+
+## Jedenaścioro dzieci
+
+Młodzi zamieszkali w Wyrzykach Wielkich, we wsi ojca Katarzyny. Przy chrztach stawał szwagier, Józef Roman, a do chrztu trzymała Zuzanna Chmielewska, siostra Katarzyny. Dopiero między marcem 1882 a czerwcem 1884 r. przenieśli się do Poniatów Ciborów w parafii Winnica.
+
+Mieli jedenaścioro dzieci, choć nie wszystkie przeżyły:
 
 | Dziecko | Urodzenie | Co wiemy |
 |---|---|---|
@@ -26,29 +42,29 @@ Zamieszkali w Wyrzykach Wielkich. Między marcem 1882 a czerwcem 1884 r. przenie
 | Władysław | 23 października 1892, Poniaty Cibory | wdowiec po Albinie Raczkowskiej, w 1918 ożenił się z Amelią Sokolnicką |
 | Wacław | 10 października 1897, Poniaty Cibory | dalszych losów nie znamy |
 
-Lata 1889–1891 były dla nich najcięższe: w niecałe trzy lata stracili troje dzieci. Następnemu synowi dali imię po zmarłym Władysławie.
+Pierwszy ślad w nowej wsi jest zarazem śladem kłopotów. Adolfa urodziła się w czerwcu 1884 r. o trzeciej po południu, ale do księgi trafiła dopiero 23 grudnia, dzień przed Wigilią. Ksiądz musiał się z tego wytłumaczyć i zapisał powód: choroba ojca. Teofil wyzdrowiał i żył jeszcze ponad trzydzieści lat.
 
-Narodziny Adolfy zgłoszono dopiero po pół roku. Ksiądz zapisał powód: choroba ojca. Teofil wyzdrowiał i dożył 74 lat.
+Najgorszy był czas między lutym 1889 a wrześniem 1891 r. W niecałe trzy lata stracili troje dzieci. Następnemu synowi dali imię po zmarłym Władysławie i ten drugi Władysław dorósł.
 
-Dwie córki wyszły za mężczyzn mieszkających w Warszawie. Chylińscy mieli więc w mieście krewnych już na początku XX wieku, siedemdziesiąt lat przed przeprowadzką Tadeusza.
+Wiek Teofila w tych zapisach żyje własnym życiem. W 1882 r. ma 36 lat, dwa lata później 38, po kolejnych dwóch już 44, a w 1897 r., przy najmłodszym Wacławie, aż 56. Nikt nikogo nie oszukiwał. Roku urodzenia nikt na co dzień nie potrzebował, więc liczono na oko.
 
-## Modest z Nowego Miasta
+## Dwie córki dla miasta
 
-Chrzestnym Klementyny był w 1874 r. Modest Chyliński. W lutym 1897 r. ten sam człowiek, albo jego imiennik, ożenił się w Nowym Mieście z Marianną Grzelak. Miał 56 lat i był kawalerem, ona miała 26. Przy ślubie uznali syna Józefa Rafała, urodzonego w 1892 r. Modest podpisał się pod aktem własną ręką.
+Klementyna wyszła za mąż po sąsiedzku, w lutym 1898 r., za wdowca starszego od niej o blisko dwadzieścia lat. Została potem chrzestną trojga bratanków i nią trzymała się rodzina.
 
-Jego ojciec miał na imię Franciszek, tak jak ojciec Teofila. Dlatego Modest był najpewniej starszym bratem Teofila. Jedno się nie zgadza: akt Modesta podaje, że matka była z domu Kozłowska, a akt Teofila, że Perzynowska. Franciszek mógł mieć dwie żony albo w jednym z aktów jest pomyłka.
+Dwie młodsze siostry wybrały inaczej. W czerwcu 1902 r. o siódmej wieczorem Marianna poślubiła w Winnicy Stanisława Chrzanowskiego, który mieszkał już w Warszawie. Zapowiedzi czytano tam w kościele św. Antoniego. Teofil był na ślubie i zgodę na małżeństwo córki wyraził ustnie. Zięć podpisał się sam. Cztery lata później Adolfa wyszła za Wincentego Makowskiego, również z Warszawy, i tam urodziły się jej dzieci.
 
-## Poniaty Cibory
+Chylińscy mieli więc w mieście krewnych już na początku XX wieku, siedemdziesiąt lat przed przeprowadzką Tadeusza.
 
-Teofil i Katarzyna spędzili tu resztę życia. Teofil zmarł 29 marca 1917 r. o jedenastej wieczorem, mając 74 lata. Zgon zgłaszał Jan Chyliński, najpewniej syn. Imion rodziców zmarłego nikt już nie umiał podać, więc ksiądz zapisał: „syn niewiadomych z imienia rodziców”. Znamy je tylko dzięki aktowi ślubu sprzed 44 lat.
+## Dwa śluby w tydzień
 
-Katarzyna przeżyła męża o dwa lata. Zmarła około 12 czerwca 1919 r., trzy tygodnie po narodzinach wnuka Tadeusza.
+Jesienią 1905 r. ożenili się dwaj bracia. 22 listopada o piątej po południu Adam poślubił w Pokrzywnicy dwudziestoletnią Marię Lachowską. Dokładnie tydzień później Jan Andrzej stanął przed ołtarzem w Gzach z Franciszką Ksawerą Zaborowską z Mierzeńca, córką Jana i Anny z Janczaków. Według aktu on miał 28 lat, ona 22. W jednych dokumentach jest Franciszką Ksawerą, w innych Ksawerą Franciszką.
 
-## Jan Andrzej, Ksawera i dziewięcioro dzieci
+Obaj bracia osiedli w Poniatach Ciborach i trzymali się razem. Adam świadczył przy zapisach dzieci Jana, Jan z Ksawerą trzymali do chrztu Adamowego syna Ryszarda. Indeks ksiąg wymienia sześcioro dzieci Adama i Marii z tych lat: Michała (1906), Helenę (1908), Henryka (1909), Stanisława (1910), Zygmunta (1912) i Ryszarda Stefana (1915). W 1920 r. urodziła się jeszcze Anna.
 
-Jan Andrzej ożenił się 29 listopada 1905 r. w Gzach, dokładnie tydzień po ślubie brata Adama, z Franciszką Ksawerą Zaborowską z Mierzeńca, córką Jana i Anny z Janczaków. Według aktu on miał 28 lat, ona 22. W aktach raz jest Franciszką Ksawerą, raz Ksawerą Franciszką.
+## Dom Jana i Ksawery
 
-Akty potwierdzają dziewięcioro dzieci. Wszystkie urodziły się w Poniatach Ciborach:
+Akty potwierdzają dziewięcioro dzieci Jana Andrzeja i Ksawery. Wszystkie urodziły się w Poniatach Ciborach:
 
 | Dziecko | Urodzenie | Co wiemy |
 |---|---|---|
@@ -62,35 +78,35 @@ Akty potwierdzają dziewięcioro dzieci. Wszystkie urodziły się w Poniatach Ci
 | Tadeusz | 22 maja 1919 | o dziesiątej, zmarł 18 kwietnia 2007 |
 | Wacława | 16 sierpnia 1920 | o siódmej rano, w czasie Bitwy Warszawskiej |
 
-Wacława przyszła na świat, gdy pobliski Pułtusk był w rękach bolszewików. Według opracowań zajęli miasto 13 sierpnia, a Polacy odbili je 17 sierpnia. Mimo to jeszcze tego samego dnia, o dziesiątej, narodziny zapisano w Winnicy.
+Ta tabela to w pigułce historia kraju. Helena ma w akcie dwie daty, bo Winnica leżała jeszcze w państwie rosyjskim i ksiądz pisał po rosyjsku, według dwóch kalendarzy. Skorowidz, w którym zapisano Wacława we wrześniu 1915 r., jest już po polsku: Rosjanie odeszli tamtego lata. Wacława urodziła się, gdy pobliski Pułtusk zajmowali bolszewicy. Według opracowań weszli do miasta 13 sierpnia, a Polacy odbili je 17 sierpnia. Mimo to o dziesiątej, trzy godziny po porodzie, ojciec z dwoma świadkami był już w kancelarii i córka trafiła do księgi.
 
-W 1917 r. Teofil zmarł 29 marca, a Apolonia urodziła się 16 kwietnia. Dziadek nie doczekał jej o niecałe trzy tygodnie.
+Przy chrztach powtarzają się te same nazwiska: Edward Ślubowski, Szczepan Drążdżewski, Stanisław Chojnacki. To sąsiedzi, którzy szli z Janem do Winnicy i świadczyli przy zapisie. Chrzestną Heleny, Wacława i Apolonii była ciotka Klementyna Chmielewska. Tadeusza trzymali do chrztu Wacław Chyliński i Maria Chrzanowska, najpewniej stryj i ta ciotka, która wyszła za warszawiaka.
 
-Jan Andrzej zmarł 14 lipca 1923 r. o ósmej rano w szpitalu w Pułtusku. Miał 45 lat. Ksawera została sama z dziećmi: najstarsze miało piętnaście lat, najmłodsze niecałe trzy.
+Ksawera młodnieje w aktach w zagadkowy sposób. W 1919 r., przy Tadeuszu, ma 37 lat. Rok później, przy Wacławie, ma 33.
 
-## Krewni i sąsiedzi z Poniatów
+## Odejścia
 
-Przy chrztach powtarzają się te same nazwiska: Edward Ślubowski, Szczepan Drążdżewski, Stanisław Chojnacki. To sąsiedzi, którzy szli z ojcem do Winnicy i świadczyli przy zapisie.
+Teofil zmarł 29 marca 1917 r. o jedenastej wieczorem. Według aktu miał 74 lata. Zgłaszał Jan Chyliński, najpewniej syn. Imion rodziców zmarłego nikt już nie umiał podać, więc ksiądz zapisał: „syn niewiadomych z imienia rodziców”. Znamy je tylko dzięki aktowi ślubu sprzed czterdziestu czterech lat. Niecałe trzy tygodnie później urodziła się wnuczka Apolonia.
 
-W tej samej wsi mieszkał brat Jana Andrzeja, Adam, z żoną Marią z Lachowskich. Był świadkiem przy aktach Janiny i Heleny, a Jan i Ksawera zostali chrzestnymi jego syna Ryszarda. Indeks ksiąg wymienia sześcioro dzieci Adama i Marii z tych lat: Michała (1906), Helenę (1908), Henryka (1909), Stanisława (1910), Zygmunta (1912) i Ryszarda Stefana (1915). W 1920 r. urodziła się jeszcze Anna.
+Katarzyna przeżyła męża o dwa lata. Zmarła około 12 czerwca 1919 r., trzy tygodnie po narodzinach wnuka Tadeusza.
 
-Rodzeństwo trzymało się razem. Chrzestną Heleny, Wacława i Apolonii była siostra Jana Andrzeja, Klementyna Chmielewska. Tadeusza trzymali do chrztu Wacław Chyliński i Maria Chrzanowska, najpewniej stryj i ciotka. Chrzestnym małego Wacława był Władysław, najpewniej też stryj.
+Jan Andrzej zmarł 14 lipca 1923 r. o ósmej rano w szpitalu w Pułtusku. Miał 45 lat. Ksawera została sama z dziećmi: najstarszy syn miał piętnaście lat, najmłodsza córka niecałe trzy.
 
 ## Tadeusz
 
-Tadeusz, przedostatnie dziecko, stracił ojca w wieku czterech lat. Jego żoną została Aleksandra Król z Wypych, daty ich ślubu nie znamy. Rodzina zapamiętała go jako „z Winnicy koło Pułtuska”, bo tam była parafia.
+Tadeusz miał wtedy cztery lata. Jego żoną została Aleksandra [Król](krolowie.html) z Wypych, daty ich ślubu nie znamy. Rodzina zapamiętała go jako „z Winnicy koło Pułtuska”, bo tam była parafia.
 
 Mniej więcej w połowie lat 70., jak wspomina rodzina, Tadeusz i Aleksandra zostawili wieś i przenieśli się do Warszawy, na ulicę Ambaras na Białołęce. Ich syn Jan, urodzony w 1958 r., chodził wtedy do szkoły średniej w Zegrzu.
 
-Tadeusz zabrał ze sobą matkę. Ksawera, która w 1923 r. została sama z dziećmi, na starość zamieszkała u syna i zmarła w domu na Ambaras. Urodziła się około 1882 r., więc jeśli przeprowadzka rzeczywiście przypadła na połowę lat 70., miała już ponad 90 lat.
+Tadeusz zabrał ze sobą matkę. Kobieta, która pół wieku wcześniej została z gromadą dzieci, na starość zamieszkała u syna i zmarła w domu na Ambaras. Urodziła się około 1882 r., więc jeśli przeprowadzka rzeczywiście przypadła na połowę lat 70., miała już ponad 90 lat.
 
-Córce Elżbiecie Tadeusz dał posag. Kupiła za niego z mężem, Stefanem Zawadzkim, ziemię w Nowych Pieścirogach koło Nasielska.
+Córce Elżbiecie Tadeusz dał posag. Kupiła za niego z mężem, Stefanem Zawadzkim, ziemię w Nowych Pieścirogach koło Nasielska. Jest w tym coś z dawnego porządku: sam szedł do miasta, a córce dał na ziemię.
 
 Tadeusz zmarł 18 kwietnia 2007 r. Aleksandra przeżyła go o dwanaście lat i zmarła w 2019 r. w Nowych Pieścirogach.
 
 ## Które Nowe Miasto?
 
-Najpewniej Nowe Miasto nad Soną w powiecie płońskim. Tam mieszkał Modest, syn Franciszka Chylińskiego. Gmina Nowe Miasto sąsiaduje z okolicą Klukowa, a zapowiedzi ogłoszono w tamtejszym kościele, czyli w parafii pana młodego. Dawny słownik geograficzny opisuje je jako osadę, dawniej miasteczko, przy drodze z Pułtuska do Płońska.
+Najpewniej Nowe Miasto nad Soną w powiecie płońskim. Tam mieszkał Modest, syn Franciszka Chylińskiego, i tam czytano zapowiedzi Teofila. Dawny słownik geograficzny opisuje je jako osadę, niegdyś miasteczko, przy drodze z Pułtuska do Płońska.
 
 Skany ksiąg tej parafii zaczynają się w internecie dopiero w 1871 r. Chrztu Teofila z lat 1843–1844 nie da się więc na razie przeczytać.
 
@@ -102,7 +118,7 @@ W rodzinie mówi się, że Chylińscy wyszli ze wsi Chyliny pod Makowem Mazowiec
 
 ## Dlaczego się przenosili
 
-Każdy spadek dzielono między synów, więc działki malały z pokolenia na pokolenie. Młodzi szukali ziemi kilka wsi dalej, a z czasem w miastach. Uwłaszczenie z 1864 r. dało ziemię chłopom, ale drobnej szlachcie nie dało nic.
+Każdy spadek dzielono między dzieci, więc działki malały z pokolenia na pokolenie. Kto miał pięciu synów, zostawiał pięć gospodarstw, z których żadne nie mogło wyżywić rodziny. Młodzi szukali ziemi kilka wsi dalej, przez ożenek albo kupno, a z czasem w miastach. Uwłaszczenie z 1864 r. dało ziemię chłopom. Drobnej szlachcie nie dało nic, bo ona swoją już miała, tyle że za mało.
 
 ## Kronika rodu
 

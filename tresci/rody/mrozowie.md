@@ -1,16 +1,18 @@
 ## Z Porządzia do Wólki Lubielskiej
 
-Mrozowie to chłopi z okolic Wyszkowa. Józef Mróz poślubił w 1851 r. w Wyszkowie Mariannę Świderek. W 1854 r. w Porządziu urodził się ich syn Walenty, a potem, już w Sieczychach w parafii Długosiodło, Józefa (1857), po mężu Prus, Franciszek (1860), zmarły w 1915 r., i Anna (1863).
+Mrozowie to chłopi z lasów i piasków między Wyszkowem a Narwią. W 1851 r. Józef Mróz poślubił w Wyszkowie Mariannę Świderek. Trzy lata później w Porządziu urodził się ich syn Walenty.
 
-Z Sieczych pochodziła też Rozalia Nisio, którą pół wieku później poślubił syn Walentego. Być może rodziny pamiętały się jeszcze z tamtych lat.
+Nie zagrzali tam miejsca. W latach 1857–1863 mieszkali już w Sieczychach, w parafii Długosiodło, i tam przyszli na świat Józefa (1857), po mężu Prus, Franciszek (1860) i Anna (1863). Około 1880 r. rodzina była w Wólce Lubielskiej nad Narwią. Marianna wtedy nie żyła, a Walenty mieszkał przy ojcu.
 
-Około 1880 r. rodzina była już w Wólce Lubielskiej w parafii Lubiel. Marianna wtedy nie żyła, a Walenty mieszkał przy ojcu.
+Trzy wsie w niespełna trzydzieści lat. Żaden akt nie mówi, dlaczego. Zwykle znaczyło to jedno: brak własnej ziemi albo ziemię zbyt małą, żeby się jej trzymać.
+
+Wólka nie była duża. W 1827 r. liczyła dwadzieścia domów i stu osiemnastu mieszkańców. W takiej wsi każdy był komuś świadkiem, kumem albo szwagrem.
 
 ## Walenty i Marianna: jeden ślub, trzy rody
 
 22 listopada 1880 r. o pierwszej po południu Walenty, 26 lat, stanął przed ołtarzem w Lubielu z Marianną Postek, 21 lat. Ślubu udzielił wikariusz Hipolit Orłowski. Ten jeden akt łączy trzy linie: Mrozów, Postków i Wróblów.
 
-Pierwsza córka, Julianna, urodziła się 21 listopada 1881 r. Po niej przyszło jeszcze co najmniej sześcioro dzieci:
+Pierwsza córka, Julianna, urodziła się 21 listopada 1881 r., w przeddzień rocznicy ślubu. Do chrztu trzymała ją ciotka, Józefa Mróz. Po niej przyszło jeszcze co najmniej sześcioro dzieci:
 
 | Dziecko | Urodzenie | Dalsze losy |
 |---|---|---|
@@ -22,33 +24,43 @@ Pierwsza córka, Julianna, urodziła się 21 listopada 1881 r. Po niej przyszło
 | Jan | 1894 | ślub w 1913 r. z Heleną Wawrzyńczak |
 | Franciszka | 1897 | zmarła niezamężna w 1916 r. |
 
-Walenty zmarł w 1900 r., mając 46 lat. Najmłodsza córka miała trzy lata. Zgon zgłosił jego brat Franciszek.
+Troje z siedmiorga nie dożyło piątych urodzin. Jedno nie dożyło nawet imienia.
+
+Walenty zmarł w 1900 r., mając 46 lat. Najmłodsza córka miała trzy lata, Stanisław czternaście. Zgon zgłosił brat zmarłego, Franciszek, ten sam, który urodził się w Sieczychach. Sam zmarł w 1915 r. Marianna została z dziećmi i osiem lat później doczekała ślubu Stanisława.
 
 ## Postkowie i Wróblowie z Obrytego
 
-Józef Postek, syn Piotra i Marianny, urodził się około 1811 r. w Obrytem. Jadwiga Wróbel, córka Tomasza i Marianny z Łachów, urodziła się tam w 1819 r. Cała rodzina przeniosła się potem pod Lubiel. Józef zmarł w 1881 r., rok po ślubie córki. Jadwiga dożyła 1897 r., a jej zgon zgłosili synowie Antoni i Jan.
+Rodzina Marianny przyszła zza miedzy, z parafii Obryte. Józef Postek, syn Piotra i Marianny, urodził się tam około 1811 r., gdy Wielka Armia szykowała się na Moskwę. Jadwiga Wróbel, córka Tomasza i Marianny z Łachów, urodziła się w 1819 r.
+
+Mieszkali w Ciółkowie. Indeks zna czworo ich dzieci: Adama (1841), Stanisława (1844), Antoniego (1847) i Mariannę (1859). Marianna była dzieckiem późnym. Gdy się rodziła, matka miała czterdzieści lat, a najstarszy brat osiemnaście.
+
+Potem przenieśli się pod Lubiel. Józef zmarł w 1881 r., rok po ślubie córki. Jadwiga przeżyła go o szesnaście lat i zmarła w 1897 r. Jej zgon zgłosili synowie Antoni i Jan.
 
 ## Stanisław i Rozalia
 
-Stanisław, syn Walentego, na przełomie stycznia i lutego 1908 r. ożenił się w Długosiodle z Rozalią Nisio z Sieczych. On miał 21 lat, ona 19. Rozalia była córką Stanisława Nisio i Katarzyny z Ordaków.
+Gdy w zimie 1908 r. Stanisław, syn Walentego, szukał żony, znalazł ją w Sieczychach. To ta sama wieś, w której pół wieku wcześniej mieszkali jego dziadkowie i w której urodzili się stryj i ciotki. Może rodziny pamiętały się z tamtych lat.
 
-Urodziła się 22 grudnia 1888 r. o czwartej rano, dwa dni przed Wigilią. Indeks ksiąg Długosiodła wymienia dziewięcioro jej rodzeństwa: Józefa (1883), Franciszka (1891), Antoniego (1893), Jana (1896), Wojciecha (1898), Aleksandra (1900), Józefę (1903) oraz Mariannę i Reginę (1906), zapewne bliźniaczki.
+Rozalia Nisio urodziła się 22 grudnia 1888 r. o czwartej rano, dwa dni przed Wigilią. Była córką Stanisława i Katarzyny z Ordaków. Indeks ksiąg Długosiodła wymienia dziewięcioro jej rodzeństwa: Józefa (1883), Franciszka (1891), Antoniego (1893), Jana (1896), Wojciecha (1898), Aleksandra (1900), Józefę (1903) oraz Mariannę i Reginę (1906), zapewne bliźniaczki.
 
-Ksiądz pomylił się i wpisał panu młodemu ojca Józefa zamiast Walentego, czyli imię dziadka. Inne akty pozwoliły to wyprostować.
+Pobrali się w Długosiodle na przełomie stycznia i lutego. On miał 21 lat, ona 19. Przy zapisie ksiądz się pomylił i jako ojca pana młodego wpisał Józefa, czyli dziadka. Walenty nie żył od ośmiu lat i nie mógł sprostować. Zrobiły to za niego inne akty, ale dopiero po ponad stu latach.
 
 Stanisław i Rozalia mieli czworo dzieci znanych z imienia: Antoniego (1909), Reginę (1910), Czesławę (1917) i Czesława (1922).
 
 ## Czesław i Jadwiga
 
-Czesław Mróz urodził się 3 sierpnia 1922 r. w Wólce Lubielskiej. Chrzestnym był Jan Nisio, brat matki. Pół roku później w tej samej wsi urodziła się Jadwiga Szulejewska. Gdy zapisywano jej narodziny, świadkiem był Stanisław Mróz, ojciec Czesława. Rodziny znały się więc na długo przed tym, zanim dzieci zostały małżeństwem.
+Czesław Mróz urodził się 3 sierpnia 1922 r. w Wólce Lubielskiej. Chrzestnym był Jan Nisio, brat matki. Pół roku później w tej samej wsi urodziła się Jadwiga [Szulejewska](szulejewscy.html). Gdy zapisywano jej narodziny, jako świadek stał obok jej ojca sąsiad, Stanisław Mróz, ojciec Czesława.
 
-Według rodziny Czesław i Jadwiga poznali się na robotach przymusowych w czasie II wojny światowej. Akty pokazują jednak, że urodzili się w tej samej wsi, mogli więc znać się wcześniej, a na robotach dopiero się do siebie zbliżyć. Daty ich ślubu nie znamy. Po wojnie mieszkali w Wólce Wojciechówek.
+Ani on, ani Jan Szulejewski nie mogli wiedzieć, że dzieci z tych dwóch zapisów zostaną kiedyś małżeństwem.
+
+Według rodziny Czesław i Jadwiga poznali się na robotach przymusowych w czasie II wojny światowej. Akty pokazują jednak, że urodzili się w tej samej wsi, mogli więc znać się wcześniej, a na robotach dopiero się do siebie zbliżyć. Dla dwojga dwudziestolatków wywiezionych do obcego kraju ktoś z tej samej Wólki, kto zna tę samą drogę do kościoła, mógł być kimś bardzo bliskim. Daty ich ślubu nie znamy. Po wojnie mieszkali w Wólce Wojciechówek.
 
 > Datę i rodziców Czesława znamy z aktu z 1922 r. To, że jest to właśnie nasz Czesław, wiemy od rodziny, nie z dokumentu. Rozstrzygnąłby to akt ślubu.
 
-## Tło: między Bugiem a Narwią
+## Tło: Puszcza Biała
 
-W drugiej połowie XIX wieku okolice Wyszkowa, Lubiela i Długosiodła należały do zaboru rosyjskiego. Żyło się z niewielkich gospodarstw, zboża, ziemniaków i kilku sztuk bydła. Uwłaszczenie z 1864 r. dało chłopom ziemię, ale działka wystarczała na coraz mniej osób, więc rodziny szukały miejsca w sąsiednich wsiach. Wielu mieszkańców nie umiało pisać i dlatego w aktach stale wraca uwaga o niepiśmiennych świadkach.
+Lubiel, Długosiodło, Obryte i Wyszków leżą na obrzeżach Puszczy Białej, między Narwią a Bugiem. Od średniowiecza były to dobra biskupów płockich. Po wojnach szwedzkich i zarazach wiele wsi opustoszało, więc biskupi ściągali osadników z Kurpiów. Na piaskach rodziło się głównie żyto i ziemniaki, a las dawał opał, miód i zarobek.
+
+W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. dało chłopom ziemię, ale działka wystarczała na coraz mniej osób, więc rodziny szukały miejsca w sąsiednich wsiach. Wielu mieszkańców nie umiało pisać i dlatego w aktach stale wraca uwaga o niepiśmiennych świadkach.
 
 ## Kronika rodu
 

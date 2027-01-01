@@ -1,14 +1,24 @@
 ## Nazwisko w księgach od XVIII wieku
 
-Indeksy parafii Wawrzyszew zapisują Midaków od 1779 r. Urodziły się wtedy Katarzyna, córka Pawła i Barbary, oraz Krystyna, córka Walentego i Magdaleny. W następnych latach pojawiają się rodziny Kazimierza, Macieja i Bartłomieja. Córki wychodziły za Głoskowskich, Augustyniaków, Cuprzaków i Owczarków.
+Gdy w 1779 r. ksiądz z Wawrzyszewa wpisywał do księgi chrzty dwóch dziewczynek, Midakowie byli tu już zapewne u siebie. Jedna, Katarzyna, była córką Pawła i Barbary, druga, Krystyna, córką Walentego i Magdaleny. To dwie osobne rodziny o tym samym nazwisku, więc pierwszy Midak musiał przyjść wcześniej. Kiedy i skąd, nie wiemy.
+
+W następnych latach pojawiają się rodziny Kazimierza, Macieja i Bartłomieja. Córki wychodziły za Głoskowskich, Augustyniaków, Cuprzaków i Owczarków.
 
 Od 1821 r. nazwisko występuje w Wólce Węglowej, a później także w Burakowie, Młocinach, na Bródnie i w Białołęce. Dla całej Warszawy indeks ma kilkaset wpisów.
+
+Jeden z nich szczególnie cieszy. W listopadzie 1844 r. na ślubie Pawła Gołąbka z Franciszką Michalczyk świadkiem był Jędrzej Midak, gospodarz z Wólki Węglowej. Młodzi z tamtego ślubu to przodkowie Reginy [Horoś](horosiowie.html). Ponad sto lat później nazwiska Midak i Horoś spotkały się w małżeństwie.
 
 ## Władysław i Regina
 
 Władysław Midak urodził się 7 lipca 1928 r. w Warszawie. Był synem Franciszka i Kunegundy. Muzeum Powstania Warszawskiego zapisuje go jako żołnierza Armii Krajowej w Grupie „Kampinos”. Latem 1944 r. miał szesnaście lat.
 
-Po wojnie ożenił się z Reginą z domu Horoś. Daty ślubu nie znamy. Regina w sierpniu 1944 r., jako kilkunastoletnia dziewczyna, straciła w Truskawiu ojca i brata. Zmarła 24 lutego 2022 r., mając 92 lata. Oboje spoczywają na Cmentarzu Wawrzyszewskim.
+Grupa „Kampinos” działała w puszczy na północny zachód od miasta. Powstańcy utworzyli tam niewielki wolny obszar, nazywany Rzeczpospolitą Kampinoską, przyjmowali alianckie zrzuty i próbowali pomóc walczącej Warszawie. Utrzymał się do końca września 1944 r. Z Wawrzyszewa i Wólki Węglowej, gdzie od pokoleń mieszkali Midakowie, puszczę było niemal widać.
+
+> Co dokładnie robił Władysław w oddziale i jak się do niego dostał, nie wiemy. Biogram podaje tylko przydział.
+
+Po wojnie ożenił się z Reginą z domu Horoś. Daty ślubu nie znamy. Regina w sierpniu 1944 r., jako kilkunastoletnia dziewczyna, straciła w Truskawiu ojca i brata. Tych dwoje miało więc za sobą to samo lato i tę samą puszczę.
+
+Regina zmarła 24 lutego 2022 r., mając 92 lata. Oboje spoczywają na Cmentarzu Wawrzyszewskim, w miejscu, w którym nazwisko Midak zapisywano od ponad dwustu lat.
 
 > Władysława nie połączyliśmy jeszcze aktami ze starszymi rodzinami Midaków z Wawrzyszewa. Brakuje jego aktu urodzenia i ślubu rodziców. Ojcem mógł być Franciszek urodzony w Wawrzyszewie w marcu 1893 r., syn Józefa i Antoniny z Krawczyków. To na razie tylko trop.
 
@@ -18,11 +28,15 @@ W zbiorach tego samego muzeum jest Tadeusz Bociański „Bomba” (1925–2004),
 
 ## Kajszczakowie i Kordkowie z Gaci
 
-29 stycznia 1889 r. w Babicach pobrali się Paweł Kajszczak i Florentyna Ludwika Kordek. On miał 24 lata i był synem Józefa i Katarzyny z Sucharskich. Ona miała 20 lat i była córką Wincentego i Franciszki ze Smolińskich. Oboje urodzili się w Gaci: Paweł 25 czerwca 1865 r., Florentyna 4 sierpnia 1867 r. Gać to dzisiejsze Radiowo.
+Gać to dzisiejsze Radiowo. Leżała w parafii Babice, po sąsiedzku z Wólką Węglową.
 
-Rodzice Florentyny pobrali się w Babicach 8 listopada 1846 r. Wincenty był synem Stefana Kordka i Katarzyny z Wójcików, a Franciszka córką Wawrzyńca Smolińskiego i Julianny z Głodków, gospodarzy z Gaci.
+Rodzina Kordków zaczyna się tu od ślubu, który wzięli 8 listopada 1846 r. w Babicach Wincenty Kordek i Franciszka Smolińska. On był synem Stefana i Katarzyny z Wójcików, ona córką Wawrzyńca Smolińskiego i Julianny z Głodków, gospodarzy z Gaci. Ich córka Florentyna Ludwika urodziła się 4 sierpnia 1867 r., po dwudziestu latach małżeństwa.
 
-Pawłowi i Florentynie latem 1900 r. urodziła się córka Kunegunda. Miała starsze siostry: Rozalię (1889), Feliksę (1893), Władysławę (1895) i Bronisławę (1898). Rodzina pamięta Kunegundę z Kajszczaków pochowaną na Wawrzyszewie, a matka Władysława Midaka też miała na imię Kunegunda.
+Dwa lata przed nią, 25 czerwca 1865 r., w tej samej wsi przyszedł na świat Paweł Kajszczak, syn Józefa i Katarzyny z Sucharskich. Był jednym z dziewięciorga znanych dzieci, urodzonych między 1852 a 1872 r. Przyszedł na świat rok po uwłaszczeniu, należał więc do pierwszych dzieci wsi, które nie znały pańszczyzny.
+
+Paweł i Florentyna pobrali się w Babicach 29 stycznia 1889 r. On miał 24 lata według aktu, ona 20. Mieli córki: Rozalię (1889), Feliksę (1893), Władysławę (1895), Bronisławę (1898) i urodzoną latem 1900 r. Kunegundę.
+
+Rodzina pamięta Kunegundę z Kajszczaków pochowaną na Wawrzyszewie, a matka Władysława Midaka też miała na imię Kunegunda.
 
 > Czy to ta sama osoba, nie wiadomo. Dopóki nie znajdziemy aktu, traktujemy to jako trop, nie fakt.
 
@@ -30,9 +44,15 @@ Pawłowi i Florentynie latem 1900 r. urodziła się córka Kunegunda. Miała sta
 
 Rodzina pamięta, że na Wawrzyszewie leży wielu Midaków i Horosiów i że to oni władali kiedyś tą ziemią. Wieś miała w różnych czasach innych właścicieli, między innymi warszawskie zakonnice. Chodzi więc zapewne o gospodarstwa, które chłopi dostali na własność po 1864 r. albo uprawiali od pokoleń.
 
+W takim sensie zdanie jest prawdziwe. Właściciele majątku się zmieniali, a ci sami ludzie orali te same pola, żenili się między sobą i kładli się na tym samym cmentarzu.
+
 ## Tło: wsie, do których przyszło miasto
 
-Wawrzyszew, Wólka Węglowa i Gać leżały na północ od dawnej Warszawy, w okolicach dzisiejszych Bielan i Młocin. Bliskość stolicy sprawiała, że część mieszkańców pracowała poza gospodarstwem. Wawrzyszew wszedł w granice miasta 14 maja 1951 r.
+Wawrzyszew jest starszy niż większość dzielnic Warszawy. Pierwsza wzmianka o nim pochodzi z 1367 r. Wawrzyszew, Wólka Węglowa i Gać leżały na północ od dawnego miasta, w okolicach dzisiejszych Bielan i Młocin. Bliskość stolicy sprawiała, że część mieszkańców pracowała poza gospodarstwem.
+
+Wojna przyszła tu już we wrześniu. 19 września 1939 r. pod Wólką Węglową polska kawaleria przebijała się do oblężonej Warszawy. Władysław miał wtedy jedenaście lat, Regina około dziesięciu.
+
+Wawrzyszew wszedł w granice miasta 14 maja 1951 r. Ludzie nigdzie się nie przeprowadzili, a zostali warszawiakami. Na ich polach stanęły potem bloki.
 
 ## Kronika rodu
 

@@ -1,46 +1,54 @@
 ## Horoś, Choroś, Horosz, Chorosz
 
-W księgach to samo nazwisko ma cztery postacie. Przy szukaniu trzeba sprawdzać wszystkie.
+W księgach to samo nazwisko ma cztery postacie. Ksiądz pisał, co usłyszał, a „h” i „ch” dla mazowieckiego ucha brzmiały tak samo. Ten sam człowiek mógł się więc urodzić jako Horoś, ożenić jako Choroś, a ojca mieć Horosza. Przy szukaniu trzeba sprawdzać wszystkie cztery.
 
-## Najdawniejsze ślady
+## Grzegorz, który przyszedł na służbę
 
-W 1816 r. Marianna Horoś, urodzona w 1795 r. córka Mateusza i Agnieszki, wyszła za Józefa Szymankowskiego. W 1828 r. Grzegorz, syn Szczepana i Teresy, ożenił się z Marianną Pachołek.
+Grzegorz nie był stąd. Urodził się około 1801 r. w Dziekanowie w parafii Łomna, nad Wisłą, jako syn gospodarzy Szczepana i Teresy. Do Wólki Węglowej przyszedł na służbę, jako parobek.
 
-Między 1832 a 1848 r. Grzegorzowi i Mariannie urodziło się w Wólce Węglowej siedmioro dzieci: Marianna, Tekla, Franciszka, Małgorzata, Katarzyna, Elżbieta i jedyny znany nam syn, Michał. Córki weszły do rodzin Malitków, Balcerzaków, Kowalskich, Dominiaków i Rockich. Przez nie Horosiowie są spokrewnieni z wieloma dawnymi rodzinami Wólki.
+9 listopada 1828 r. poślubił tam Mariannę Pachołek, 24 lata, córkę miejscowych gospodarzy Franciszka i Ludwiki. Parobek ożenił się z gospodarską córką. Dwadzieścia lat później sam był już rolnikiem.
 
-## Grzegorz z Dziekanowa
+Między 1832 a 1848 r. urodziło im się siedmioro dzieci: Marianna, Tekla, Franciszka, Małgorzata, Katarzyna, Elżbieta i na końcu Michał, jedyny znany nam syn. Sześć córek weszło do rodzin Malitków, Balcerzaków, Kowalskich, Dominiaków i Rockich. Przez nie Horosiowie są spokrewnieni z wieloma dawnymi rodzinami Wólki. Samo nazwisko, o ile wiemy, przeniósł dalej tylko Michał, urodzony szesnaście lat po najstarszej siostrze.
 
-Grzegorz nie był stąd. Urodził się około 1801 r. w Dziekanowie w parafii Łomna, jako syn gospodarzy Szczepana i Teresy. Do Wólki Węglowej przyszedł na służbę, jako parobek. 9 listopada 1828 r. poślubił tam Mariannę, córkę gospodarzy Franciszka i Ludwiki Pachołków. Dwadzieścia lat później był już rolnikiem. Od niego pochodzi nasza linia.
+Nazwisko było w okolicy i przed Grzegorzem. W 1816 r. Marianna Horoś, urodzona w 1795 r. córka Mateusza i Agnieszki, wyszła za Józefa Szymankowskiego. Czy była z nim spokrewniona, nie wiadomo.
 
-## Michał
+## Długie życie Michała
 
-Michał urodził się 16 sierpnia 1848 r. o ósmej wieczorem. 14 lutego 1870 r., mając 21 lat, ożenił się z dziewiętnastoletnią Wiktorią Marianną Szczygulską, córką Franciszka i Heleny z Lisieckich. Jego rodzice już wtedy nie żyli. Wiele ich dzieci zmarło w dzieciństwie. Sam dożył 1933 r. Od lat 80. XIX wieku Horosiowie mieszkali też na Słodowcu, w Burakowie i w Młocinach.
+Michał urodził się 16 sierpnia 1848 r. o ósmej wieczorem. Trzymał go do chrztu Aleksander Pachołek, zapewne krewny matki, fornal z Rudy, czyli woźnica pracujący dworskimi końmi.
 
-W 1848 r. Grzegorz był w Wólce rolnikiem, rodzina mogła więc być wśród 23 gospodarstw uwłaszczonych tam w 1864 r. Listy nazwisk jeszcze nie znaleźliśmy.
+14 lutego 1870 r., mając 21 lat, Michał ożenił się z dziewiętnastoletnią Wiktorią Marianną Szczygulską, córką Franciszka i Heleny z Lisieckich. Jego rodzice już wtedy nie żyli, jej ojciec też nie. Świadkami byli Feliks Malitek i Michał Michalczyk. Malitkowie to jedna z rodzin, do których weszły siostry Michała.
+
+Wiele dzieci Michała i Wiktorii zmarło w dzieciństwie. Sam Michał dożył 1933 r. i osiemdziesięciu czterech lat. Urodził się w czasach pańszczyzny. Gdy przyszło uwłaszczenie, miał piętnaście lat, gdy Polska odzyskała niepodległość, siedemdziesiąt. W jego ostatnich latach kilka kilometrów od Wólki rosło już nowe miejskie osiedle, Bielany.
+
+W 1848 r. Grzegorz był w Wólce rolnikiem, rodzina mogła więc być wśród 23 gospodarstw uwłaszczonych tam w 1864 r. Listy nazwisk jeszcze nie znaleźliśmy. W 1877 r. Michała zapisano jednak jako wyrobnika.
+
+Od lat 80. XIX wieku Horosiowie mieszkali też na Słodowcu, w Burakowie i w Młocinach.
 
 ## Józef i Marianna
 
-Józef, syn Michała i Wiktorii, urodził się 7 września 1877 r. w Wólce. 15 listopada 1899 r. w Babicach ożenił się z Marianną Gryziewską z Gaci, urodzoną 28 czerwca 1879 r. Dwa lata później mieszkali w Gaci, a Józef był wyrobnikiem.
+Józef, syn Michała i Wiktorii, urodził się 7 września 1877 r. o piątej po południu w Wólce. 15 listopada 1899 r. w południe ożenił się w Babicach z dwudziestoletnią Marianną Gryziewską z Gaci. Zamieszkali w jej wsi, a Józef pracował jako wyrobnik.
 
-Rodzice Marianny, Jan Gryziewski z Macierzysza i Katarzyna Ludwicka, pobrali się 25 października 1864 r. Mieli co najmniej jedenaścioro dzieci.
+Marianna urodziła się 28 czerwca 1879 r. o czwartej rano. Jedną z jej chrzestnych była Julianna Kajszczak, z rodziny, o której piszemy przy [Midakach](midakowie.html). W małej wsi wszystkie nazwiska prędzej czy później się spotykają.
+
+Jej rodzice pobrali się 25 października 1864 r., pół roku po uwłaszczeniu. Jan Gryziewski, sierota z Macierzysza, był służącym w Latchorzewie i miał 21 lat. Katarzyna Ludwicka, rok młodsza, była córką gospodarzy z Gaci. Powtórzyła się historia Grzegorza: służący ożenił się z gospodarską córką i sam został rolnikiem. Mieli co najmniej jedenaścioro dzieci.
 
 ## Glinkowie i Gołąbowie
 
-Rodzice Michaliny, Franciszek Glinka i Magdalena Gołąb, pobrali się w Wawrzyszewie 2 września 1878 r. On miał 22 lata, ona 19, oboje byli z Wólki.
+Druga połowa rodziny Reginy to Glinkowie i Gołąbowie z Wólki Węglowej.
 
-Ich rodziny znały się od dawna. Gdy w 1848 r. ojciec Franciszka, Władysław Glinka, żenił się z Zofią Dąbrowską, świadkiem był Paweł Gołąb. To najpewniej ten sam Paweł, którego córka trzydzieści lat później została synową Władysława.
+3 listopada 1844 r. Paweł Gołąbek, 22 lata, ożenił się z osiemnastoletnią Franciszką Michalczyk. Świadkował im gospodarz Jędrzej Midak. Cztery lata później, 12 listopada 1848 r., ten sam najpewniej Paweł Gołąb sam był świadkiem. Żenił się Władysław Glinka, 26 lat, sierota na służbie w Wólce, z Zofią Dąbrowską, córką gospodarzy.
 
-Sam Paweł ożenił się w 1844 r. z Franciszką Michalczyk, a świadkował mu Jędrzej Midak z Wólki Węglowej. Nazwiska Midak, Gołąb i Glinka stały więc obok siebie w księgach na długo przed ślubem Reginy z Władysławem Midakiem.
+Żaden z nich nie mógł wtedy wiedzieć, że trzydzieści lat później zostaną teściami. 2 września 1878 r. syn Władysława, Franciszek Glinka, ożenił się z córką Pawła, Magdaleną. On miał 22 lata, ona 19.
+
+Nazwiska Midak, Gołąb i Glinka stały więc obok siebie w księgach na długo przed ślubem Reginy z Władysławem Midakiem.
 
 ## Bronisław i Michalina
 
-13 września 1925 r. w Wawrzyszewie Bronisław Choroś, robotnik z Gaci, ożenił się z Michaliną Glinką, 23-letnią panną z Wólki. Jego rodzicami byli Józef i Marianna z Gryziewskich, jej Franciszek i Magdalena z Gołębiów.
+Bronisław, syn Józefa i Marianny, urodził się 3 września 1901 r. o piątej po południu w Gaci. Miał młodsze rodzeństwo: Stanisława (1903) i Józefę (1905). Michalina Glinka urodziła się cztery miesiące po nim, 4 stycznia 1902 r. o dziesiątej wieczorem w Wólce Węglowej. Jej matka miała 43 lata.
 
-Bronisław urodził się 3 września 1901 r. o piątej po południu w Gaci, dzisiejszym Radiowie. Na marginesie aktu urodzenia ksiądz dopisał po latach jego ślub z Michaliną, więc to na pewno on. Miał młodsze rodzeństwo: Stanisława (1903) i Józefę (1905).
+13 września 1925 r. w Wawrzyszewie Bronisław, robotnik z Gaci, ożenił się z Michaliną. Na marginesie jego aktu urodzenia ksiądz dopisał po latach ten ślub, więc wiemy na pewno, że to on.
 
-Michalina urodziła się 4 stycznia 1902 r. o dziesiątej wieczorem w Wólce Węglowej.
-
-Bronisław i Michalina mieli córkę Reginę i syna Serafina.
+Mieli córkę Reginę i syna Serafina.
 
 ## 6 sierpnia 1944 r.
 
@@ -48,7 +56,9 @@ Tego dnia w Truskawiu, na skraju Puszczy Kampinoskiej, zginęli Bronisław i jeg
 
 Według rodziny i mieszkańców, których wspomnienia zebrał Mateusz Napieralski w książce „Dawna Wólka Węglowa”, rozstrzelali ich Niemcy. W Warszawie trwał szósty dzień Powstania.
 
-Regina, córka Bronisława i siostra Serafina, miała wtedy około piętnastu lat. Nie wiemy, gdzie była tego dnia. Po wojnie wyszła za Władysława Midaka. Dożyła 92 lat.
+Bronisław miał 42 lata. Jednego dnia rodzina straciła ojca, syna i siostrzeńca.
+
+Regina, córka Bronisława i siostra Serafina, miała wtedy około piętnastu lat. Nie wiemy, gdzie była tego dnia. Po wojnie wyszła za Władysława [Midaka](midakowie.html). Dożyła 92 lat.
 
 ## Kronika rodu
 
