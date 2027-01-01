@@ -103,9 +103,11 @@ Syn Aleksandra i Marii, Ryszard Wojciech, urodził się 3 kwietnia 1946 r. nie w
 
 Według rodziny Ryszard wrócił potem do Warszawy i przez całe życie zawodowe był tu kierowcą autobusu. Zmarł w 2018 r. Jego rodzeństwo, Alicja i Andrzej, zostało w Łodzi do końca życia. Oboje zmarli na Bałutach. Jedno pokolenie Gajewskich podzieliło się więc między dwa miasta.
 
-Rodzina pamięta też, że Aleksander był związany z przemysłem filmowym, zapewne jako specjalista od budowy albo obsługi maszyn. W powojennej Łodzi to możliwe. W 1945 r. otwarto tam wytwórnię filmową przy Łąkowej i zaczęły działać zakłady, które naprawiały, a potem produkowały projektory kinowe, późniejsze Łódzkie Zakłady Kinotechniczne. Człowiek, który w Powstaniu zajmował się łącznością, mógł się znać na takim sprzęcie.
+Rodzina pamięta też, że Aleksander był związany z przemysłem filmowym, zapewne jako specjalista od budowy albo obsługi maszyn. Wnuczka wspomina, że dostał nagrodę od Prexera za osiągnięcia w kinematografii.
 
-> To, że Aleksander pracował przy filmie, wiemy tylko z rodzinnej opowieści. Gdzie i na jakim stanowisku, trzeba dopiero ustalić. Nazwy zakładów podajemy jako tło, nie jako jego miejsce pracy.
+Prexer to Łódzkie Zakłady Kinotechniczne. Zaczęły w 1945 r. od naprawiania zniszczonych projektorów, a potem same je produkowały, jako jedyne w kraju. W większości polskich kin film szedł z łódzkich maszyn. Nazwa Prexer przyjęła się w latach 70., gdy Aleksander zbliżał się do emerytury. Nagroda mogła więc pochodzić z tamtych lat, chyba że rodzina używa późniejszej nazwy na dawniejsze czasy. Człowiek, który w Powstaniu zajmował się łącznością, mógł się znać na takim sprzęcie.
+
+> O pracy przy filmie i o nagrodzie wiemy tylko z rodzinnych wspomnień. Nie wiemy jeszcze, czy Aleksander pracował w samym Prexerze, czy z nim współpracował, za co dokładnie i kiedy go nagrodzono.
 
 Aleksander zmarł 13 czerwca 1994 r., dokładnie w 51. rocznicę ślubu. Spoczywa na Bródnie, w grobie, który jest też symbolicznym grobem jego ojca. Człowiek, po którym nie został żaden akt zgonu, ma więc przynajmniej miejsce, gdzie można zapalić mu świecę.
 
@@ -153,7 +155,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | [Leszno, urodzenie 99/1912](https://metryki.genealodzy.pl/index.php?op=pg&id=1021&sy=1912a&kt=1&plik=0099-0102.jpg) | odczytany |
 | [Biogram „Gniewa”](https://www.1944.pl/powstancze-biogramy/aleksander-gajewski,10680.html) | Muzeum Powstania Warszawskiego |
 | Dzieci Jana Gajowniczka, dzieci Omieckich | z indeksu |
-| Życie w Łodzi, Alicja i Andrzej, praca Aleksandra przy filmie | relacja rodzinna z 2027 r., bez dokumentu |
+| Życie w Łodzi, Alicja i Andrzej, praca Aleksandra przy filmie, nagroda od Prexera | relacja rodzinna z 2027 r., bez dokumentu |
 
 ## Czego jeszcze szukamy
 
@@ -161,6 +163,6 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 - Śmierci Aleksandra Gabriela po 1912 r.
 - Adresu kamienicy z rodzinnej opowieści. Nawet nazwa ulicy bardzo by pomogła.
 - Losów Ludwika i Józefy Mikołajczyków.
-- Zakładu, w którym Aleksander Wiktor pracował przy maszynach filmowych. Pomogłaby legitymacja, świadectwo pracy albo zdjęcie.
+- Śladu nagrody od Prexera: dyplomu, medalu, zdjęcia albo wycinka z gazety. Pomogłaby też legitymacja lub świadectwo pracy Aleksandra Wiktora.
 - Dat życia Alicji i Andrzeja.
 - Lat, w których rodzina mieszkała w Łodzi, i śladu w Pabianicach, o których ktoś w rodzinie wspominał.
