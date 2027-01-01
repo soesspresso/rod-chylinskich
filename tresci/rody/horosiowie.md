@@ -20,7 +20,7 @@ Skoro rodzina gospodarowała w Wólce od lat 30. XIX wieku, mogła być wśród 
 
 ## Józef i Marianna
 
-Józef, syn Michała i Wiktorii, urodził się 7 września 1877 r. w Wólce. 15 listopada 1899 r. w Babicach ożenił się z Marianną Gryziewską z Gaci, urodzoną 28 czerwca 1879 r. Zamieszkali u niej, w Gaci, gdzie Józef pracował jako wyrobnik.
+Józef, syn Michała i Wiktorii, urodził się 7 września 1877 r. w Wólce. 15 listopada 1899 r. w Babicach ożenił się z Marianną Gryziewską z Gaci, urodzoną 28 czerwca 1879 r. Dwa lata później mieszkali w Gaci, a Józef był wyrobnikiem.
 
 Rodzice Marianny, Jan Gryziewski z Macierzysza i Katarzyna Ludwicka, pobrali się 25 października 1864 r. Mieli co najmniej jedenaścioro dzieci.
 
@@ -30,7 +30,7 @@ Rodzice Michaliny, Franciszek Glinka i Magdalena Gołąb, pobrali się w Wawrzys
 
 Ich rodziny znały się od dawna. Gdy w 1848 r. ojciec Franciszka, Władysław Glinka, żenił się z Zofią Dąbrowską, świadkiem był Paweł Gołąb. To najpewniej ten sam Paweł, którego córka trzydzieści lat później została synową Władysława.
 
-Sam Paweł ożenił się w 1844 r. z Franciszką Michalczyk, a świadkował mu Jędrzej Midak z Wólki Węglowej. Nazwiska Midak, Gołąb i Glinka stały więc obok siebie w księgach sto lat przed ślubem Reginy z Władysławem Midakiem.
+Sam Paweł ożenił się w 1844 r. z Franciszką Michalczyk, a świadkował mu Jędrzej Midak z Wólki Węglowej. Nazwiska Midak, Gołąb i Glinka stały więc obok siebie w księgach na długo przed ślubem Reginy z Władysławem Midakiem.
 
 ## Bronisław i Michalina
 

@@ -56,7 +56,7 @@ Dziadek „Gniewa” ze strony matki, Adam z rodu [Wasiaków](rody/wasiakowie.ht
 
 [Horosiowie](rody/horosiowie.html) przyszli z bliska i z niczym. Grzegorz, syn gospodarzy z Dziekanowa, służył w Wólce jako parobek. W listopadzie 1828 r. ożenił się z Marianną Pachołek, córką miejscowych gospodarzy, i został na zawsze. Gdy dwadzieścia lat później rodził się jego syn Michał, ksiądz zapisał Grzegorza już jako rolnika. Od Michała przez Józefa prowadzi prosta droga do Bronisława, robotnika z Gaci.
 
-Ci ludzie żyli ze sobą drzwi w drzwi. W 1844 r. Jędrzej Midak świadkował na ślubie Pawła Gołąbka, pradziadka Reginy Horoś. Sto lat później Regina wyszła za Midaka.
+Ci ludzie żyli ze sobą drzwi w drzwi. W 1844 r. Jędrzej Midak świadkował na ślubie Pawła Gołąbka, pradziadka Reginy Horoś. Ponad sto lat później Regina wyszła za Midaka.
 
 Potem pola się skończyły i miasto stanęło na progu.
 
