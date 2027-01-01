@@ -1,20 +1,32 @@
-Mało kto z nich przybył z daleka. Nie było w tej rodzinie wielkich wypraw ani statków za ocean. Były za to polne drogi, wozy, kościoły o pół dnia marszu i księgi, w których proboszcz zapisywał, kto się urodził, kto ożenił, a kogo pochowano.
+Mało kto z nich przybył z daleka. Nie było w tej rodzinie statków za ocean ani wielkich wypraw. Były za to polne drogi, kościoły o pół dnia marszu i księgi, w których proboszcz zapisywał, kto się urodził, kto ożenił, a kogo pochowano.
 
-Szli krótkimi krokami, kilka wsi na pokolenie. Trwało to dwieście lat z okładem, zanim ich ścieżki zbiegły się w Warszawie.
+Szli krótkimi krokami, kilka wsi na pokolenie. Byli wśród nich właściciele kawałka pola i ludzie bez ziemi, parobek plebański, kamerdyner, szynkarz, stolarze, krawcowa i służąca. Trwało to dwieście lat z okładem, zanim ich ścieżki zbiegły się w Warszawie.
+
+Prawie nikt z nich nie zostawił listu ani pamiętnika. Zostały akty: kilkanaście linijek atramentu, godzina, wiek, zawód, imiona świadków. Tyle wystarczy, żeby kogoś zobaczyć przez chwilę.
 
 ## Kobieta, która przeżyła Polskę
 
-Najdalej, dokąd sięga nasza pamięć, stoi Marianna Mieszkowska. Urodziła się około 1759 r., gdy na tronie siedział jeszcze August III. Żyła tak długo, że państwo, w którym przyszła na świat, zdążyło zniknąć z mapy. Umarła w grudniu 1842 r. w Głodowie, w wieku osiemdziesięciu trzech lat.
+Najdalej, dokąd sięga nasza pamięć, stoi Marianna Mieszkowska. Urodziła się około 1759 r., gdy na tronie siedział jeszcze August III. Jej rodzice, Jacek i Marianna, byli dziedzicami cząstkowymi z Mieszek Kuligów, czyli mieli nie wieś, lecz jej kawałek. Żyła tak długo, że państwo, w którym przyszła na świat, zdążyło zniknąć z mapy. Umarła 19 grudnia 1842 r. w Głodowie jako wdowa po Stanisławie Romanie. Według aktu miała osiemdziesiąt trzy lata.
 
-Jej syn, Rajmund Roman, umiał coś, czego nie umiała większość sąsiadów. 28 listopada 1832 r. w Klukowie wziął pióro i podpisał własny akt ślubu. Jego żona, Jadwiga Wyrzykowska, miała osiemnaście lat. Ochrzczono ją w październiku 1814 r., w porze świętej Jadwigi, i zapewne po niej dostała imię.
+Jej syn, Rajmund Roman, urodził się w styczniu 1809 r. Przy chrzcie dopisano mu łacińskie „nobilis”, szlachcic. Umiał też coś, czego nie umiała większość sąsiadów: 28 listopada 1832 r. w Klukowie wziął pióro i podpisał własny akt ślubu. Jego żona, Jadwiga Wyrzykowska, miała osiemnaście lat. Ochrzczono ją w październiku 1814 r., w porze świętej Jadwigi, i zapewne stąd miała imię.
 
-W Głodowie urodziło im się dziewięcioro dzieci. Ostatnia, Katarzyna, przyszła na świat 24 listopada 1851 r. o pierwszej po południu. Dwadzieścia dwa lata później wyszła za młodego rolnika z Nowego Miasta, Aleksandra Teofila Chylińskiego. Od nich zaczyna się to, co o Chylińskich wiemy na pewno.
+W Głodowie urodziło im się dziewięcioro dzieci. Trzech chłopców zmarło, zanim zdążyli podrosnąć. Ostatnia, Katarzyna, przyszła na świat 24 listopada 1851 r. o pierwszej po południu. Dwadzieścia dwa lata później wyszła za rolnika z Nowego Miasta, Aleksandra Teofila Chylińskiego. Ani ona, ani mąż nie umieli się podpisać. Córka człowieka, który sam podpisał swój ślub, przy własnym już tego nie potrafiła.
 
 ## Szlachta, która sama orała
 
 [Chylińscy](rody/chylinscy.html), [Romanowie i Wyrzykowscy](rody/romanowie.html) mieli bardzo mało ziemi. Romanów i Wyrzykowskich akty nazywają szlachtą, a Chylińscy najpewniej też nią byli. Tyle że herb nie ciągnął pługa. Dziedzic cząstkowy wychodził w pole tak samo jak jego sąsiad chłop, a po jego śmierci pole dzielono między dzieci i każdemu przypadało mniej.
 
-Teofil i Katarzyna spakowali więc dobytek i z Wyrzyk Wielkich przenieśli się do Poniatów Ciborów. Tam urodziło się ich kolejnych siedmioro dzieci i tam przyszło im żegnać najmłodsze: w niecałe trzy lata, między 1889 a 1891 r., pochowali troje. Następnemu synowi dali imię po zmarłym Władysławie.
+Teofil i Katarzyna zaczynali w Wyrzykach Wielkich. Gdy w 1874 r. chrzcili pierwszą córkę, Klementynę, chrzestnym był Modest Chyliński, najpewniej starszy brat Teofila. Modest wraca w księgach po dwudziestu trzech latach. W lutym 1897 r. kawaler tego imienia, pięćdziesięciosześcioletni rolnik, bierze w Nowym Mieście ślub z dwudziestosześcioletnią Marianną Grzelak. Oboje uznają przy tym syna, Józefa Rafała, który ma już cztery lata. Pod aktem Modest podpisuje się sam.
+
+Między 1882 a 1884 r. Teofil i Katarzyna przenieśli się do Poniatów Ciborów pod Winnicą. Pierwszy ślad po nich w nowej wsi jest niepozorny. Adolfa urodziła się tam w czerwcu 1884 r., a zapisano ją dopiero tuż przed Wigilią. Ksiądz podał powód spóźnienia: choroba ojca.
+
+Teofil wyzdrowiał, ale kilka lat później przyszedł najgorszy czas. W lutym 1889 r. umarł dwumiesięczny Władysław. We wrześniu następnego roku ośmiomiesięczna Julia. Rok później córka urodziła się martwa. Kolejnemu synowi dali imię po zmarłym Władysławie i ten dorósł.
+
+Jesienią 1905 r. ożenili się dwaj bracia, jeden tydzień po drugim. Adam stanął przed ołtarzem w Pokrzywnicy 22 listopada, Jan Andrzej w Gzach 29 listopada. Zamieszkali w jednej wsi i trzymali sobie nawzajem dzieci do chrztu albo świadczyli przy zapisach. Dwie siostry wybrały inaczej i wyszły za mężczyzn z Warszawy. Miasto pojawiło się więc w rodzinie na długo przed wielką przeprowadzką.
+
+Jan Andrzej i jego żona Ksawera doczekali się co najmniej dziewięciorga dzieci. Edmund urodził się w pierwszych dniach wojny, w sierpniu 1914 r. Wacława przyszła na świat 16 sierpnia 1920 r. o siódmej rano, kiedy pobliski Pułtusk zajmowali bolszewicy. Mimo to o dziesiątej jej ojciec i dwaj świadkowie byli już w kancelarii w Winnicy, a ksiądz pisał akt.
+
+W lipcu 1923 r. Jan Andrzej zmarł w szpitalu w Pułtusku. Najstarszy syn miał piętnaście lat, najmłodsza córka niecałe trzy. Tadeusz, przedostatni, miał cztery.
 
 W rodzinie powtarza się, że Chylińscy wyszli ze wsi Chyliny pod Makowem Mazowieckim.
 
@@ -24,39 +36,97 @@ W rodzinie powtarza się, że Chylińscy wyszli ze wsi Chyliny pod Makowem Mazow
 
 [Królowie](rody/krolowie.html) nie oddalali się od dzwonów w Pniewie. Wielądki, Zdziebórz, Wypychy: trzy pokolenia, trzy wsie, jeden kościół.
 
-Latem 1889 r. Janowi Królowi umarła żona, Małgorzata. Został z dziećmi, z których jedno, Władysław, miało sześć lat. Dziesięć tygodni później Jan stał już przed ołtarzem z Józefą Skoczeń. Nie musiało to znaczyć, że szybko zapomniał. Gospodarstwo i dzieci nie mogły czekać.
+W lutym 1883 r. Janowi Królowi i Małgorzacie urodził się w Zdzieborzu, w domu pod numerem pierwszym, syn Władysław. Do chrztu trzymał go Teofil Skoczeń. Nazwisko chrzestnego warto zapamiętać.
 
-Z tych dwóch małżeństw wyrosły dwie gałęzie. Władysław, syn Małgorzaty, ożenił się z Marianną z rodu [Dygów](rody/dygowie.html), a ich córka Aleksandra została żoną Tadeusza Chylińskiego. Od Bolesława, syna Józefy, pochodził ksiądz Zdzisław Król. Aleksandra i ksiądz mieli jednego dziadka i dwie różne babcie.
+Latem 1889 r. Małgorzata umarła. Jan został z dziećmi, a Władysław miał sześć lat. Dziesięć tygodni później Jan stał już w Barcicach przed ołtarzem z dwudziestoczteroletnią Józefą, także z domu Skoczeń. Nie musiało to znaczyć, że szybko zapomniał. Gospodarstwo i dzieci nie mogły czekać.
 
-Według rodziny Aleksandra i Tadeusz w połowie lat siedemdziesiątych zamienili wieś na warszawską Białołękę. Zabrali ze sobą jego matkę, Ksawerę, wdowę od ponad pół wieku.
+Dzieci z obu małżeństw było co najmniej piętnaścioro. Gdy w 1907 r. rodził się najmłodszy, Bolesław, jego ojciec miał pięćdziesiąt dwa lata, a najstarsza siostra dobiegała trzydziestki.
+
+Z tych dwóch małżeństw wyrosły dwie gałęzie. Władysław, syn Małgorzaty, ożenił się z Marianną z rodu [Dygów](rody/dygowie.html), a ich córka Aleksandra została żoną Tadeusza Chylińskiego. Od Bolesława, syna Józefy, pochodził ksiądz Zdzisław Król. Rodzina od dawna mówiła, że ksiądz był krewnym Aleksandry. Akty przyznały jej rację: mieli jednego dziadka i dwie różne babcie.
+
+Według rodziny Aleksandra i Tadeusz mniej więcej w połowie lat siedemdziesiątych zamienili wieś na warszawską Białołękę. Zabrali ze sobą jego matkę, Ksawerę, wdowę od ponad pół wieku. Jeśli pamięć nie myli dat, miała wtedy już ponad dziewięćdziesiąt lat.
 
 ## Świadek przy kołysce
 
-[Mrozowie](rody/mrozowie.html) szli z Porządzia przez Sieczychy i około 1880 r. zatrzymali się w Wólce Lubielskiej. Ziemię mieli od niedawna na własność, ale i tu było jej coraz mniej na coraz więcej rąk.
+[Mrozowie](rody/mrozowie.html) szli z Porządzia przez Sieczychy i około 1880 r. byli już w Wólce Lubielskiej. Wtedy, 22 listopada o pierwszej po południu, Walenty Mróz ożenił się w Lubielu z Marianną Postek. On miał dwadzieścia sześć lat, ona dwadzieścia jeden.
 
-W tej samej wsi mieszkali [Szulejewscy](rody/szulejewscy.html). W lutym 1923 r., o piątej rano, urodziła im się córka Jadwiga. Gdy ojciec zgłaszał ją w kancelarii, obok niego jako świadek stał sąsiad, Stanisław Mróz. W domu Stanisława był wtedy półroczny Czesław.
+Przez następne siedemnaście lat rodziły im się dzieci, co najmniej siedmioro, i nie wszystkie zostawały. Sam Walenty umarł w 1900 r., w wieku czterdziestu sześciu lat. Najmłodsza córka miała wtedy trzy lata.
 
-Żaden z mężczyzn nie mógł wiedzieć, że właśnie zapisano przyszłą synową jednego z nich. Po latach Jadwiga i Czesław zostali małżeństwem.
+Jego syn Stanisław w 1908 r. ożenił się z Rozalią Nisio z Sieczych, ze wsi, w której pół wieku wcześniej mieszkali jego dziadkowie. Ksiądz w Długosiodle pomylił się i wpisał mu za ojca Józefa, czyli dziadka. Jedno imię w jednej rubryce, a po stu latach trzeba było innych aktów, żeby je wyprostować.
 
-## Od kolonisty do powstańca
+W tej samej Wólce mieszkali [Szulejewscy](rody/szulejewscy.html). 22 lutego 1923 r. o piątej rano urodziła im się córka Jadwiga. Gdy zapisywano ją w księdze, jako świadek stał obok sąsiad, Stanisław Mróz. Jego syn Czesław miał wtedy pół roku.
+
+Żaden z mężczyzn nie mógł wiedzieć, że właśnie zapisano przyszłą synową jednego z nich. Według rodziny Czesław i Jadwiga poznali się dopiero na robotach przymusowych w czasie wojny. Akty pokazują, że urodzili się w jednej wsi. Jadwigę rodzina zapamiętała zresztą jako dziewczynę z Olsztynka. Może to ślad miejsca, w którym pracowała u niemieckiego gospodarza.
+
+> To, że Czesław z aktu z 1922 r. jest naszym Czesławem, wiemy od rodziny. Aktu ślubu jeszcze nie znaleźliśmy.
+
+## Lokaj, szynkarz, kamerdyner
 
 Kawał drogi przeszli [Gajewscy](rody/gajewscy.html). Najprawdopodobniej nazywali się kiedyś Gajowniczek i gospodarowali na cudzej ziemi w Żebraczce pod Łukowem.
 
-Feliks, urodzony w 1835 r., nie został przy pługu. Był lokajem i kamerdynerem w dworze nad Wisłą, potem dzierżawił wyszynk, stał za szynkwasem w Skolimowie i w końcu wrócił do dworu. Żenił się trzy razy, dwie żony pochował. Umarł przed czterdziestymi siódmymi urodzinami, a najmłodszy syn miał wtedy nieco ponad dwa lata.
+Feliks urodził się tam 20 lutego 1835 r. Nie został przy pługu. W 1861 r. był już lokajem we dworze w Potyczy nad Wisłą i nazywał się Gajewski. Umiał się podpisać. Tego roku ożenił się z Kunegundą Bozacką, która służyła w tym samym dworze jako panna młodsza. Trzy lata później akt nazywa go kamerdynerem, a gdy w 1866 r. urodziła się córka Barbara, do chrztu trzymali ją Julian i Martyna Minasowiczowie. To nazwisko właścicieli Potyczy.
 
-Synowie zostali stolarzami i zamieszkali w Warszawie. Wnuk, Aleksander Wiktor, ożenił się w czerwcu 1943 r. z Marią [Godlewską](rody/godlewscy.html), w okupowanym mieście, w kościele na Czerniakowie. Rok później poszedł do Powstania. Miał pseudonim „Gniew”.
+Kunegunda zmarła w 1868 r. Z trojga dzieci żyła już tylko Barbara, niespełna półtoraroczna. Jesienią Feliks ożenił się z wdową, Józefą Kondratowicz. Mniej więcej wtedy dwór zmienił właściciela, a Feliks odszedł na swoje i w Piasecznie pod Warką wziął w dzierżawę wyszynk.
 
-Maria była córką robotnika z Solca. Jej rodziców, Aleksandra i Natalię, znaliśmy od dawna, ale dziadków, Andrzeja i Paulinę, wskazała dopiero ciotka, która w 1910 r. zaniosła do chrztu jej najstarszą siostrę.
+Wiosna 1870 r. zmieściła się w czterech zapisach. 16 marca urodziła się córka. 19 marca zmarła. 4 kwietnia zmarła jej matka. 14 czerwca Feliks wziął trzeci ślub, z Marianną Godzińską, córką kowala z Obór.
 
-Dziadek „Gniewa” ze strony matki, Adam z rodu [Wasiaków](rody/wasiakowie.html), też przyszedł z daleka: aż spod Kutna. Ale jego żona Anna szła jeszcze dłużej. Urodziła się za granicą, w Sokolnikach pod Wrześnią, w zaborze pruskim. Jej rodzice, ludzie na służbie, przeszli tam z zaboru rosyjskiego, po kilkunastu latach wrócili i wędrowali za pracą na wschód, od wsi do wsi. Anna zaszła najdalej, do Warszawy.
+Z Marianną miał troje dzieci, które dorosły: Gabrielę, Aleksandra i Klemensa. Kolejne akty nazywają go rolnikiem, szynkarzem w Skolimowie, a w końcu znowu kamerdynerem w Potyczy. Zmarł tam 18 stycznia 1882 r. jako lokaj, przed czterdziestymi siódmymi urodzinami. Najmłodszy syn miał nieco ponad dwa lata. Wieś, służba, własny interes i z powrotem służba: całe to koło zamknęło się w niespełna czterdziestu siedmiu latach.
+
+## Jak się wchodzi do miasta
+
+Do Warszawy pierwsze poszły kobiety. Barbara w 1891 r. była służącą przy Szpitalnej i wyszła za czeladnika szewskiego z Piwnej. Wdowa po Feliksie w 1895 r. mieszkała w mieście jako wyrobnica, razem z córką Gabrielą. Gabriela wyszła za ślusarza, Edwarda Omieckiego, i osiadła na Mokotowie.
+
+Bracia przyszli po siostrach. Obaj zostali stolarzami, obaj na początku mieszkali na Mokotowie, wtedy jeszcze wsi, i obaj mieli na ślubie tego samego świadka, szwagra Omieckiego. Klemens ożenił się w 1901 r., Aleksander Gabriel w 1903 r., z krawcową Marianną Wasiak.
+
+Dalej prowadzą adresy z metryk dzieci. Aleksander: Nowolipie 67, potem 61, potem Smocza 1. Klemens: Nowolipie 74. Żadnego własnego domu w tych zapisach nie widać, choć rodzina pamięta opowieść o kamienicach. Widać stolarza, który co parę lat przenosi się o kilka bram dalej.
+
+Według rodziny Aleksander Gabriel zginął w czasie I wojny światowej. Aktu nie ma. Jego żona zmarła w 1930 r. jako wdowa.
+
+## Skąd się wzięła krawcowa
+
+Marianna Wasiak wniosła do rodziny dwie drogi, jedną spod Kutna, drugą z zaboru pruskiego.
+
+[Wasiakowie](rody/wasiakowie.html) zaczynają się od człowieka o trzech nazwiskach. Kazimierz z Miłonic był raz parobkiem, raz gospodarzem, na koniec parobkiem plebańskim. Imion jego rodziców nikt przy ślubie nie umiał podać. W styczniu 1830 r. przyniósł do chrztu dwudniowego syna Piotra i ksiądz zapisał go jako Okunia. Gdzie indziej jest Wasiakiem, a w akcie zgonu żony „Wasiakiem alias Michalskim”. Michalska była z domu Tekla, jego żona, więc może sąsiedzi przezwali go po jej rodzinie. Ona sama za młodu bywa w księgach „Antkówną”, najpewniej po ojcu, Antku Michalskim. Przez te przezwiska chrzest Piotra długo wydawał się zaginiony.
+
+Rok 1839 był dla Kazimierza ciężki. W styczniu zmarła dwumiesięczna córka Józefa. 14 marca o dziesiątej rano zmarła żona, Tekla. Jeszcze tego samego roku Kazimierz ożenił się z wdową Anną.
+
+Piotr też był parobkiem. W styczniu 1851 r., jako młody sierota, ożenił się z Antoniną Sobczak, sierotą osiemnastoletnią, służącą we dworze. Ostatnią zapowiedź ogłoszono w niedzielę 26 stycznia, a o pierwszej po południu tego samego dnia spisywano już akt ślubu. Mieli co najmniej dziewięcioro dzieci. Kolejne rodziły się w kolejnych wsiach, bo rodzina szła za pracą. Piotr zmarł w 1899 r. w Głogowej. Antonina przeżyła go o dziewięć lat i zmarła w tej samej wsi, 24 czerwca 1908 r. o ósmej rano.
+
+Ich syn Adam trafił do Warszawy zapewne przez wojsko. 3 lutego 1884 r. o siódmej wieczorem, jako żołnierz rezerwy, brał ślub w kościele św. Aleksandra. Pod rosyjskim tekstem podpisał się po polsku, własną ręką: Adam Wasiak. O pannie młodej zapisano, że pisać nie umie. Dwa lata później był urzędnikiem komory celnej. Na starość akt nazywa go robotnikiem.
+
+## Przez granicę i z powrotem
+
+Panna młoda, Anna Piechalak, była służącą i miała za sobą dłuższą drogę niż mąż.
+
+Jej rodzice pobrali się najpewniej w listopadzie 1841 r. w Szymanowicach nad Prosną, w zaborze rosyjskim. Józef Piechalak był komornikiem, chłopem bez własnej ziemi. Marianna Piwońska miała dziewiętnaście lat. Świadkami byli obaj ojcowie, gospodarz Wojciech i okupnik Józef.
+
+Kilka lat później młodzi mieszkali już za granicą, w Sokolnikach pod Wrześnią, w państwie pruskim. To w linii prostej dwadzieścia kilka kilometrów, ale między jedną a drugą wsią kończyło się jedno państwo i zaczynało drugie. W Sokolnikach ochrzczono pięcioro ich dzieci i tam, około 1858 r., urodziła się Anna.
+
+Na początku lat sześćdziesiątych byli z powrotem w zaborze rosyjskim, w Bowyczynach, a w 1867 r. w Błoniu pod Krośniewicami, na służbie. Z każdym zapisem widać ich dalej na wschód. Józef zmarł, zanim syn Antoni ożenił się w 1874 r. Marianna pracowała jako robotnica, a na koniec zamieszkała u córki w Witowie. Zmarła 16 maja 1894 r. Akt daje jej dziewięćdziesiąt pięć lat. Naprawdę miała około siedemdziesięciu dwóch.
+
+Anna zaszła najdalej, do Warszawy. Przeżyła męża o osiem lat i córkę Mariannę o niespełna cztery miesiące. Zmarła w listopadzie 1930 r. na Targówku.
+
+## „Syn niewiadomych rodziców”
+
+W tych księgach ciągle ktoś czegoś nie wie. Gdy umierał Teofil Chyliński, zgłaszający nie potrafili podać imion jego rodziców. Przy Piotrze Wasiaku zapisano to samo, przy jego żonie Antoninie też, i przy Mariannie Piechalakowej. Dwa pokolenia wystarczały, żeby imię zniknęło z rodziny. Wracało dopiero wtedy, gdy ktoś odnalazł akt ślubu sprzed czterdziestu czy pięćdziesięciu lat.
+
+Z wiekiem było podobnie. Teofil w 1882 r. ma według aktu trzydzieści sześć lat, dwa lata później trzydzieści osiem, a po kolejnych dwóch już czterdzieści cztery. Nikt nikogo nie oszukiwał. Liczono na oko, bo rok urodzenia na co dzień nie był do niczego potrzebny.
+
+Nawet daty były podwójne. Rosyjskie prawo trzymało się kalendarza juliańskiego, a Kościół i sąsiedzi gregoriańskiego, więc ksiądz pisał obie. Ślub Adama i Anny ma w akcie datę 22 stycznia i 3 lutego naraz.
+
+## Ciotka z Solca
+
+Syn stolarza ze Smoczej i krawcowej, Aleksander Wiktor Gajewski, ożenił się 13 czerwca 1943 r. z Marią [Godlewską](rody/godlewscy.html), w okupowanym mieście, w kościele na Czerniakowie. Rok później poszedł do Powstania. Był sierżantem, zastępcą szefa łączności w zgrupowaniu „Gurt”, i miał pseudonim „Gniew”. Po kapitulacji trafił do niewoli. Nowolipie i Smocza, ulice jego dzieciństwa, już wtedy nie istniały. Znalazły się w getcie, które Niemcy zrównali z ziemią.
+
+Maria była córką robotnika. Jej rodziców, Aleksandra i Natalię, znaliśmy od dawna, ale dalej droga się urywała. Pomogła ciotka. W maju 1910 r. narodziny najstarszej siostry Marii, Ireny, zgłosiła w parafii nie matka ani ojciec, lecz Józefa Gębska, żona zduna, i to ona trzymała dziecko do chrztu. Dwa lata wcześniej Józefa Godlewska, córka Andrzeja i Pauliny, wyszła właśnie za zduna Gębskiego. Ta jedna przysługa, oddana bratu, po stu kilkunastu latach wskazała nam dziadków Marii.
 
 ## Ci, do których przyszło miasto
 
 [Midakowie](rody/midakowie.html) nie musieli nigdzie iść. W Wawrzyszewie ich nazwisko pojawia się w 1779 r., w Wólce Węglowej w 1821 r. Warszawa była wtedy gdzieś za polami.
 
-[Horosiowie](rody/horosiowie.html) przyszli z bliska. Grzegorz, syn gospodarzy z Dziekanowa, służył w Wólce jako parobek. W listopadzie 1828 r. ożenił się z Marianną Pachołek, córką miejscowych gospodarzy, i został na zawsze. Gdy dwadzieścia lat później rodził się jego syn Michał, ksiądz zapisał Grzegorza już jako rolnika. Od Michała przez Józefa prowadzi prosta droga do Bronisława, robotnika z Gaci.
+[Horosiowie](rody/horosiowie.html) przyszli z bliska. Grzegorz, syn gospodarzy z Dziekanowa, służył w Wólce jako parobek. W listopadzie 1828 r. ożenił się z Marianną Pachołek, córką miejscowych gospodarzy. Gdy dwadzieścia lat później rodził się jego syn Michał, ksiądz zapisał Grzegorza już jako rolnika. Od Michała przez Józefa prowadzi prosta droga do Bronisława, robotnika z Gaci.
 
-Ci ludzie żyli ze sobą drzwi w drzwi. W 1844 r. Jędrzej Midak świadkował na ślubie Pawła Gołąbka, pradziadka Reginy Horoś. Ponad sto lat później Regina wyszła za Midaka.
+Ci ludzie żyli ze sobą drzwi w drzwi. W 1844 r. Paweł Gołąb żenił się w Wawrzyszewie, a świadkował mu gospodarz Jędrzej Midak. Cztery lata później najpewniej ten sam Paweł był świadkiem, gdy żenił się Władysław Glinka. Po trzydziestu latach córka jednego wyszła za syna drugiego. Wnuczką tej młodej pary była Regina Horoś, która ponad sto lat po tamtym pierwszym weselu została żoną Midaka.
 
 Potem pola się skończyły i miasto stanęło na progu.
 
@@ -64,7 +134,9 @@ Potem pola się skończyły i miasto stanęło na progu.
 
 ## Co ich gnało
 
-Ziemia, która przy każdym spadku robiła się mniejsza. Miłość albo rozsądek, zwykle o jedną parafię dalej. Praca: dwór, szynk, warsztat, a na końcu miasto. I wojny, które nikogo nie pytały o zdanie. Rodzina pamięta śmierć Aleksandra Gabriela Gajewskiego w pierwszej z nich i roboty przymusowe w drugiej.
+Ziemia, która przy każdym spadku robiła się mniejsza. Miłość albo rozsądek, zwykle o jedną parafię dalej. Praca: dwór, szynk, warsztat, a na końcu miasto. I wojny, które nikogo nie pytały o zdanie. Rodzina pamięta śmierć Aleksandra Gabriela w pierwszej z nich i roboty przymusowe w drugiej.
+
+Wielkich nazwisk prawie tu nie ma. Są za to ludzie, którzy przychodzili do kancelarii jako świadkowie, trzymali cudze dzieci do chrztu i zgłaszali śmierć sąsiada. Bez nich połowy tej historii nie dałoby się odczytać.
 
 ## Miejsca, w których księgi milczą
 
@@ -72,9 +144,11 @@ Nie wszystko da się odczytać. Wciąż nie wiemy:
 
 - skąd naprawdę wyszli Chylińscy i które Nowe Miasto zapisano w akcie,
 - kiedy i dlaczego Gajowniczkowie stali się Gajewskimi,
+- co stało się z Aleksandrem Gabrielem po 1912 r.,
 - gdzie i kiedy pobrali się Czesław Mróz i Jadwiga Szulejewska,
+- skąd u Kazimierza Wasiaka wziął się Okuń i gdzie leży jego rodzinny Drozdów,
 - jak Władysław Midak łączy się ze starszymi Midakami z Wawrzyszewa.
 
 Może odpowiedź leży w archiwum. A może w czyjejś szufladzie, na odwrocie starej fotografii.
 
-> Ta opowieść ma literacki ton, ale wydarzenia, daty i miejsca pochodzą z aktów, indeksów metryk albo zapisów muzeum i cmentarza. Słowa „według rodziny”, „prawdopodobnie”, „zapewne” i „może” oznaczają trop lub domysł bez dokumentu.
+> Ta opowieść ma literacki ton, ale wydarzenia, daty i miejsca pochodzą z aktów, indeksów metryk albo zapisów muzeum i cmentarza. Słowa „według rodziny”, „najpewniej”, „prawdopodobnie”, „zapewne” i „może” oznaczają trop lub domysł bez dokumentu.

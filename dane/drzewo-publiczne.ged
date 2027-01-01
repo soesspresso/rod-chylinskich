@@ -1752,6 +1752,9 @@
 2 GIVN Piotr
 2 SURN Wasiak
 1 SEX M
+1 BIRT
+2 DATE 15 JAN 1830
+2 PLAC Miłonice
 1 DEAT Y
 2 DATE 30 JUL 1899
 2 PLAC Głogowa
@@ -1759,6 +1762,9 @@
 1 RIN MH:I500130
 1 _UID 6B31182EBEB07DB2FDE51F57D302C6E8
 1 FAMC @F500103@
+1 SOUR @S500020@
+2 PAGE Urodzenia, akt 1/1830 (ojciec zapisany jako Okuń)
+2 QUAY 2
 0 @I500131@ INDI
 1 _UPD 27 DEC 2026 07:53:10 GMT -0600 
 1 NAME Antonina /Sobczak/
@@ -1766,11 +1772,19 @@
 2 SURN Sobczak
 2 _MARNM Wasiak
 1 SEX F
+1 BIRT
+2 DATE ABT 1832
+2 PLAC Żelazna, parafia Mazew
 1 DEAT Y
+2 DATE 24 JUN 1908
+2 PLAC Głogowa
 1 FAMS @F500045@
 1 RIN MH:I500131
 1 _UID 6B311846104EDD86F61687F0E8A89369
 1 FAMC @F500104@
+1 SOUR @S500020@
+2 PAGE Zgony, akt 14/1908
+2 QUAY 3
 0 @I500132@ INDI
 1 _UPD 27 DEC 2026 07:53:55 GMT -0600 
 1 NAME Józef /Piechalak/
@@ -4315,10 +4329,15 @@
 2 SURN Michalska
 2 _MARNM Wasiak
 1 SEX F
+1 BIRT
+2 DATE ABT 1798
 1 DEAT Y
-2 DATE MAR 1839
+2 DATE 14 MAR 1839
 2 PLAC Miłonice
 1 FAMS @F500103@
+1 SOUR @S500020@
+2 PAGE Zgony, akt 4/1839
+2 QUAY 3
 0 @I500282@ INDI
 1 NAME Jan /Sobczak/
 2 GIVN Jan
@@ -4476,13 +4495,17 @@
 2 DATE ABT 1822
 2 PLAC Toporów, parafia Szymanowice
 1 DEAT Y
-2 DATE AFT 1884
+2 DATE 16 MAY 1894
+2 PLAC Witów, parafia Nowe
 1 FAMS @F500046@
 1 FAMC @F500107@
 1 SOUR @S500016@
 2 PAGE Ślub, akt 28/1841
 2 QUAY 2
 1 NOTE W akcie z 1841 r. Piwińska, w aktach z Krośniewic Piwońska.
+1 SOUR @S500021@
+2 PAGE Zgony, akt 27/1894
+2 QUAY 3
 0 @I500287@ INDI
 1 NAME Wojciech /Piechalak/
 2 GIVN Wojciech
@@ -4524,8 +4547,9 @@
 2 PAGE Ślub, akt 28/1841
 2 QUAY 2
 0 @I500290@ INDI
-1 NAME Apolonia //
+1 NAME Apolonia /Maciejewska/
 2 GIVN Apolonia
+2 SURN Maciejewska
 2 _MARNM Piwińska
 1 SEX F
 1 DEAT Y
@@ -4533,7 +4557,9 @@
 1 SOUR @S500016@
 2 PAGE Ślub, akt 28/1841
 2 QUAY 2
-1 NOTE Z domu Maciejewska według indeksu Geneteki (Szymanowice 95/1828, 126/1834, 18/1841); aktów nie czytano.
+1 SOUR @S500016@
+2 PAGE Ślub syna Franciszka, akt 9/1857
+2 QUAY 3
 0 @I500291@ INDI
 1 NAME Stanisław /Piechalak/
 2 GIVN Stanisław
@@ -4668,4 +4694,10 @@
 0 @S500019@ SOUR
 1 TITL Parafia Narodzenia NMP (Leszno) w Warszawie, księgi metrykalne
 1 PUBL Skanoteka PTG, metryki.genealodzy.pl, id 1021
+0 @S500020@ SOUR
+1 TITL Parafia Miłonice, księgi metrykalne
+1 PUBL Skanoteka PTG, metryki.genealodzy.pl, id 228
+0 @S500021@ SOUR
+1 TITL Parafia Nowe (gm. Krośniewice), księgi metrykalne
+1 PUBL Skanoteka PTG, metryki.genealodzy.pl, id 464
 0 TRLR
