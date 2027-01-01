@@ -4,7 +4,7 @@ Aleksander Godlewski urodził się 14 lipca 1882 r. o jedenastej na warszawskim 
 
 > Skąd wiemy, że to on? Gdy w 1910 r. rodziła się jego najstarsza córka Irena, do chrztu trzymała ją Józefa Gębska, żona zduna. Dwa lata wcześniej Józefa Godlewska, córka Andrzeja i Pauliny, wyszła właśnie za zduna Gębskiego. Ciotka doprowadziła nas do dziadków. Aktu, który mówi to wprost, nie mamy, ale wątpliwości jest niewiele.
 
-Aleksander był robotnikiem i zmarł w 1945 r. W 1922 r. mieszkał z rodziną przy Chełmskiej 21. Jego żoną była Natalia z Górków (1891–1968).
+Aleksander był robotnikiem. Zmarł w 1945 r., okoliczności nie znamy. W 1922 r. mieszkał z rodziną przy Chełmskiej 21. Jego żoną była Natalia z Górków (1891–1968).
 
 Znamy siedmioro ich dzieci. Najstarsze zapisano w parafii św. Trójcy: Irenę (27 maja 1910), Wacławę Wandę (1912), Melanię (1913), Apolonię (1914), która w 1935 r. wyszła za Władysława Tomczykowskiego, i Halinę Natalię (1918). Potem urodzili się Maria, 3 czerwca 1920 r., i Feliks Jerzy, 18 maja 1922 r. przy Chełmskiej.
 
@@ -23,8 +23,6 @@ W parafii św. Barbary zapisano w 1891 r. narodziny dziewczynki, córki Antoniny
 ## Tło: Czerniaków
 
 Czerniaków leżał nad Wisłą, we wschodniej części Mokotowa. Przed wojną uchodził za ubogą dzielnicę. Mieszkańcy zaliczali go razem z Powiślem do „Dołu”, bo leży niżej niż centrum. We wrześniu 1944 r. toczyły się tu walki o przyczółek czerniakowski, w których obok powstańców brali udział żołnierze 1. Armii Wojska Polskiego.
-
-Aleksander Godlewski zmarł w 1945 r., w roku końca wojny.
 
 ## Kronika rodu
 

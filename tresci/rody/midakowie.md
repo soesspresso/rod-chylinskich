@@ -8,7 +8,7 @@ Od 1821 r. nazwisko występuje w Wólce Węglowej, a później także w Burakowi
 
 Władysław Midak urodził się 7 lipca 1928 r. w Warszawie. Był synem Franciszka i Kunegundy. Muzeum Powstania Warszawskiego zapisuje go jako żołnierza Armii Krajowej w Grupie „Kampinos”. Latem 1944 r. miał szesnaście lat.
 
-Ożenił się z Reginą z domu Horoś. W tym samym roku 1944 straciła w Truskawiu ojca i brata. Zmarła 24 lutego 2022 r., mając 92 lata. Oboje spoczywają na Cmentarzu Wawrzyszewskim.
+Po wojnie ożenił się z Reginą z domu Horoś. Daty ślubu nie znamy. Regina w sierpniu 1944 r., jako kilkunastoletnia dziewczyna, straciła w Truskawiu ojca i brata. Zmarła 24 lutego 2022 r., mając 92 lata. Oboje spoczywają na Cmentarzu Wawrzyszewskim.
 
 > Władysława nie połączyliśmy jeszcze aktami ze starszymi rodzinami Midaków z Wawrzyszewa. Brakuje jego aktu urodzenia i ślubu rodziców. Ojcem mógł być Franciszek urodzony w Wawrzyszewie w marcu 1893 r., syn Józefa i Antoniny z Krawczyków. To na razie tylko trop.
 
@@ -22,7 +22,7 @@ W zbiorach tego samego muzeum jest Tadeusz Bociański „Bomba” (1925–2004),
 
 Rodzice Florentyny pobrali się w Babicach 8 listopada 1846 r. Wincenty był synem Stefana Kordka i Katarzyny z Wójcików, a Franciszka córką Wawrzyńca Smolińskiego i Julianny z Głodków, gospodarzy z Gaci.
 
-Latem 1900 r. urodziła im się córka Kunegunda. Miała starsze siostry: Rozalię (1889), Feliksę (1893), Władysławę (1895) i Bronisławę (1898). Rodzina pamięta Kunegundę z Kajszczaków pochowaną na Wawrzyszewie, a matka Władysława Midaka też miała na imię Kunegunda.
+Pawłowi i Florentynie latem 1900 r. urodziła się córka Kunegunda. Miała starsze siostry: Rozalię (1889), Feliksę (1893), Władysławę (1895) i Bronisławę (1898). Rodzina pamięta Kunegundę z Kajszczaków pochowaną na Wawrzyszewie, a matka Władysława Midaka też miała na imię Kunegunda.
 
 > Czy to ta sama osoba, nie wiadomo. Dopóki nie znajdziemy aktu, traktujemy to jako trop, nie fakt.
 

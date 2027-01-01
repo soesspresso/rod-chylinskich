@@ -4,7 +4,7 @@ Jadwiga Szulejewska urodziła się 22 lutego 1923 r. o piątej rano w Wólce Lub
 
 Miała starszą siostrę Zofię, urodzoną 30 sierpnia 1920 r. Według dopisku na akcie Zofia zmarła 13 kwietnia 2002 r. w Olsztynie.
 
-Jadwiga wyszła za Czesława Mroza i mieszkała w Wólce Wojciechówek. Tam zmarła 21 grudnia 1996 r.
+Jadwiga wyszła za Czesława Mroza. Aktu ślubu jeszcze nie znaleźliśmy, zapewne pobrali się krótko po wojnie. Mieszkała w Wólce Wojciechówek. Tam zmarła 21 grudnia 1996 r.
 
 ## Rodzice: Jan i Franciszka
 

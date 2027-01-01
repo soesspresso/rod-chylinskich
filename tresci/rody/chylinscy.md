@@ -1,6 +1,8 @@
-## Gospodarze z herbem
+## Na własnym zagonie
 
-Chylińscy byli drobną szlachtą zagrodową północnego Mazowsza. Mieli szlacheckie pochodzenie, ale żyli jak ich chłopscy sąsiedzi: na małym kawałku ziemi, uprawianym własnymi rękami. W aktach nazywa się ich rolnikami, gospodarzami, właścicielami cząstkowymi.
+Chylińscy żyli tak jak drobna szlachta zagrodowa północnego Mazowsza: na małym kawałku ziemi, uprawianym własnymi rękami. W aktach nazywa się ich rolnikami, gospodarzami, właścicielami cząstkowymi.
+
+> Ich samych żaden odczytany akt nie nazywa szlachtą. Wprost mówią tak dopiero akty rodów, z których pochodziła Katarzyna, żona Teofila: [Romanów i Wyrzykowskich](romanowie.html). Szlachectwo Chylińskich jest więc prawdopodobne, ale niepotwierdzone.
 
 ## Aleksander Teofil i Katarzyna
 
@@ -76,7 +78,7 @@ Rodzeństwo trzymało się razem. Chrzestną Heleny, Wacława i Apolonii była s
 
 ## Tadeusz
 
-Tadeusz, przedostatnie dziecko, stracił ojca w wieku czterech lat. Ożenił się z Aleksandrą Król z Wypych. Rodzina zapamiętała go jako „z Winnicy koło Pułtuska”, bo tam była parafia.
+Tadeusz, przedostatnie dziecko, stracił ojca w wieku czterech lat. Jego żoną została Aleksandra Król z Wypych, daty ich ślubu nie znamy. Rodzina zapamiętała go jako „z Winnicy koło Pułtuska”, bo tam była parafia.
 
 Mniej więcej w połowie lat 70., jak wspomina rodzina, Tadeusz i Aleksandra zostawili wieś i przenieśli się do Warszawy, na ulicę Ambaras na Białołęce. Ich syn Jan, urodzony w 1958 r., chodził wtedy do szkoły średniej w Zegrzu.
 

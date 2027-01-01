@@ -8,6 +8,6 @@
  {"slug":"dygowie","nazwa":"Dygowie i Szczęśni","glowny":false,"opis":"Okolice Obrytego i Pniewa","nazwiska":["Dyga","Szczęsny"],"spokrewnione":["krolowie"]},
  {"slug":"szulejewscy","nazwa":"Szulejewscy","glowny":false,"opis":"Wólka Lubielska","nazwiska":["Szulejewski"],"spokrewnione":["mrozowie"]},
  {"slug":"wasiakowie","nazwa":"Wasiakowie","glowny":false,"opis":"Z okolic Kutna do Warszawy","nazwiska":["Wasiak"],"spokrewnione":["gajewscy"]},
- {"slug":"godlewscy","nazwa":"Godlewscy","glowny":false,"opis":"Warszawski Czerniaków","nazwiska":["Godlewski"],"spokrewnione":["gajewscy"]},
+ {"slug":"godlewscy","nazwa":"Godlewscy","glowny":false,"opis":"Warszawski Solec i Czerniaków","nazwiska":["Godlewski"],"spokrewnione":["gajewscy"]},
  {"slug":"horosiowie","nazwa":"Horosiowie","glowny":false,"opis":"Wólka Węglowa, zapisywani też jako Chorosiowie","nazwiska":["Horoś","Choroś","Horosz","Chorosz"],"spokrewnione":["midakowie"]}
 ]

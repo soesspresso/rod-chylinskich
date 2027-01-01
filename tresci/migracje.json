@@ -154,12 +154,12 @@
    "kroki": [
     {
      "miejsce": "wi",
-     "kiedy": "ok. 1856–1876",
+     "kiedy": "ok. 1855–1876",
      "opis": "Rodzi się Jan, syn Józefa. Józef jest tu rolnikiem."
     },
     {
      "miejsce": "zd",
-     "kiedy": "ok. 1883–1929",
+     "kiedy": "od 1876",
      "opis": "Dom Jana. Tu rodzi się Władysław."
     },
     {
@@ -186,8 +186,8 @@
     },
     {
      "miejsce": "wp",
-     "kiedy": "od 1908",
-     "opis": "Marianna wychodzi za Władysława Króla."
+     "kiedy": "od ok. 1895",
+     "opis": "Rodzina Józefa Dygi mieszka tu od około 1895 r. W 1908 r. Marianna wychodzi za Władysława Króla."
     }
    ],
    "slug": "dygowie"
@@ -262,7 +262,7 @@
    "kroki": [
     {
      "miejsce": "wn",
-     "kiedy": "ok. 1857",
+     "kiedy": "1856",
      "opis": "Rodzi się Adam."
     },
     {

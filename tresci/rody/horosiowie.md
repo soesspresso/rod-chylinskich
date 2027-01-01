@@ -6,7 +6,7 @@ W księgach to samo nazwisko ma cztery postacie. Przy szukaniu trzeba sprawdzać
 
 W 1816 r. Marianna Horoś, urodzona w 1795 r. córka Mateusza i Agnieszki, wyszła za Józefa Szymankowskiego. W 1828 r. Grzegorz, syn Szczepana i Teresy, ożenił się z Marianną Pachołek.
 
-Między 1832 a 1848 r. Grzegorzowi i Mariannie urodziło się w Wólce Węglowej siedmioro dzieci: Marianna, Tekla, Franciszka, Małgorzata, Katarzyna, Elżbieta i jedyny syn, Michał. Córki weszły do rodzin Malitków, Balcerzaków, Kowalskich, Dominiaków i Rockich. Przez nie Horosiowie są spokrewnieni z wieloma dawnymi rodzinami Wólki.
+Między 1832 a 1848 r. Grzegorzowi i Mariannie urodziło się w Wólce Węglowej siedmioro dzieci: Marianna, Tekla, Franciszka, Małgorzata, Katarzyna, Elżbieta i jedyny znany nam syn, Michał. Córki weszły do rodzin Malitków, Balcerzaków, Kowalskich, Dominiaków i Rockich. Przez nie Horosiowie są spokrewnieni z wieloma dawnymi rodzinami Wólki.
 
 ## Grzegorz z Dziekanowa
 
@@ -16,7 +16,7 @@ Grzegorz nie był stąd. Urodził się około 1801 r. w Dziekanowie w parafii Ł
 
 Michał urodził się 16 sierpnia 1848 r. o ósmej wieczorem. 14 lutego 1870 r., mając 21 lat, ożenił się z dziewiętnastoletnią Wiktorią Marianną Szczygulską, córką Franciszka i Heleny z Lisieckich. Jego rodzice już wtedy nie żyli. Wiele ich dzieci zmarło w dzieciństwie. Sam dożył 1933 r. Od lat 80. XIX wieku Horosiowie mieszkali też na Słodowcu, w Burakowie i w Młocinach.
 
-Skoro rodzina gospodarowała w Wólce od lat 30. XIX wieku, mogła być wśród 23 gospodarstw uwłaszczonych tam w 1864 r. Listy nazwisk jeszcze nie znaleźliśmy.
+W 1848 r. Grzegorz był w Wólce rolnikiem, rodzina mogła więc być wśród 23 gospodarstw uwłaszczonych tam w 1864 r. Listy nazwisk jeszcze nie znaleźliśmy.
 
 ## Józef i Marianna
 
@@ -48,7 +48,7 @@ Tego dnia w Truskawiu, na skraju Puszczy Kampinoskiej, zginęli Bronisław i jeg
 
 Według rodziny i mieszkańców, których wspomnienia zebrał Mateusz Napieralski w książce „Dawna Wólka Węglowa”, rozstrzelali ich Niemcy. W Warszawie trwał szósty dzień Powstania.
 
-Regina przeżyła. Wyszła za Władysława Midaka i dożyła 92 lat.
+Regina, córka Bronisława i siostra Serafina, miała wtedy około piętnastu lat. Nie wiemy, gdzie była tego dnia. Po wojnie wyszła za Władysława Midaka. Dożyła 92 lat.
 
 ## Kronika rodu
 

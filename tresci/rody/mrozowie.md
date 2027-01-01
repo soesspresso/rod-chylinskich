@@ -36,13 +36,13 @@ Urodziła się 22 grudnia 1888 r. o czwartej rano, dwa dni przed Wigilią. Indek
 
 Ksiądz pomylił się i wpisał panu młodemu ojca Józefa zamiast Walentego, czyli imię dziadka. Inne akty pozwoliły to wyprostować.
 
-Mieli czworo znanych dzieci: Antoniego (1909), Reginę (1910), Czesławę (1917) i Czesława (1922).
+Stanisław i Rozalia mieli czworo dzieci znanych z imienia: Antoniego (1909), Reginę (1910), Czesławę (1917) i Czesława (1922).
 
 ## Czesław i Jadwiga
 
 Czesław Mróz urodził się 3 sierpnia 1922 r. w Wólce Lubielskiej. Chrzestnym był Jan Nisio, brat matki. Pół roku później w tej samej wsi urodziła się Jadwiga Szulejewska. Gdy zapisywano jej narodziny, świadkiem był Stanisław Mróz, ojciec Czesława. Rodziny znały się więc na długo przed tym, zanim dzieci zostały małżeństwem.
 
-Według rodziny Czesław i Jadwiga poznali się na robotach przymusowych w czasie II wojny światowej. Akty pokazują jednak, że urodzili się w tej samej wsi, może więc tam dopiero zostali parą. Po wojnie mieszkali w Wólce Wojciechówek.
+Według rodziny Czesław i Jadwiga poznali się na robotach przymusowych w czasie II wojny światowej. Akty pokazują jednak, że urodzili się w tej samej wsi, mogli więc znać się wcześniej, a na robotach dopiero się do siebie zbliżyć. Daty ich ślubu nie znamy. Po wojnie mieszkali w Wólce Wojciechówek.
 
 > Datę i rodziców Czesława znamy z aktu z 1922 r. To, że jest to właśnie nasz Czesław, wiemy od rodziny, nie z dokumentu. Rozstrzygnąłby to akt ślubu.
 
@@ -60,8 +60,8 @@ W drugiej połowie XIX wieku okolice Wyszkowa, Lubiela i Długosiodła należał
 | 1854 | W Porządziu rodzi się Walenty |
 | 1880 | Ślub Walentego z Marianną Postek w Lubielu |
 | 1886 | Rodzi się Stanisław |
-| 1900 | Umiera Walenty |
 | 1888 | W Sieczychach rodzi się Rozalia Nisio |
+| 1900 | Umiera Walenty |
 | 1908 | Ślub Stanisława z Rozalią Nisio w Długosiodle |
 | 1922 | Rodzi się Czesław |
 

@@ -1735,6 +1735,7 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1859
+2 PLAC Sokolniki, powiat wrzesiński
 1 DEAT Y
 2 DATE 26 NOV 1930
 2 PLAC Warszawa-Targówek
@@ -1742,6 +1743,9 @@
 1 FAMC @F500046@
 1 RIN MH:I500129
 1 _UID 6B3118196D1917C1AC7D46A53E67BC84
+1 SOUR @S500018@
+2 PAGE Ślub, akt 34/1884
+2 QUAY 3
 0 @I500130@ INDI
 1 _UPD 27 DEC 2026 07:52:46 GMT -0600 
 1 NAME Piotr /Wasiak/
@@ -1773,10 +1777,18 @@
 2 GIVN Józef
 2 SURN Piechalak
 1 SEX M
+1 BIRT
+2 DATE ABT 1818
+2 PLAC Czołnochów, parafia Szymanowice
 1 DEAT Y
+2 DATE BET 1867 AND 1874
 1 FAMS @F500046@
 1 RIN MH:I500132
 1 _UID 6B311872DF3A0F03AE1227C2C107D7DC
+1 FAMC @F500106@
+1 SOUR @S500016@
+2 PAGE Ślub, akt 28/1841
+2 QUAY 2
 0 @I500133@ INDI
 1 _UPD 31 DEC 2026 09:37:56 GMT -0600 
 1 NAME Feliks /Gajewski/
@@ -1943,6 +1955,11 @@
 1 FAMC @F500044@
 1 RIN MH:I500144
 1 _UID 6B314E1044E18E94748D0E424427BAE2
+1 OCCU stolarz
+1 FAMS @F500108@
+1 SOUR @S500019@
+2 PAGE Ślub, akt 120/1915
+2 QUAY 3
 0 @I500145@ INDI
 1 _UPD 27 DEC 2026 11:43:15 GMT -0600 
 1 NAME Zofia /Wasiak/
@@ -3610,6 +3627,16 @@
 1 CHIL @I500129@
 1 RIN MH:F500046
 1 _UID 6B311872E9591F04AE1227C2C107D7DC
+1 WIFE @I500286@
+1 CHIL @I500291@
+1 CHIL @I500292@
+1 CHIL @I500293@
+1 CHIL @I500294@
+1 MARR
+2 DATE 14 NOV 1841
+2 PLAC Szymanowice
+2 SOUR @S500016@
+3 PAGE Ślub, akt 28/1841
 0 @F500047@ FAM
 1 _UPD 27 DEC 2026 07:54:58 GMT -0600
 1 HUSB @I500133@
@@ -4439,6 +4466,154 @@
 1 HUSB @I500036@
 1 WIFE @I500284@
 1 CHIL @I500285@
+0 @I500286@ INDI
+1 NAME Marianna /Piwońska/
+2 GIVN Marianna
+2 SURN Piwońska
+2 _MARNM Piechalak
+1 SEX F
+1 BIRT
+2 DATE ABT 1822
+2 PLAC Toporów, parafia Szymanowice
+1 DEAT Y
+2 DATE AFT 1884
+1 FAMS @F500046@
+1 FAMC @F500107@
+1 SOUR @S500016@
+2 PAGE Ślub, akt 28/1841
+2 QUAY 2
+1 NOTE W akcie z 1841 r. Piwińska, w aktach z Krośniewic Piwońska.
+0 @I500287@ INDI
+1 NAME Wojciech /Piechalak/
+2 GIVN Wojciech
+2 SURN Piechalak
+1 SEX M
+1 BIRT
+2 DATE ABT 1791
+1 DEAT Y
+2 DATE BET 1841 AND 1848
+1 OCCU gospodarz w Gizałkach
+1 FAMS @F500106@
+1 SOUR @S500016@
+2 PAGE Ślub, akt 28/1841
+2 QUAY 2
+0 @I500288@ INDI
+1 NAME Julianna /Drobna/
+2 GIVN Julianna
+2 SURN Drobna
+2 _MARNM Piechalak
+1 SEX F
+1 DEAT Y
+2 DATE AFT 1848
+1 FAMS @F500106@
+1 SOUR @S500016@
+2 PAGE Ślub, akt 14/1848
+2 QUAY 2
+0 @I500289@ INDI
+1 NAME Józef /Piwiński/
+2 GIVN Józef
+2 SURN Piwiński
+1 SEX M
+1 BIRT
+2 DATE ABT 1791
+1 DEAT Y
+2 DATE AFT 1841
+1 OCCU okupnik w Toporowie
+1 FAMS @F500107@
+1 SOUR @S500016@
+2 PAGE Ślub, akt 28/1841
+2 QUAY 2
+0 @I500290@ INDI
+1 NAME Apolonia //
+2 GIVN Apolonia
+2 _MARNM Piwińska
+1 SEX F
+1 DEAT Y
+1 FAMS @F500107@
+1 SOUR @S500016@
+2 PAGE Ślub, akt 28/1841
+2 QUAY 2
+1 NOTE Z domu Maciejewska według indeksu Geneteki (Szymanowice 95/1828, 126/1834, 18/1841); aktów nie czytano.
+0 @I500291@ INDI
+1 NAME Stanisław /Piechalak/
+2 GIVN Stanisław
+2 SURN Piechalak
+1 SEX M
+1 BIRT
+2 DATE ABT 1845
+2 PLAC Sokolniki, powiat wrzesiński
+1 DEAT Y
+1 FAMC @F500046@
+1 SOUR @S500017@
+2 PAGE Ślub, akt 46/1867
+2 QUAY 3
+0 @I500292@ INDI
+1 NAME Antoni /Piechalak/
+2 GIVN Antoni
+2 SURN Piechalak
+1 SEX M
+1 BIRT
+2 DATE ABT 1848
+2 PLAC Sokolniki, powiat wrzesiński
+1 DEAT Y
+1 FAMC @F500046@
+1 SOUR @S500017@
+2 PAGE Ślub, akt 30/1874
+2 QUAY 3
+0 @I500293@ INDI
+1 NAME Marianna /Piechalak/
+2 GIVN Marianna
+2 SURN Piechalak
+1 SEX F
+1 BIRT
+2 DATE ABT 1850
+2 PLAC Sokolniki, powiat wrzesiński
+1 DEAT Y
+1 FAMC @F500046@
+1 SOUR @S500017@
+2 PAGE Ślub, akt 46/1876
+2 QUAY 3
+0 @I500294@ INDI
+1 NAME Ignacy /Piechalak/
+2 GIVN Ignacy
+2 SURN Piechalak
+1 SEX M
+1 BIRT
+2 DATE ABT 1853
+2 PLAC Sokolniki, powiat wrzesiński
+1 DEAT Y
+1 FAMC @F500046@
+1 SOUR @S500017@
+2 PAGE Ślub, akt 40/1878
+2 QUAY 3
+0 @I500295@ INDI
+1 NAME Klotylda /Olszewska/
+2 GIVN Klotylda
+2 SURN Olszewska
+2 _MARNM Wasiak
+1 SEX F
+1 BIRT
+2 DATE ABT 1894
+2 PLAC Warszawa
+1 DEAT Y
+1 FAMS @F500108@
+1 SOUR @S500019@
+2 PAGE Ślub, akt 120/1915
+2 QUAY 3
+0 @F500106@ FAM
+1 HUSB @I500287@
+1 WIFE @I500288@
+1 CHIL @I500132@
+0 @F500107@ FAM
+1 HUSB @I500289@
+1 WIFE @I500290@
+1 CHIL @I500286@
+0 @F500108@ FAM
+1 HUSB @I500144@
+1 WIFE @I500295@
+1 MARR
+2 DATE 15 AUG 1915
+2 PLAC Warszawa, Leszno
 0 @S500001@ SOUR
 1 TITL Drzewo innego użytkownika MyHeritage (dane właściciela pominięte)
 0 @S500002@ SOUR
@@ -4482,4 +4657,15 @@
 0 @S500015@ SOUR
 1 TITL Parafia św. Trójcy w Warszawie, księgi metrykalne
 1 PUBL Skanoteka PTG, metryki.genealodzy.pl, zespół 1215d
+0 @S500016@ SOUR
+1 TITL Parafia Szymanowice, księgi metrykalne
+1 PUBL Archiwum Państwowe w Kaliszu, zespół 11/758, szukajwarchiwach.gov.pl
+0 @S500017@ SOUR
+1 TITL Parafia Krośniewice, księgi metrykalne
+1 PUBL Skanoteka PTG, metryki.genealodzy.pl, id 370
+0 @S500018@ SOUR
+1 PUBL Skanoteka PTG, metryki.genealodzy.pl, id 995
+0 @S500019@ SOUR
+1 TITL Parafia Narodzenia NMP (Leszno) w Warszawie, księgi metrykalne
+1 PUBL Skanoteka PTG, metryki.genealodzy.pl, id 1021
 0 TRLR

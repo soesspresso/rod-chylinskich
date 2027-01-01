@@ -34,7 +34,7 @@ Wsi o tej nazwie było obok siebie kilka. Dawny słownik geograficzny wymienia W
 
 ## Katarzyna Elżbieta
 
-Córka Rajmunda i Jadwigi, urodzona w Głodowie 24 listopada 1851 r. o pierwszej po południu, wyszła w 1873 r. za Aleksandra Teofila Chylińskiego. Przy chrztach jej dzieci świadkiem był Józef Roman, niemal na pewno jej starszy brat Józef Meliton. Chrzestną starszej córki była Marianna Roman. Zmarła w Poniatach Ciborach w czerwcu 1919 r.
+Córka Rajmunda i Jadwigi, urodzona w Głodowie 24 listopada 1851 r. o pierwszej po południu, wyszła w 1873 r. za Aleksandra Teofila Chylińskiego. Przy chrztach jej dzieci świadkiem był Józef Roman, niemal na pewno jej starszy brat Józef Meliton. Chrzestną starszej córki była Marianna Roman. Katarzyna zmarła w Poniatach Ciborach w czerwcu 1919 r.
 
 ## Czym była szlachta cząstkowa
 

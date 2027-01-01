@@ -35,7 +35,9 @@ Matką pierwszych czworga była Małgorzata, następnych Józefa. Między najsta
 
 ## Władysław i Marianna w Wypychach
 
-Władysław, syn Jana i Małgorzaty, urodził się 14 lutego 1883 r. w Zdzieborzu, w domu pod numerem pierwszym. Ojciec miał 27 lat, matka 25. Do chrztu trzymali go Teofil Skoczeń i Weronika Sobolewska. Skoczniowie weszli potem do rodziny: sześć lat później Jan, już wdowiec, ożenił się z Józefą Skoczeń. We wrześniu 1908 r. poślubił w Pniewie Mariannę Dygę, urodzoną około 1889 r. w Wielgolesie w parafii Obryte. Do ślubu mieszkał przy ojcu.
+Władysław, syn Jana i Małgorzaty, urodził się 14 lutego 1883 r. w Zdzieborzu, w domu pod numerem pierwszym. Ojciec miał 27 lat, matka 25. Do chrztu trzymali go Teofil Skoczeń i Weronika Sobolewska. Skoczniowie weszli potem do rodziny: sześć lat później Jan, już wdowiec, ożenił się z Józefą Skoczeń. 
+
+We wrześniu 1908 r. Władysław poślubił w Pniewie Mariannę Dygę, urodzoną około 1889 r. w Wielgolesie w parafii Obryte. Do ślubu mieszkał przy ojcu.
 
 Zamieszkali w Wypychach. Znamy daty urodzenia sześciorga dzieci:
 
@@ -48,7 +50,7 @@ Zamieszkali w Wypychach. Znamy daty urodzenia sześciorga dzieci:
 
 W drzewie jest jeszcze sześcioro innych, bez dat: Marian, Genowefa, Piotr, Stanisław, Stanisława i Czesława.
 
-Aleksandra urodziła się 28 czerwca 1923 r. Została żoną Tadeusza Chylińskiego. Według rodziny mniej więcej w połowie lat 70. przeprowadzili się razem do Warszawy, na Białołękę. Zmarła 21 czerwca 2019 r. w Nowych Pieścirogach, tydzień przed 96. urodzinami.
+Aleksandra została żoną Tadeusza Chylińskiego. Daty ich ślubu nie znamy. Według rodziny mniej więcej w połowie lat 70. przeprowadzili się razem do Warszawy, na Białołękę. Zmarła 21 czerwca 2019 r. w Nowych Pieścirogach, tydzień przed 96. urodzinami.
 
 ## Ksiądz Zdzisław Król
 
