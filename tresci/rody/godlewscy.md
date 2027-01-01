@@ -42,7 +42,7 @@ Rok później mąż walczył w Powstaniu, a po kapitulacji trafił do niewoli.
 
 We wrześniu 1944 r. na Czerniakowie, w rodzinnych stronach Marii, toczyły się walki o przyczółek, w których obok powstańców brali udział żołnierze 1. Armii Wojska Polskiego.
 
-> Nie wiemy, gdzie Maria była w czasie Powstania. Jeśli ktoś w rodzinie pamięta jej opowieść, to jedno z najcenniejszych brakujących zdań na tej stronie.
+> Gdy wybuchło Powstanie, Maria miała czteromiesięczną córkę Alicję. Nie wiemy, gdzie wtedy były. Jeśli ktoś w rodzinie pamięta jej opowieść, to jedno z najcenniejszych brakujących zdań na tej stronie.
 
 Aleksander wrócił. W 1946 r. w Łodzi urodził się ich syn Ryszard Wojciech. O [łódzkim rozdziale rodziny](gajewscy.html) piszemy u Gajewskich. Maria zmarła 23 marca 1988 r. Spoczywa na cmentarzu Czerniakowskim na Sadybie, tak jak jej rodzice.
 

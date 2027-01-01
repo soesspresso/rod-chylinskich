@@ -1417,7 +1417,8 @@
 2 DATE 13 JUN 1994
 2 PLAC Warszawa
 1 BURI
-2 PLAC Cmentarz Bródnowski, Warszawa
+2 DATE 17 JUN 1994
+2 PLAC Cmentarz Bródnowski, Warszawa, kwatera 75E, rząd 4, grób 29
 1 BIRT
 2 DATE 12 JAN 1912
 2 PLAC Warszawa
@@ -1425,6 +1426,9 @@
 1 FAMC @F500036@
 1 RIN MH:I500107
 1 _UID 6B30E807B09D70537A1085B1D1525441
+1 SOUR @S500023@
+2 PAGE Kwatera 75E, rząd 4, grób 29
+2 QUAY 2
 0 @I500108@ INDI
 1 _UPD 27 DEC 2026 04:29:22 GMT -0600 
 1 NAME Maria /Godlewska/
@@ -1453,7 +1457,8 @@
 2 DATE 3 AUG 1930
 2 PLAC Warszawa
 1 BURI
-2 PLAC Cmentarz Bródnowski, Warszawa
+2 DATE 5 AUG 1930
+2 PLAC Cmentarz Bródnowski, Warszawa, kwatera 75E, rząd 4, grób 29
 1 BIRT
 2 DATE 15 NOV 1884
 2 PLAC Warszawa
@@ -1461,6 +1466,9 @@
 1 FAMC @F500044@
 1 RIN MH:I500109
 1 _UID 6B30E857BBE20E5A1FD0C206770C8CE5
+1 SOUR @S500023@
+2 PAGE Kwatera 75E, rząd 4, grób 29
+2 QUAY 2
 0 @I500110@ INDI
 1 _UPD 27 DEC 2026 04:29:22 GMT -0600 
 1 NAME Aleksander /Godlewski/
@@ -3527,8 +3535,8 @@
 1 _UPD 27 DEC 2026 04:28:04 GMT -0600
 1 HUSB @I500107@
 1 WIFE @I500108@
-1 CHIL @I500010@
 1 CHIL @I500296@
+1 CHIL @I500010@
 1 CHIL @I500297@
 1 CHIL @I500298@
 1 RIN MH:F500035
@@ -4634,23 +4642,41 @@
 2 GIVN Alicja
 2 SURN Gajewska
 1 SEX F
+1 BIRT
+2 DATE 24 MAR 1944
 1 DEAT Y
+2 DATE 7 JUN 2021
 2 PLAC Łódź, Bałuty
+1 BURI
+2 DATE 25 JUN 2021
+2 PLAC Cmentarz Bródnowski, Warszawa, kwatera 75E, rząd 4, grób 29
 1 FAMC @F500035@
 1 SOUR @S500022@
 2 PAGE Rozmowa z 1 stycznia 2027 r.
 2 QUAY 1
+1 SOUR @S500023@
+2 PAGE Kwatera 75E, rząd 4, grób 29
+2 QUAY 2
 0 @I500297@ INDI
 1 NAME Andrzej /Gajewski/
 2 GIVN Andrzej
 2 SURN Gajewski
 1 SEX M
+1 BIRT
+2 DATE 29 JAN 1954
 1 DEAT Y
+2 DATE 18 MAR 2022
 2 PLAC Łódź, Bałuty
+1 BURI
+2 DATE 29 MAR 2022
+2 PLAC Cmentarz Bródnowski, Warszawa, kwatera 75E, rząd 4, grób 29
 1 FAMC @F500035@
 1 SOUR @S500022@
 2 PAGE Rozmowa z 1 stycznia 2027 r.
 2 QUAY 1
+1 SOUR @S500023@
+2 PAGE Kwatera 75E, rząd 4, grób 29
+2 QUAY 2
 0 @I500298@ INDI
 1 NAME Urszula /Gajewska/
 2 GIVN Urszula
@@ -4734,4 +4760,7 @@
 1 PUBL Skanoteka PTG, metryki.genealodzy.pl, id 464
 0 @S500022@ SOUR
 1 TITL Relacja rodzinna
+0 @S500023@ SOUR
+1 TITL Cmentarz Bródnowski w Warszawie, wyszukiwarka grobów
+1 PUBL brodnowski.grobonet.com
 0 TRLR

@@ -118,7 +118,7 @@ Nawet daty były podwójne. Rosyjskie prawo trzymało się kalendarza juliański
 
 Syn stolarza ze Smoczej i krawcowej, Aleksander Wiktor Gajewski, ożenił się 13 czerwca 1943 r. z Marią [Godlewską](rody/godlewscy.html), w okupowanym mieście, w kościele na Czerniakowie. Rok później poszedł do Powstania. Był sierżantem, zastępcą szefa łączności w zgrupowaniu „Gurt”, i miał pseudonim „Gniew”. Po kapitulacji trafił do niewoli. Nowolipie i Smocza, ulice jego dzieciństwa, już wtedy nie istniały. Znalazły się w getcie, które Niemcy zrównali z ziemią.
 
-Po wojnie droga rodziny skręciła do Łodzi. Tam w kwietniu 1946 r. urodził się syn Aleksandra i Marii, Ryszard Wojciech. Według rodziny on sam wrócił do Warszawy, a jego rodzeństwo, Alicja i Andrzej, zostało w Łodzi do końca życia.
+Po wojnie droga rodziny skręciła do Łodzi. Tam w kwietniu 1946 r. urodził się syn Aleksandra i Marii, Ryszard Wojciech. Według rodziny on sam wrócił do Warszawy, a jego rodzeństwo, Alicja i Andrzej, zostało w Łodzi do końca życia. Pochowano ich jednak w Warszawie, na Bródnie, w jednym grobie z ojcem i z babcią Marianną, krawcową.
 
 Maria była córką robotnika. Jej rodziców, Aleksandra i Natalię, znaliśmy od dawna, ale dalej droga się urywała. Pomogła ciotka. W maju 1910 r. narodziny najstarszej siostry Marii, Ireny, zgłosiła w parafii nie matka ani ojciec, lecz Józefa Gębska, żona zduna, i to ona trzymała dziecko do chrztu. Dwa lata wcześniej Józefa Godlewska, córka Andrzeja i Pauliny, wyszła właśnie za zduna Gębskiego. Ta jedna przysługa, oddana bratu, po stu kilkunastu latach wskazała nam dziadków Marii.
 

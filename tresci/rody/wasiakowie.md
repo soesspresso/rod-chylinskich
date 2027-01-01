@@ -70,6 +70,8 @@ Adam i Anna leżą na Bródnie osobno. On sam w kwaterze 90A, rząd 1, grób 1. 
 
 Marianna, najstarsza córka, została krawcową. W 1903 r. wyszła za stolarza Aleksandra Gabriela [Gajewskiego](gajewscy.html). Mieli czworo dzieci. Według rodziny mąż zginął w czasie I wojny światowej, a w 1930 r. była już wdową. Zmarła 3 sierpnia 1930 r. w szpitalu przy Wolskiej. Najmłodszy syn, Aleksander Wiktor, miał osiemnaście lat.
 
+Pochowano ją 5 sierpnia na Bródnie, w kwaterze 75E, rząd 4, grób 29. W tym samym grobie spoczął później Aleksander Wiktor, a po nim dwoje jego dzieci. Leży więc na tym samym cmentarzu co jej rodzice, tylko w innym miejscu.
+
 ## Tło: Warszawa lat 80. XIX wieku
 
 Gdy Adam i Anna brali ślub, Warszawa była miastem w zaborze rosyjskim, z garnizonem i szybko rosnącą ludnością. Od niedawna budowano nowoczesne wodociągi i kanalizację według planów Williama Lindleya. Wielu ludzi ze wsi, także spod Kutna, szukało tu pracy w rzemiośle, handlu i urzędach. Robotnicy, czeladnicy i niżsi urzędnicy zwykle wynajmowali mieszkania i często je zmieniali.
@@ -110,11 +112,11 @@ Gdy Adam i Anna brali ślub, Warszawa była miastem w zaborze rosyjskim, z garni
 | [Warszawa, Leszno, ślub 120/1915](https://metryki.genealodzy.pl/index.php?op=pg&id=1021&sy=1915&kt=2&plik=120-121.jpg) | odczytany |
 | Warszawa, Leszno, zgon 191/1922 | odczytany |
 | Warszawa, Targówek, zgon 91/1930 | odczytany |
+| [Grób Marianny na Bródnie, 75E/4/29](https://brodnowski.grobonet.com/grobonet/start.php?id=detale&idg=217063&inni=0) | wyszukiwarka cmentarza |
 | Rodzeństwo Adama, rodzice Tekli, ślub z 1817 r., chrzty rodzeństwa Anny | z indeksu |
 
 ## Czego jeszcze szukamy
 
-- Miejsca pochówku Marianny Gajewskiej z Wasiaków.
 - Pochodzenia imienia Baltazar.
 - Rodziców Kazimierza, może w Drozdowie.
 - Losów Zofii, siostry Marianny. Jej brat Feliks, stolarz z Nowolipia, ożenił się 15 sierpnia 1915 r. z Klotyldą Olszewską.

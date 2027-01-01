@@ -99,9 +99,13 @@ Dzielnica jego dzieciństwa już wtedy nie istniała. Smocza i Nowolipie znalaz�
 
 ## Łódź, czyli drugie miasto Gajewskich
 
-Syn Aleksandra i Marii, Ryszard Wojciech, urodził się 3 kwietnia 1946 r. nie w Warszawie, lecz w Łodzi. Stolica leżała w gruzach, a Łódź ocalała i przyjmowała ludzi, urzędy i teatry. Kiedy dokładnie i jak Gajewscy tam trafili, nie wiemy.
+Pierwsze dziecko Aleksandra i Marii, Alicja, urodziło się 24 marca 1944 r. Gdy wybuchło Powstanie i ojciec poszedł walczyć, miała cztery miesiące. Gdzie matka z niemowlęciem przetrwały te tygodnie, nie wiemy.
 
-Według rodziny Ryszard wrócił potem do Warszawy i przez całe życie zawodowe był tu kierowcą autobusu. Zmarł w 2018 r. Jego rodzeństwo, Alicja i Andrzej, zostało w Łodzi do końca życia. Oboje zmarli na Bałutach. Jedno pokolenie Gajewskich podzieliło się więc między dwa miasta.
+Po wojnie, jak wspomina rodzina, Aleksander wywiózł swoich do Łodzi. Stolica leżała w gruzach, a Łódź ocalała i przyjmowała ludzi, urzędy i teatry. Tam 3 kwietnia 1946 r. urodził się Ryszard Wojciech. Młodszy syn, Andrzej, przyszedł na świat 29 stycznia 1954 r.
+
+Potem rodzice wrócili do Warszawy i Aleksander zamieszkał przy Kochanowskiego, na ówczesnym Żoliborzu, dziś na Bielanach. W Warszawie żył też Ryszard, przez całe życie zawodowe kierowca autobusu, zmarły w 2018 r. Alicja i Andrzej zostali w Łodzi i, według rodziny, oboje zmarli na Bałutach: ona 7 czerwca 2021 r., on 18 marca 2022 r. Jedno pokolenie Gajewskich podzieliło się więc między dwa miasta.
+
+Na koniec i tak wrócili. Oboje pochowano w Warszawie, na Bródnie, w grobie ojca.
 
 Rodzina pamięta też, że Aleksander był związany z przemysłem filmowym, zapewne jako specjalista od budowy albo obsługi maszyn. Wnuczka wspomina, że dostał nagrodę od Prexera za osiągnięcia w kinematografii.
 
@@ -109,7 +113,13 @@ Prexer to Łódzkie Zakłady Kinotechniczne. Zaczęły w 1945 r. od naprawiania 
 
 > O pracy przy filmie i o nagrodzie wiemy tylko z rodzinnych wspomnień. Nie wiemy jeszcze, czy Aleksander pracował w samym Prexerze, czy z nim współpracował, za co dokładnie i kiedy go nagrodzono.
 
-Aleksander zmarł 13 czerwca 1994 r., dokładnie w 51. rocznicę ślubu. Spoczywa na Bródnie, w grobie, który jest też symbolicznym grobem jego ojca. Człowiek, po którym nie został żaden akt zgonu, ma więc przynajmniej miejsce, gdzie można zapalić mu świecę.
+Aleksander zmarł 13 czerwca 1994 r., dokładnie w 51. rocznicę ślubu. Cztery dni później spoczął na Bródnie, w kwaterze 75E, rząd 4, grób 29.
+
+## Jeden grób, trzy pokolenia
+
+Pierwszy znany pochówek w tym grobie odbył się 5 sierpnia 1930 r. Spoczęła w nim Maria Gajewska. To Marianna z Wasiaków, krawcowa, matka Aleksandra: zmarła dwa dni wcześniej. Osiemnastoletni wtedy syn wrócił do niej po sześćdziesięciu czterech latach, a w 2021 i 2022 r. dołączyły do nich jego dzieci, Alicja i Andrzej.
+
+Grób jest też symbolicznym miejscem Aleksandra Gabriela, męża Marianny. Człowiek, po którym nie został żaden akt zgonu, ma więc przynajmniej miejsce, gdzie można zapalić mu świecę. Obok siebie są tu babka, ojciec i dzieci, a pamięć o dziadku razem z nimi.
 
 ## Kamienice: rodzinna zagadka
 
@@ -132,12 +142,16 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | 1895 | Gabriela wychodzi za Edwarda Omieckiego |
 | 1903 | Aleksander Gabriel żeni się z Marianną Wasiak |
 | 1912 | Rodzi się Aleksander Wiktor |
-| 1930 | Umierają Gabriela i Marianna |
+| 1930 | Umierają Gabriela i Marianna, na Bródnie powstaje rodzinny grób |
 | 1942 | Umiera Klemens |
 | 1943 | Ślub Aleksandra Wiktora z Marią Godlewską |
-| 1944 | „Gniew” walczy w Powstaniu i trafia do niewoli |
+| 1944 | W marcu rodzi się Alicja, od sierpnia „Gniew” walczy w Powstaniu i trafia do niewoli |
 | 1946 | W Łodzi rodzi się Ryszard Wojciech |
+| 1954 | Rodzi się Andrzej |
 | 1994 | Umiera Aleksander Wiktor |
+| 2018 | Umiera Ryszard Wojciech |
+| 2021 | Umiera Alicja |
+| 2022 | Umiera Andrzej |
 
 ## Skąd to wiemy
 
@@ -155,6 +169,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | [Leszno, urodzenie 99/1912](https://metryki.genealodzy.pl/index.php?op=pg&id=1021&sy=1912a&kt=1&plik=0099-0102.jpg) | odczytany |
 | [Biogram „Gniewa”](https://www.1944.pl/powstancze-biogramy/aleksander-gajewski,10680.html) | Muzeum Powstania Warszawskiego |
 | Dzieci Jana Gajowniczka, dzieci Omieckich | z indeksu |
+| [Grób na Bródnie, 75E/4/29](https://brodnowski.grobonet.com/grobonet/start.php?id=detale&idg=480226&inni=1) | wyszukiwarka cmentarza |
 | Życie w Łodzi, Alicja i Andrzej, praca Aleksandra przy filmie, nagroda od Prexera | relacja rodzinna z 2027 r., bez dokumentu |
 
 ## Czego jeszcze szukamy
@@ -164,5 +179,4 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 - Adresu kamienicy z rodzinnej opowieści. Nawet nazwa ulicy bardzo by pomogła.
 - Losów Ludwika i Józefy Mikołajczyków.
 - Śladu nagrody od Prexera: dyplomu, medalu, zdjęcia albo wycinka z gazety. Pomogłaby też legitymacja lub świadectwo pracy Aleksandra Wiktora.
-- Dat życia Alicji i Andrzeja.
 - Lat, w których rodzina mieszkała w Łodzi, i śladu w Pabianicach, o których ktoś w rodzinie wspominał.
