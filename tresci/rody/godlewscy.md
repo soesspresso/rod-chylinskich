@@ -44,7 +44,7 @@ We wrześniu 1944 r. na Czerniakowie, w rodzinnych stronach Marii, toczyły się
 
 > Nie wiemy, gdzie Maria była w czasie Powstania. Jeśli ktoś w rodzinie pamięta jej opowieść, to jedno z najcenniejszych brakujących zdań na tej stronie.
 
-Aleksander wrócił. W 1946 r. urodził się ich syn Ryszard Wojciech. Maria zmarła 23 marca 1988 r. Spoczywa na cmentarzu Czerniakowskim na Sadybie, tak jak jej rodzice.
+Aleksander wrócił. W 1946 r. w Łodzi urodził się ich syn Ryszard Wojciech. O [łódzkim rozdziale rodziny](gajewscy.html) piszemy u Gajewskich. Maria zmarła 23 marca 1988 r. Spoczywa na cmentarzu Czerniakowskim na Sadybie, tak jak jej rodzice.
 
 ## Tło: „Dół”
 

@@ -97,7 +97,17 @@ W Powstaniu Warszawskim był sierżantem o pseudonimie „Gniew”, zastępcą s
 
 Dzielnica jego dzieciństwa już wtedy nie istniała. Smocza i Nowolipie znalazły się w getcie, które Niemcy zrównali z ziemią.
 
-Po wojnie urodził się syn Ryszard Wojciech (1946–2018), przez całe życie zawodowe kierowca autobusu w Warszawie. Aleksander zmarł 13 czerwca 1994 r., dokładnie w 51. rocznicę ślubu. Spoczywa na Bródnie, w grobie, który jest też symbolicznym grobem jego ojca. Człowiek, po którym nie został żaden akt zgonu, ma więc przynajmniej miejsce, gdzie można zapalić mu świecę.
+## Łódź, czyli drugie miasto Gajewskich
+
+Syn Aleksandra i Marii, Ryszard Wojciech, urodził się 3 kwietnia 1946 r. nie w Warszawie, lecz w Łodzi. Stolica leżała w gruzach, a Łódź ocalała i przyjmowała ludzi, urzędy i teatry. Kiedy dokładnie i jak Gajewscy tam trafili, nie wiemy.
+
+Według rodziny Ryszard wrócił potem do Warszawy i przez całe życie zawodowe był tu kierowcą autobusu. Zmarł w 2018 r. Jego siostra Alicja została w Łodzi do końca życia i zmarła na Bałutach. Jedno pokolenie Gajewskich podzieliło się więc między dwa miasta.
+
+Rodzina pamięta też, że Aleksander był związany z przemysłem filmowym, zapewne jako specjalista od budowy albo obsługi maszyn. W powojennej Łodzi to możliwe. W 1945 r. otwarto tam wytwórnię filmową przy Łąkowej i zaczęły działać zakłady, które naprawiały, a potem produkowały projektory kinowe, późniejsze Łódzkie Zakłady Kinotechniczne. Człowiek, który w Powstaniu zajmował się łącznością, mógł się znać na takim sprzęcie.
+
+> To, że Aleksander pracował przy filmie, wiemy tylko z rodzinnej opowieści. Gdzie i na jakim stanowisku, trzeba dopiero ustalić. Nazwy zakładów podajemy jako tło, nie jako jego miejsce pracy.
+
+Aleksander zmarł 13 czerwca 1994 r., dokładnie w 51. rocznicę ślubu. Spoczywa na Bródnie, w grobie, który jest też symbolicznym grobem jego ojca. Człowiek, po którym nie został żaden akt zgonu, ma więc przynajmniej miejsce, gdzie można zapalić mu świecę.
 
 ## Kamienice: rodzinna zagadka
 
@@ -124,7 +134,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | 1942 | Umiera Klemens |
 | 1943 | Ślub Aleksandra Wiktora z Marią Godlewską |
 | 1944 | „Gniew” walczy w Powstaniu i trafia do niewoli |
-| 1946 | Rodzi się Ryszard Wojciech |
+| 1946 | W Łodzi rodzi się Ryszard Wojciech |
 | 1994 | Umiera Aleksander Wiktor |
 
 ## Skąd to wiemy
@@ -143,6 +153,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | [Leszno, urodzenie 99/1912](https://metryki.genealodzy.pl/index.php?op=pg&id=1021&sy=1912a&kt=1&plik=0099-0102.jpg) | odczytany |
 | [Biogram „Gniewa”](https://www.1944.pl/powstancze-biogramy/aleksander-gajewski,10680.html) | Muzeum Powstania Warszawskiego |
 | Dzieci Jana Gajowniczka, dzieci Omieckich | z indeksu |
+| Życie w Łodzi, Alicja, praca Aleksandra przy filmie | relacja rodzinna z 2027 r., bez dokumentu |
 
 ## Czego jeszcze szukamy
 
@@ -150,3 +161,5 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 - Śmierci Aleksandra Gabriela po 1912 r.
 - Adresu kamienicy z rodzinnej opowieści. Nawet nazwa ulicy bardzo by pomogła.
 - Losów Ludwika i Józefy Mikołajczyków.
+- Zakładu, w którym Aleksander Wiktor pracował przy maszynach filmowych. Pomogłaby legitymacja, świadectwo pracy albo zdjęcie.
+- Lat, w których rodzina mieszkała w Łodzi, i śladu w Pabianicach, o których ktoś w rodzinie wspominał.

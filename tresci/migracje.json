@@ -81,7 +81,8 @@
   "ww": [52.301, 20.894, "Wólka Węglowa"],
   "dz": [52.366, 20.843, "Dziekanów", "Położenie przybliżone: dzisiejszy Dziekanów Polski."],
   "ga": [52.2845, 20.8979, "Gać (Radiowo)"],
-  "tr": [52.304, 20.776, "Truskaw"]
+  "tr": [52.304, 20.776, "Truskaw"],
+  "lo": [51.777, 19.455, "Łódź"]
  },
  "rody": [
   {
@@ -252,6 +253,11 @@
      "miejsce": "wa",
      "kiedy": "XX w.",
      "opis": "Nowolipie, Smocza, Nowomiejska. W 1944 r. Aleksander Wiktor walczy w Powstaniu."
+    },
+    {
+     "miejsce": "lo",
+     "kiedy": "1946",
+     "opis": "Po wojnie w Łodzi rodzi się Ryszard Wojciech. Później wraca do Warszawy, a jego siostra Alicja zostaje w Łodzi."
     }
    ],
    "slug": "gajewscy"
