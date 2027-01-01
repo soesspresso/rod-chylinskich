@@ -120,6 +120,8 @@ Po wojnie droga rodziny skręciła do Łodzi. Tam w kwietniu 1946 r. urodził si
 
 Maria była córką robotnika. Jej rodziców, Aleksandra i Natalię, znaliśmy od dawna, ale dalej droga się urywała. Pomogła ciotka. W maju 1910 r. narodziny najstarszej siostry Marii, Ireny, zgłosiła w parafii nie matka ani ojciec, lecz Józefa Gębska, żona zduna, i to ona trzymała dziecko do chrztu. Dwa lata wcześniej Józefa Godlewska, córka Andrzeja i Pauliny, wyszła właśnie za zduna Gębskiego. Ta jedna przysługa, oddana bratu, po stu kilkunastu latach wskazała nam dziadków Marii.
 
+A dziadkowie najpewniej nie byli z Warszawy. W 1880 r. Andrzej Godlewski i Paulina Snarska pobrali się w dalekich Suwałkach, gdzie Paulina urodziła się jako córka miejscowego gospodarza. Dwa lata później mieszkali już na Solcu. Ten ślad wyszedł dopiero z ksiąg.
+
 ## Ci, do których przyszło miasto
 
 [Midakowie](rody/midakowie.html) nie musieli nigdzie iść. W Wawrzyszewie ich nazwisko pojawia się w 1779 r., w Wólce Węglowej w 1821 r. Warszawa była wtedy gdzieś za polami.

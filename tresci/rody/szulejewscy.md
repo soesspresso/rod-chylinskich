@@ -34,7 +34,7 @@ Rodzicami Antoniego byli Hieronim Szulejewski i Małgorzata z Jechnów, a Katarz
 
 ## Dziadkowie Ampulscy
 
-Konstanty Ampulski z Plewicy stracił pierwszą żonę, Józefę z Gołasiów. 17 listopada 1890 r., mając 30 lat, ożenił się z osiemnastoletnią Julianną Makarewicz. Zgodę na jej ślub dał dziadek, Jan Chmielewski, więc ojciec zapewne już nie żył.
+Konstanty Ampulski z Plewicy stracił pierwszą żonę, Józefę z Gołasiów. 17 listopada 1890 r., mając 30 lat, ożenił się z osiemnastoletnią Julianną Makarewicz. Zgodę na jej ślub dał dziadek, Jan Chmielewski, bo oboje jej rodzice już nie żyli.
 
 Oddawał wnuczkę wdowcowi starszemu od niej o dwanaście lat. Takie małżeństwa były na wsi częste.
 

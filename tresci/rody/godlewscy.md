@@ -4,7 +4,15 @@ Solec był kiedyś osobnym miasteczkiem nad Wisłą, z przystanią, składami so
 
 W takim domu, pod numerem 37, 14 lipca 1882 r. o jedenastej urodził się Aleksander Godlewski. Ojciec, Andrzej, był wyrobnikiem, czyli brał pracę, jaka była. Matka, Paulina ze Snarskich, miała 29 lat. Aleksander doczekał się młodszego rodzeństwa: Edwarda Jana (1885), Józefy (1888) i Apolonii (1889).
 
-Skąd Andrzej i Paulina przyszli na Solec, nie wiadomo. Ich ślubu nie ma w warszawskich ani mazowieckich indeksach.
+## Ślad z Suwałk
+
+Długo nie było wiadomo, skąd Andrzej i Paulina przyszli na Solec. Ich ślubu nie ma w warszawskich ani mazowieckich indeksach. Odnalazł się gdzie indziej, blisko trzysta kilometrów na północny wschód. W 1880 r. Andrzej Godlewski i Paulina Snarska pobrali się w Suwałkach, mieście gubernialnym na skraju Królestwa Polskiego. Dwa lata później w Warszawie urodził się Aleksander.
+
+W suwalskich księgach jest też akt urodzenia Pauliny. Przyszła na świat 28 czerwca 1853 r. o piątej po południu, w Suwałkach. Do zapisu stawił się ojciec, Franciszek Snarski, tamtejszy gospodarz, lat 29. Matka, Anna z Rojewskich, miała 24 lata. Świadkami byli szewc i gospodarz. Indeks wymienia dziewięcioro rodzeństwa Pauliny, od Jana (1851) po Aleksandrę (1871).
+
+O Andrzeju wiemy mniej. Przy jego nazwisku indeks podaje tylko matkę, Antoninę Godlewską. Może to znaczyć, że wychowywał się bez ojca i nosił nazwisko po matce, ale skanu aktu ślubu nie ma w internecie.
+
+> To bardzo prawdopodobne, lecz nie całkiem pewne. Zgadzają się imiona i nazwiska obojga, daty oraz wiek Pauliny: w lipcu 1882 r. miała dokładnie 29 lat, tak jak zapisano w akcie Aleksandra. Żaden warszawski akt nie mówi jednak wprost, że małżonkowie pochodzili z Suwałk.
 
 ## Ciotka, która doprowadziła nas do dziadków
 
@@ -56,6 +64,8 @@ Godlewscy przeżyli na Dole co najmniej sześćdziesiąt lat: od narodzin Aleksa
 
 | Rok | Wydarzenie |
 |---|---|
+| 1853 | W Suwałkach rodzi się Paulina Snarska |
+| 1880 | Ślub Andrzeja z Pauliną w Suwałkach |
 | 1882 | Rodzi się Aleksander |
 | 1891 | Rodzi się Natalia |
 | 1920 | Rodzi się Maria |
@@ -73,6 +83,8 @@ Godlewscy przeżyli na Dole co najmniej sześćdziesiąt lat: od narodzin Aleksa
 | [Św. Trójca, urodzenie 366/1882](https://metryki.genealodzy.pl/index.php?op=pg&ar=1&zs=1215d&sy=1882&kt=1&plik=363-366.jpg) | odczytany |
 | [Św. Trójca, ślub 17/1908](https://metryki.genealodzy.pl/index.php?op=pg&ar=1&zs=1215d&sy=1908b&kt=2&plik=016-017.jpg) | odczytany |
 | [Św. Trójca, urodzenie 654/1910](https://metryki.genealodzy.pl/index.php?op=pg&ar=1&zs=1215d&sy=1910a&kt=1&plik=0651-0654.jpg) | odczytany |
+| [Suwałki, urodzenie 218/1853](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14208512), skan 58 | odczytany |
+| Suwałki, ślub 23/1880 | z indeksu |
 | Ślub z 13 czerwca 1943 r. | z indeksu |
 | Urodzenia dzieci z lat 1912–1918 | z indeksu |
 | Daty Aleksandra i Natalii | dane rodzinne i cmentarne |
@@ -80,6 +92,6 @@ Godlewscy przeżyli na Dole co najmniej sześćdziesiąt lat: od narodzin Aleksa
 ## Czego jeszcze szukamy
 
 - Ślubu Aleksandra i Natalii, zapewne sprzed maja 1910 r.
-- Pochodzenia Andrzeja Godlewskiego i Pauliny ze Snarskich.
+- Aktu ślubu Andrzeja i Pauliny z 1880 r. w Archiwum Państwowym w Suwałkach. Może podać, gdzie urodził się Andrzej.
 - Losów Feliksa Jerzego i Apolonii.
 - Rodzinnej opowieści o tym, jak Maria i Aleksander się poznali.

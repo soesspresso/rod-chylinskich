@@ -40,11 +40,21 @@ Potem przenieśli się pod Lubiel. Józef zmarł w 1881 r., rok po ślubie córk
 
 Gdy w zimie 1908 r. Stanisław, syn Walentego, szukał żony, znalazł ją w Sieczychach. To ta sama wieś, w której pół wieku wcześniej mieszkali jego dziadkowie i w której urodzili się stryj i ciotki. Może rodziny pamiętały się z tamtych lat.
 
-Rozalia Nisio urodziła się 22 grudnia 1888 r. o czwartej rano, dwa dni przed Wigilią. Była córką Stanisława i Katarzyny z Ordaków. Indeks ksiąg Długosiodła wymienia dziewięcioro jej rodzeństwa: Józefa (1883), Franciszka (1891), Antoniego (1893), Jana (1896), Wojciecha (1898), Aleksandra (1900), Józefę (1903) oraz Mariannę i Reginę (1906), zapewne bliźniaczki.
+Rozalia Nisio urodziła się 22 grudnia 1888 r. o czwartej rano, dwa dni przed Wigilią. Była córką Stanisława i Katarzyny z Ordaków, którzy pobrali się 6 lutego 1882 r. w Długosiodle. Indeks ksiąg Długosiodła wymienia dziewięcioro jej rodzeństwa: Józefa (1883), Franciszka (1891), Antoniego (1893), Jana (1896), Wojciecha (1898), Aleksandra (1900), Józefę (1903) oraz Mariannę i Reginę (1906), zapewne bliźniaczki.
 
 Pobrali się w Długosiodle na przełomie stycznia i lutego. On miał 21 lat, ona 19. Przy zapisie ksiądz się pomylił i jako ojca pana młodego wpisał Józefa, czyli dziadka. Walenty nie żył od ośmiu lat i nie mógł sprostować. Zrobiły to za niego inne akty, ale dopiero po ponad stu latach.
 
 Stanisław i Rozalia mieli czworo dzieci znanych z imienia: Antoniego (1909), Reginę (1910), Czesławę (1917) i Czesława (1922).
+
+## Nisio i Ordakowie z Sieczych
+
+Stanisław Nisio urodził się 13 października 1859 r. o siódmej rano. Jego ojciec, Antoni, zagrodnik, miał według aktu pięćdziesiąt lat, matka, Rozalia z Jabłeckich, trzydzieści. Ksiądz zapisał nazwisko jako „Nyś”.
+
+Dla obojga było to drugie małżeństwo. Gdy 20 listopada 1854 r. stanęli przed ołtarzem w Długosiodle, Antoni był wdowcem po Elżbiecie, a Rozalia wdową po Franciszku Czarneckim. Gdy w 1882 r. Stanisław się żenił, mieszkał przy matce, a ojciec już nie żył.
+
+Katarzyna Ordak była od niego o trzy i pół roku młodsza. Urodziła się 5 kwietnia 1863 r. w południe, w środku powstania styczniowego, o którym akt nie wspomina ani słowem. Jej rodzicami byli Piotr Ordak, gospodarz, i Marianna z Krawieckich. Narodziny poświadczył Kazimierz Mróz, trzydziestoletni gospodarz z Sieczych.
+
+> Nie wiemy, czy Kazimierz był krewnym naszych Mrozów, ale Józef Mróz z rodziną mieszkał wtedy w tej samej wsi. Ordakowie i jacyś Mrozowie znali się więc w Sieczychach czterdzieści pięć lat przed ślubem Stanisława Mroza z wnuczką Piotra Ordaka.
 
 ## Czesław i Jadwiga
 
@@ -70,7 +80,9 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 | 1819 | W Obrytem rodzi się Jadwiga Wróbel |
 | 1851 | Ślub Józefa Mroza z Marianną Świderek w Wyszkowie |
 | 1854 | W Porządziu rodzi się Walenty |
+| 1854 | Ślub Antoniego Nisio z Rozalią w Długosiodle |
 | 1880 | Ślub Walentego z Marianną Postek w Lubielu |
+| 1882 | Ślub Stanisława Nisio z Katarzyną Ordak |
 | 1886 | Rodzi się Stanisław |
 | 1888 | W Sieczychach rodzi się Rozalia Nisio |
 | 1900 | Umiera Walenty |
@@ -86,6 +98,10 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 | Długosiodło, ślub 11/1908 | odczytany |
 | [Lubiel, urodzenie 103/1922](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1922&kt=1&plik=103-106.jpg) | odczytany |
 | Lubiel, zgon 8/1897 (Jadwiga Postek) | odczytany |
+| [Długosiodło, ślub 4/1882](https://metryki.genealodzy.pl/index.php?op=pg&id=1328&sy=1882&kt=2&plik=004.jpg) | odczytany |
+| [Długosiodło, ślub 28/1854](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-DS3S?i=64&cat=333087) | odczytany, rok według indeksu |
+| [Długosiodło, urodzenie 142/1859](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-RSY4-F?i=53&cat=333087) | odczytany |
+| [Długosiodło, urodzenie 64/1863](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-RSYS-Y?i=178&cat=333087) | odczytany |
 | Pozostałe dzieci Walentego | z indeksu |
 
 > W Lubielu żył też drugi Walenty Mróz, żonaty z Marianną z Archackich. Łatwo pomylić obie rodziny.
