@@ -1249,12 +1249,15 @@
 2 DATE 12 JUN 1919
 2 PLAC Poniaty Cibory
 1 BIRT
-2 DATE ABT 1851
+2 DATE 24 NOV 1851
 2 PLAC Głodowo, parafia Nasielsk
 1 FAMS @F500028@
 1 FAMC @F500029@
 1 RIN MH:I500094
 1 _UID 6B30D225037D24E111D24FFAC7B08C6D
+1 SOUR @S500010@
+2 PAGE Urodzenia, akt 213/1851
+2 QUAY 3
 0 @I500095@ INDI
 1 _UPD 27 DEC 2026 03:28:51 GMT -0600 
 1 NAME Rajmund /Roman/
@@ -1285,11 +1288,15 @@
 2 DATE 1868
 2 PLAC Klukowo (parafia)
 1 BIRT
+2 DATE 15 OCT 1814
 2 PLAC Wyrzyki Wielkie
 1 FAMS @F500029@
 1 FAMC @F500030@
 1 RIN MH:I500096
 1 _UID 6B30D265DCFA0BEC6F87B17AADEFCAD0
+1 SOUR @S500011@
+2 PAGE Urodzenia 1814, chrzest 18.10.1814
+2 QUAY 3
 0 @I500097@ INDI
 1 _UPD 27 DEC 2026 02:55:35 GMT -0600 
 1 NAME Józef /Wyrzykowski/
@@ -1380,10 +1387,16 @@
 2 GIVN Józef
 2 SURN Dyga
 1 SEX M
+1 BIRT
+2 DATE 28 JAN 1855
+2 PLAC Psary, parafia Obryte
 1 DEAT Y
 1 FAMS @F500034@
 1 RIN MH:I500105
 1 _UID 6B30D37646733AF4DCA622AE53DCAD68
+1 SOUR @S500013@
+2 PAGE Urodzenia, akt 6/1855
+2 QUAY 3
 0 @I500106@ INDI
 1 _UPD 27 DEC 2026 03:00:32 GMT -0600 
 1 NAME Marianna /Szczęsna/
@@ -1391,10 +1404,16 @@
 2 SURN Szczęsna
 2 _MARNM Dyga
 1 SEX F
+1 BIRT
+2 DATE 7 SEP 1864
+2 PLAC Komorowo, parafia Pniewo
 1 DEAT Y
 1 FAMS @F500034@
 1 RIN MH:I500106
 1 _UID 6B30D3B0AE86AB33EF2176CD8EB793B1
+1 SOUR @S500012@
+2 PAGE Urodzenia, akt 154/1864
+2 QUAY 3
 0 @I500107@ INDI
 1 _UPD 27 DEC 2026 04:40:19 GMT -0600 
 1 NAME Aleksander Wiktor /Gajewski/
@@ -3915,4 +3934,16 @@
 0 @S500009@ SOUR
 1 TITL Parafia Babice, księgi metrykalne
 1 PUBL Skanoteka PTG, metryki.genealodzy.pl, zespół 0064d
+0 @S500010@ SOUR
+1 TITL Parafia Nasielsk, księgi metrykalne (FamilySearch)
+1 PUBL FamilySearch, film 008203122
+0 @S500011@ SOUR
+1 TITL Parafia Klukowo, księgi metrykalne (FamilySearch)
+1 PUBL FamilySearch, film 008335699
+0 @S500012@ SOUR
+1 TITL Parafia Pniewo, księgi metrykalne (FamilySearch)
+1 PUBL FamilySearch, film 008022339
+0 @S500013@ SOUR
+1 TITL Parafia Obryte, księgi metrykalne (FamilySearch)
+1 PUBL FamilySearch, film 008120646
 0 TRLR

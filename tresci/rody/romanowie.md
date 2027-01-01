@@ -28,13 +28,13 @@ Rajmund i Jadwiga zaczynali w Głodowie, w parafii Nasielsk. Według indeksu ksi
 
 ## Wyrzykowscy z Wyrzyk Wielkich
 
-Jadwiga była córką Józefa Wyrzykowskiego, dziedzica części szlacheckiej, i Konstancji z Cybulskich. Według indeksu urodziła się w 1814 r. w Wyrzykach Wielkich, szła więc do ślubu jako osiemnastolatka. Miała braci Macieja Antoniego (1812) i Macieja Konstantego (1829). Rodzina nosiła nazwisko od wsi, w której mieszkała. Gospodarstwo w Wyrzykach Wielkich stało się domem Romanów, a potem Chylińskich.
+Jadwiga była córką Józefa Wyrzykowskiego, dziedzica części szlacheckiej, i Konstancji z Cybulskich. Urodziła się 15 października 1814 r. w Wyrzykach Wielkich, w porze świętej Jadwigi, i zapewne stąd ma imię. Jej chrzest zapisano po łacinie. Kilka linijek niżej na tej samej stronie ktoś rozlał atrament, na szczęście ominął jej wpis. Do ślubu szła jako osiemnastolatka. Miała braci Macieja Antoniego (1812) i Macieja Konstantego (1829). Rodzina nosiła nazwisko od wsi, w której mieszkała. Gospodarstwo w Wyrzykach Wielkich stało się domem Romanów, a potem Chylińskich.
 
 Wsi o tej nazwie było obok siebie kilka. Dawny słownik geograficzny wymienia Wyrzyki Duże, Małe, Odoje i Pękale. Wszystkie należały do parafii Klukowo z drewnianym kościołem z 1693 r.
 
 ## Katarzyna Elżbieta
 
-Córka Rajmunda i Jadwigi, urodzona w Głodowie w 1851 r., wyszła w 1873 r. za Aleksandra Teofila Chylińskiego. Przy chrztach jej dzieci świadkiem był Józef Roman, niemal na pewno jej starszy brat Józef Meliton. Chrzestną starszej córki była Marianna Roman. Zmarła w Poniatach Ciborach w czerwcu 1919 r.
+Córka Rajmunda i Jadwigi, urodzona w Głodowie 24 listopada 1851 r. o pierwszej po południu, wyszła w 1873 r. za Aleksandra Teofila Chylińskiego. Przy chrztach jej dzieci świadkiem był Józef Roman, niemal na pewno jej starszy brat Józef Meliton. Chrzestną starszej córki była Marianna Roman. Zmarła w Poniatach Ciborach w czerwcu 1919 r.
 
 ## Czym była szlachta cząstkowa
 
@@ -69,7 +69,9 @@ Mazowiecki ród Romanów z Romanów koło Przasnysza nosił herb Ślepowron. Wyr
 | Akt zgonu Marianny Mieszkowskiej, 19 grudnia 1842 | odczytany |
 | Klukowo, ślub 7/1873 | odczytany |
 | [Klukowo, zgon 34/1881](https://metryki.genealodzy.pl/index.php?op=pg&id=1309&sy=1881&kt=3&plik=033-034.jpg) | odczytany |
-| Nasielsk, urodzenia 1833–1851 | z indeksu |
+| [Nasielsk, urodzenie 213/1851](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLR-M3PD-V?i=70&cat=682841) | odczytany, wymaga konta FamilySearch |
+| [Klukowo, chrzest Jadwigi, 18 października 1814](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTX-J3T3-P?i=80&cat=402332) | odczytany, wymaga konta FamilySearch |
+| Nasielsk, pozostałe urodzenia 1833–1848 | z indeksu |
 
 ## Czego jeszcze nie wiemy
 
