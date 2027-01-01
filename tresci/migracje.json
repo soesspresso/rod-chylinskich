@@ -60,7 +60,6 @@
   "mp": [52.6044, 20.9568, "Mieszki Przybyły", "Położenie przybliżone: grupa wsi Mieszki, tej jednej nie ma dziś na mapie."],
   "pc": [52.616, 20.881, "Poniaty Cibory"],
   "pu": [52.7, 21.09, "Pułtusk"],
-  "ch": [52.842, 21.143, "Chyliny"],
   "ro": [53.103, 20.87, "Romany", "Kilka wsi o wspólnej nazwie Romany, punkt pośrodku."],
   "wi": [52.6309, 21.3018, "Wielądki", "Położenie przybliżone: dzisiejsze Wielątki Rosochate, najbliższe Wypychom."],
   "zd": [52.594, 21.285, "Zdziebórz"],
@@ -115,11 +114,6 @@
      "opis": "Tadeusz i Aleksandra przeprowadzają się do Warszawy. Zabierają matkę Tadeusza, Ksawerę, która tu umiera."
     }
    ],
-   "gniazdo": {
-    "miejsce": "ch",
-    "kiedy": "XVII–XVIII w.",
-    "opis": "Gniazdo Chylińskich herbu Jastrzębiec. Związek z naszą linią nieudowodniony."
-   },
    "slug": "chylinscy"
   },
   {

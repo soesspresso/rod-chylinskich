@@ -28,9 +28,7 @@ Jan Andrzej i jego żona Ksawera doczekali się co najmniej dziewięciorga dziec
 
 W lipcu 1923 r. Jan Andrzej zmarł w szpitalu w Pułtusku. Najstarszy syn miał piętnaście lat, najmłodsza córka niecałe trzy. Tadeusz, przedostatni, miał cztery.
 
-W rodzinie powtarza się, że Chylińscy wyszli ze wsi Chyliny pod Makowem Mazowieckim.
-
-> To piękna opowieść, ale wciąż bez dowodu. Akty prowadzą do Nowego Miasta, do lat czterdziestych XIX wieku, i tam na razie milkną.
+> Dalej wstecz nie umiemy jeszcze pójść. Akty prowadzą do Nowego Miasta, do lat czterdziestych XIX wieku, i tam na razie milkną. Ojciec Teofila, Franciszek, najpewniej przybył z innej parafii.
 
 ## Trzy wsie jednej parafii
 

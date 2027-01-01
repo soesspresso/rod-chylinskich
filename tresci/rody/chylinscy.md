@@ -118,15 +118,9 @@ Chrztu Teofila nie ma w internecie, ale wszystko wskazuje na to, że się zachow
 
 Dziś wygląda na to, że Chylińscy nie byli w Nowym Mieście od zawsze. W indeksie chrztów z lat 1758–1823 nie ma tam nikogo o tym nazwisku. Jest tylko jeden starszy ślad: 30 stycznia 1776 r. zmarł Antoni Chyliński, młodzieniec około 23 lat, pochowany w kościele. Ksiądz nazwał go „famatus”, sławetny, a tak tytułowano mieszczan.
 
-Franciszek przybył więc najpewniej z innej parafii. Kandydatów jest kilku. Jeden urodził się 1 kwietnia 1817 r. w Sarbiewie, jako syn gospodarza Floriana i Małgorzaty z Wawrzeńczaków. Inny, ochrzczony w 1794 r. w Makowie Mazowieckim, pasowałby do rodzinnej opowieści o Chylinach, bo w tej parafii leżą Chyliny Leśne.
+Franciszek przybył więc najpewniej z innej parafii. Kandydatów jest kilku. Jeden urodził się 1 kwietnia 1817 r. w Sarbiewie, jako syn gospodarza Floriana i Małgorzaty z Wawrzeńczaków. Inny został ochrzczony w 1794 r. w Makowie Mazowieckim.
 
 > Żadnego z tych tropów nie potwierdziliśmy. Rozstrzygnąć może dopiero akt zgonu Franciszka z Płocka.
-
-## Przekaz o Chylinach
-
-W rodzinie mówi się, że Chylińscy wyszli ze wsi Chyliny pod Makowem Mazowieckim. Gniazdo miał tam ród Chylińskich herbu Jastrzębiec.
-
-> To nadal hipoteza. Akty prowadzą do Nowego Miasta około 1844 r. i brakuje ogniwa, które łączyłoby obie linie. Herb konkretnej rodziny potwierdza dopiero dokument, w którym go używała, na przykład pieczęć lub legitymacja szlachectwa.
 
 ## Dlaczego się przenosili
 
@@ -183,5 +177,5 @@ Każdy spadek dzielono między dzieci, więc działki malały z pokolenia na pok
 - Chrztu Aleksandra Teofila, około 1844 r., i zgonu jego ojca Franciszka. Jedno i drugie najpewniej jest w Archiwum Diecezjalnym w Płocku.
 - Potwierdzenia, że Modest i Józef byli braćmi Teofila.
 - Potomków Klementyny Chmielewskiej, Marianny Chrzanowskiej, Adolfy Makowskiej, Adama, Bronisława, Władysława i Wacława.
-- Dokumentu, który łączyłby nas z Chylinami albo temu zaprzeczył.
+- Parafii, z której przyszedł Franciszek.
 - Odpowiedzi z archiwum w Pułtusku, do którego wysłaliśmy pytanie o Chylińskich i Poniaty Cibory.
