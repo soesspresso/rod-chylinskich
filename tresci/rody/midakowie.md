@@ -30,7 +30,7 @@ W zbiorach tego samego muzeum jest Tadeusz Bociański „Bomba” (1925–2004),
 
 Gać to dzisiejsze Radiowo. Leżała w parafii Babice, po sąsiedzku z Wólką Węglową.
 
-Mikołaj Kajszczak przyszedł tu ze świata. Metrykę miał z księgi kościoła św. Anny przy Smardzewicach. Gdy 20 stycznia 1817 r. o drugiej po południu stanął przed proboszczem w Babicach, miał trzydzieści lat i służył w Opaleniu „za fornala”, czyli przy dworskich koniach. Był synem Norberta i Justyny. Ożenił się z dwudziestoletnią Agatą Wiśniewską, która mieszkała w Opaleniu przy siostrze. Żadne z nich nie miało już ojca.
+Mikołaj Kajszczak przyszedł tu ze świata. Metrykę miał z księgi kościoła św. Anny przy Smardzewicach. Chodzi najpewniej o Smardzewice nad Pilicą, około stu kilometrów od Babic: w pobliskich Nagórzycach indeksy notują Kajszczaków od 1800 r. Gdy 20 stycznia 1817 r. o drugiej po południu stanął przed proboszczem w Babicach, miał trzydzieści lat i służył w Opaleniu „za fornala”, czyli przy dworskich koniach. Był synem Norberta i Justyny. Ożenił się z dwudziestoletnią Agatą Wiśniewską, która mieszkała w Opaleniu przy siostrze. Żadne z nich nie miało już ojca.
 
 Ich syn Józef, urodzony około 1830 r., był już rolnikiem w Gaci. Tam ożenił się z Katarzyną z Sucharskich i tam zmarł, 20 listopada 1897 r. o siódmej wieczorem. Miał 67 lat.
 

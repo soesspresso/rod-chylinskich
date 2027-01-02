@@ -2,13 +2,15 @@
 
 Zanim byli Gajewscy, byli najprawdopodobniej Gajowniczkowie. We wsi Żebraczka, w dawnym powiecie łukowskim, gospodarował Jan Gajowniczek, syn Mikołaja i Katarzyny z Gielów. Nazwisko brzmi jak zawód przodka: gajownik pilnował pańskiego lasu.
 
-W 1816 r. Jan ożenił się w Seroczynie z Małgorzatą Maciejak i miał z nią syna Aleksandra. W 1818 r. wziął drugi ślub, z Katarzyną z Redów, córką Jana i Marianny. Mieli siedmioro znanych dzieci: Augustyna (1819), Scholastykę (1822), Teresę (zmarła w 1823 r., w roku urodzenia), Franciszka (1824), Tomasza (1826), Wincentego (1830, zmarł w 1831 r.) i Feliksa (1835).
+Mikołaj jest najstarszym znanym przodkiem w tej linii. Zmarł 20 kwietnia 1822 r. o dziesiątej rano, w domu numer 12 w Żebraczce. Według aktu miał 75 lat, urodził się więc około 1747 r., za Augusta III. Z Katarzyną Gielo ożenił się, według indeksu, w 1778 r. w Latowiczu. W tamtejszych księgach Gajowniczkowie, Gielowie i Redowie żenili się między sobą od połowy XVIII wieku.
+
+W 1816 r. Jan ożenił się w Seroczynie z Małgorzatą Maciejak i miał z nią syna Aleksandra. 12 lipca 1818 r., jako dwudziestodziewięcioletni wdowiec, wziął drugi ślub, z dwudziestopięcioletnią Katarzyną z Redów, córką Jana i Marianny. Przy świadectwie stanęli bracia z obu stron: Wawrzyniec, brat pana młodego, oraz Jędrzej i Stefan Redowie, bracia panny młodej. Mieli siedmioro znanych dzieci: Augustyna (1819), Scholastykę (1822), Teresę (zmarła w 1823 r., w roku urodzenia), Franciszka (1824), Tomasza (1826), Wincentego (1830, zmarł w 1831 r.) i Feliksa (1835).
 
 Jan zmarł 6 sierpnia 1853 r. o ósmej wieczorem. Katarzyna, w akcie „włościanka”, zmarła 6 lipca 1856 r. w południe. Późniejsze akty nazywają ich czynszownikami i dawnymi kolonistami. Siedzieli na cudzej ziemi i płacili za nią czynsz, zamiast odrabiać pańszczyznę. Byli więc trochę swobodniejsi od pańszczyźnianych sąsiadów, ale bez własnego zagonu, który najmłodszy syn mógłby odziedziczyć.
 
 ## Zagadka nazwiska
 
-Ten najmłodszy syn, Feliks, urodził się 20 lutego 1835 r. o ósmej rano. Nazajutrz ochrzczono go w Seroczynie jako Gajowniczka. Chrzestnym był Wawrzeniec Gajowniczek, być może stryj. Dwadzieścia sześć lat później, przy ślubie w Czersku, był już Gajewskim.
+Ten najmłodszy syn, Feliks, urodził się 20 lutego 1835 r. o ósmej rano. Nazajutrz ochrzczono go w Seroczynie jako Gajowniczka. Chrzestnym był Wawrzeniec Gajowniczek, zapewne stryj, ten sam, który siedemnaście lat wcześniej świadczył na ślubie rodziców. Dwadzieścia sześć lat później, przy ślubie w Czersku, był już Gajewskim.
 
 > Dokumentu, który wprost łączy oba nazwiska, nie ma. Zgadzają się jednak wieś, wiek, imiona rodziców, nazwisko matki i to, że oboje rodzice nie żyli w 1861 r. Kiedy i dlaczego Feliks zmienił nazwisko, nie wiadomo.
 
@@ -131,7 +133,10 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 
 | Rok | Wydarzenie |
 |---|---|
+| ok. 1747 | Rodzi się Mikołaj Gajowniczek |
+| 1778 | Ślub Mikołaja z Katarzyną Gielo w Latowiczu |
 | 1818 | Ślub Jana Gajowniczka z Katarzyną Redą |
+| 1822 | W Żebraczce umiera Mikołaj |
 | 1835 | Rodzi się Feliks |
 | 1861 | Feliks, lokaj w Potyczy, żeni się z Kunegundą |
 | 1868 | Umiera Kunegunda, Feliks żeni się z Józefą |
@@ -157,6 +162,8 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 
 | Dokument | Pewność |
 |---|---|
+| Seroczyn, [ślub 62/1818](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6082807) (skan 21) i [zgon 32/1822](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6082795) (skan 25) | odczytane |
+| Latowicz, ślub 736/1778 | z indeksu |
 | [Seroczyn, chrzest 14/1835](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6078335) | odczytany |
 | Seroczyn, zgony [25/1853](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6078379) i [42/1856](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6078383) | odczytane |
 | Czersk, śluby [21/1861](https://metryki.genealodzy.pl/index.php?op=pg&id=1042&sy=1861&kt=2&plik=018-021.jpg) i [10/1868](https://metryki.genealodzy.pl/index.php?op=pg&id=1042&sy=1868&kt=2&plik=007-010.jpg) | odczytane |
