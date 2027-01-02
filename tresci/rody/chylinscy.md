@@ -14,13 +14,17 @@ W tym jednym akcie pan młody nazywa się Aleksander Teofil. Potem pierwsze imi�
 
 ## Bracia z Nowego Miasta
 
-Kiedy w 1874 r. Teofil i Katarzyna chrzcili pierwsze dziecko, Klementynę, chrzestnym był Modest Chyliński. Przez następne dwadzieścia trzy lata Modest w naszych aktach milczy.
+Kiedy w 1874 r. Teofil i Katarzyna chrzcili pierwsze dziecko, Klementynę, chrzestnym był Modest Chyliński z Nowego Miasta.
 
-Odzywa się w lutym 1897 r. w Nowym Mieście, o szóstej wieczorem, jako pan młody. Ma 56 lat i jest kawalerem. Marianna Grzelak ma 26. Oboje uznają przy ślubie syna, Józefa Rafała, który urodził się im w 1892 r. Modest bierze pióro i podpisuje się własną ręką, czego Teofil nie potrafił.
+Sam ożenił się późno, w lutym 1897 r. w Nowym Mieście, o szóstej wieczorem. Ma 56 lat i jest kawalerem. Marianna Grzelak ma 26. Oboje uznają przy ślubie syna, Józefa Rafała, który urodził się im w 1892 r. Modest bierze pióro i podpisuje się własną ręką, czego Teofil nie potrafił.
 
 Jego ojciec też miał na imię Franciszek, a wiek pasuje do starszego brata. Modest był więc najpewniej bratem Teofila.
 
 Był też trzeci syn Franciszka i Marianny, Józef, urodzony w Nowym Mieście około 1845 r. Przez całe życie tam gospodarował. Z Barbarą Bisińską miał co najmniej dziesięcioro dzieci. Gdy owdowiał, 15 września 1906 r., mając 60 lat, ożenił się drugi raz, z Karoliną Gozdowską, wdową, która trudniła się handlem. Zmarł 1 kwietnia 1921 r. o dziewiątej rano. Zgon zgłosił zięć, Antoni Obrębski.
+
+Te trzy domy łączy Modest. W sierpniu 1875 r., rok po chrzcie Klementyny, był świadkiem przy zapisie Rocha Edwarda, syna Józefa. W lutym 1881 r. trzymał do chrztu Romanę, córkę Józefa. Ten sam kawaler z Nowego Miasta był więc chrzestnym u Teofila i u Józefa. W 1899 r. chrzestną najmłodszej córki Józefa, Ewy, została Marianna Chylińska, może świeżo poślubiona żona Modesta.
+
+> Tak zachowują się bracia i stryjowie. Słowa „brat” nie ma jednak w żadnym z tych aktów.
 
 Jeśli to rzeczywiście trzej bracia, widać, jak podzieliły się ich losy. Modest i Józef zostali w miasteczku, a Teofil ożenił się z panną z szlacheckich Wyrzyk i to od niego idzie nasza gałąź.
 
@@ -165,7 +169,8 @@ Każdy spadek dzielono między dzieci, więc działki malały z pokolenia na pok
 | [Nowe Miasto, ślub 35/1906](https://metryki.genealodzy.pl/index.php?op=pg&id=1262&sy=1906&kt=2&plik=034-035.jpg) i [zgon 30/1921](https://metryki.genealodzy.pl/index.php?op=pg&id=1590&sy=1921&kt=3&plik=028-032.jpg) (Józef) | odczytane, pokrewieństwo prawdopodobne |
 | [Sarbiewo, chrzest 51/1817](https://metryki.genealodzy.pl/index.php?op=pg&id=1022&sy=1816&kt=1&plik=51-54.jpg) (Franciszek) | odczytany, związek z nami to hipoteza |
 | Nowe Miasto, zgon z 1776 r. (Antoni) | odczytany, pokrewieństwo nieznane |
-| Dzieci Józefa | z indeksu |
+| Nowe Miasto, urodzenia [68/1875](https://metryki.genealodzy.pl/index.php?op=pg&id=1262&sy=1875&kt=1&plik=067-070.jpg), [22/1881](https://metryki.genealodzy.pl/index.php?op=pg&id=1262&sy=1881&kt=1&plik=019-022.jpg) i [110/1899](https://metryki.genealodzy.pl/index.php?op=pg&id=1262&sy=1899&kt=1&plik=107-110.jpg) (Modest jako świadek i chrzestny) | odczytane |
+| Pozostałe dzieci Józefa | z indeksu |
 | Gzy, ślub 10/1905 | z indeksu, skanu nie ma w internecie |
 | Winnica, urodzenia 65/1908, 95/1910, 91/1911, 3/1913, 81/1914, 105/1915, 31/1917, 45/1919, 101/1920 | odczytane |
 | Winnica, zgony 22/1917, 48/1919, 35/1923 | odczytane |

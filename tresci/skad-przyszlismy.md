@@ -16,7 +16,7 @@ W Głodowie urodziło im się dziewięcioro dzieci. Trzech chłopców zmarło, z
 
 [Chylińscy](rody/chylinscy.html), [Romanowie i Wyrzykowscy](rody/romanowie.html) mieli bardzo mało ziemi. Romanów i Wyrzykowskich akty nazywają szlachtą, a Chylińscy najpewniej też nią byli. Tyle że herb nie ciągnął pługa. Dziedzic cząstkowy wychodził w pole tak samo jak jego sąsiad chłop, a po jego śmierci pole dzielono między dzieci i każdemu przypadało mniej.
 
-Teofil i Katarzyna zaczynali w Wyrzykach Wielkich. Gdy w 1874 r. chrzcili pierwszą córkę, Klementynę, chrzestnym był Modest Chyliński, najpewniej starszy brat Teofila. Modest wraca w księgach po dwudziestu trzech latach. W lutym 1897 r. kawaler tego imienia, pięćdziesięciosześcioletni rolnik, bierze w Nowym Mieście ślub z dwudziestosześcioletnią Marianną Grzelak. Oboje uznają przy tym syna, Józefa Rafała, który ma już cztery lata. Pod aktem Modest podpisuje się sam.
+Teofil i Katarzyna zaczynali w Wyrzykach Wielkich. Gdy w 1874 r. chrzcili pierwszą córkę, Klementynę, chrzestnym był Modest Chyliński, najpewniej starszy brat Teofila. Siedem lat później ten sam Modest trzymał do chrztu córkę Józefa Chylińskiego z Nowego Miasta, najpewniej trzeciego z braci. Ożenił się dopiero w lutym 1897 r. Kawaler, pięćdziesięciosześcioletni rolnik, bierze w Nowym Mieście ślub z dwudziestosześcioletnią Marianną Grzelak. Oboje uznają przy tym syna, Józefa Rafała, który ma już cztery lata. Pod aktem Modest podpisuje się sam.
 
 Między 1882 a 1884 r. Teofil i Katarzyna przenieśli się do Poniatów Ciborów pod Winnicą. Pierwszy ślad po nich w nowej wsi jest niepozorny. Adolfa urodziła się tam w czerwcu 1884 r., a zapisano ją dopiero tuż przed Wigilią. Ksiądz podał powód spóźnienia: choroba ojca.
 
@@ -46,7 +46,7 @@ Według rodziny Aleksandra i Tadeusz mniej więcej w połowie lat siedemdziesią
 
 ## Świadek przy kołysce
 
-[Mrozowie](rody/mrozowie.html) szli z Porządzia przez Sieczychy i około 1880 r. byli już w Wólce Lubielskiej. Wtedy, 22 listopada o pierwszej po południu, Walenty Mróz ożenił się w Lubielu z Marianną Postek. On miał dwadzieścia sześć lat, ona dwadzieścia jeden.
+[Mrozowie](rody/mrozowie.html) szli z Porządzia przez Sieczychy i około 1880 r. byli już w Wólce Lubielskiej. Tam, 22 listopada o pierwszej po południu, Walenty Mróz ożenił się w Lubielu z Marianną Postek. On miał dwadzieścia sześć lat, ona dwadzieścia jeden.
 
 Przez następne siedemnaście lat rodziły im się dzieci, co najmniej siedmioro, i nie wszystkie zostawały. Sam Walenty umarł w 1900 r., w wieku czterdziestu sześciu lat. Najmłodsza córka miała wtedy trzy lata.
 

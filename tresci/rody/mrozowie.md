@@ -4,7 +4,9 @@ Mrozowie to chłopi z lasów i piasków między Wyszkowem a Narwią. W 1851 r. J
 
 Nie zagrzali tam miejsca. W latach 1857–1863 mieszkali już w Sieczychach, w parafii Długosiodło, i tam przyszli na świat Józefa (1857), po mężu Prus, Franciszek (1860) i Anna (1863). Około 1880 r. rodzina była w Wólce Lubielskiej nad Narwią. Marianna wtedy nie żyła, a Walenty mieszkał przy ojcu.
 
-Trzy wsie w niespełna trzydzieści lat. Żaden akt nie mówi, dlaczego. Zwykle znaczyło to jedno: brak własnej ziemi albo ziemię zbyt małą, żeby się jej trzymać.
+Na tym się nie skończyło. Walenty z żoną i dziećmi przenosił się dalej: w 1889 i 1891 r. mieszkał w Bielinie, w lutym i sierpniu 1894 r. w osadzie, którą ksiądz zapisał po rosyjsku jako „Хощенякъ”, a w 1897 r. był z powrotem w Wólce. Nazwy tej osady nie umiemy dziś wskazać na mapie.
+
+Żaden akt nie mówi, dlaczego. Zwykle znaczyło to jedno: brak własnej ziemi albo ziemię zbyt małą, żeby się jej trzymać.
 
 Wólka nie była duża. W 1827 r. liczyła dwadzieścia domów i stu osiemnastu mieszkańców. W takiej wsi każdy był komuś świadkiem, kumem albo szwagrem.
 
@@ -18,15 +20,25 @@ Pierwsza córka, Julianna, urodziła się 21 listopada 1881 r., w przeddzień ro
 |---|---|---|
 | Julianna | 1881 | ślubu nie znaleziono |
 | bez imienia | 1884 | zmarło w tym samym roku |
-| Stanisław | 1886 | ślub w 1908 r. z Rozalią Nisio |
-| Katarzyna | 1889 | zmarła w 1893 r. |
-| Antoni | 1891 | zmarł w 1895 r. |
-| Jan | 1894 | ślub w 1913 r. z Heleną Wawrzyńczak |
-| Franciszka | 1897 | zmarła niezamężna w 1916 r. |
+| Stanisław | 13 kwietnia 1886, Wólka, o szóstej wieczorem | ślub w 1908 r. z Rozalią Nisio |
+| Katarzyna | 27 lutego 1889, Bielino | zmarła w 1893 r. |
+| Antoni | 4 września 1891, Bielino | zmarł w 1895 r. |
+| Jan | 16 lutego 1894, „Хощенякъ” | ślub 20 lipca 1913 r. z Heleną Wawrzyńczak z Chrzczanki |
+| Franciszka | 1897, Wólka | zmarła niezamężna w 1916 r. |
 
 Troje z siedmiorga nie dożyło piątych urodzin. Jedno nie dożyło nawet imienia.
 
 Walenty zmarł w 1900 r., mając 46 lat. Najmłodsza córka miała trzy lata, Stanisław czternaście. Zgon zgłosił brat zmarłego, Franciszek, ten sam, który urodził się w Sieczychach. Sam zmarł w 1915 r. Marianna została z dziećmi i osiem lat później doczekała ślubu Stanisława.
+
+## Rodzeństwo Walentego i sierpień 1894
+
+Najmłodsza siostra, Anna, wyszła za mąż 3 lutego 1885 r. o piątej po południu. Jej mężem był Jan Kruszewski z Dzbądza, z parafii Różan. Mieszkała wtedy jeszcze przy ojcu w Wólce.
+
+Józefa długo była panną i to ona trzymała do chrztu pierwszą córkę Walentego. Za mąż poszła 8 lipca 1889 r., mając 32 lata, za wdowca z Wólki, Rocha Prusa. W tym akcie ojciec, Józef Mróz, wciąż żyje. To ostatni jego ślad.
+
+Małżeństwo trwało pięć lat. 8 sierpnia 1894 r. zmarł Roch. Pięć dni później umarła jego córka z pierwszego małżeństwa, kilkuletnia Teofila. Po następnych dwóch dniach, 15 sierpnia o piątej rano, zmarła Józefa, mając 36 lat. Zgłosili to obaj bracia, Walenty i Franciszek. Księga nie podaje przyczyny.
+
+Franciszek był wtedy wdowcem po Juliannie z Borkowskich. Niecałe dwa miesiące po pogrzebie siostry, 8 października 1894 r., ożenił się w Długosiodle z dziewiętnastoletnią Antoniną Książek. W 1900 r. zgłaszał śmierć Walentego, a w 1913 r. stał jako świadek na ślubie jego syna Jana, który nie miał już ojca. Zmarł w Wólce 12 lipca 1915 r. o jedenastej przed południem.
 
 ## Postkowie i Wróblowie z Obrytego
 
@@ -87,10 +99,15 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 | 1854 | Ślub Antoniego Nisio z Rozalią w Długosiodle |
 | 1880 | Ślub Walentego z Marianną Postek w Lubielu |
 | 1882 | Ślub Stanisława Nisio z Katarzyną Ordak |
+| 1885 | Ślub Anny Mróz z Janem Kruszewskim |
 | 1886 | Rodzi się Stanisław |
 | 1888 | W Sieczychach rodzi się Rozalia Nisio |
+| 1889 | Ślub Józefy Mróz z Rochem Prusem; ostatni ślad jej ojca Józefa |
+| 1894 | W ciągu tygodnia umierają Roch, Teofila i Józefa Prusowie |
 | 1900 | Umiera Walenty |
 | 1908 | Ślub Stanisława z Rozalią Nisio w Długosiodle |
+| 1913 | Ślub Jana Mroza z Heleną Wawrzyńczak |
+| 1915 | Umiera Franciszek |
 | 1922 | Rodzi się Czesław |
 
 ## Skąd to wiemy
@@ -100,6 +117,10 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 | Dzieje Sieczych | [PTTK Mazowsze](https://mazowsze.szlaki.pttk.pl/587-pttk-mazowsze-wies-sieczychy), [Wikipedia](https://pl.wikipedia.org/wiki/Sieczychy), [opis akcji „Taśma”](http://www.info-pc.home.pl/whatfor/baza/akc_tasma.htm) |
 | Lubiel, ślub 33/1880 | odczytany |
 | Lubiel, urodzenie 110/1881 | odczytany |
+| Lubiel, urodzenia [54/1886](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1886&kt=1&plik=051-054.jpg), [33/1889](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1889&kt=1&plik=031-034.jpg), [124/1891](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1891&kt=1&plik=123-126.jpg), [33/1894](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1894&kt=1&plik=031-034.jpg), [28/1897](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1897&kt=1&plik=027-030.jpg) | odczytane |
+| Lubiel, śluby [10/1885](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1885&kt=2&plik=10-11.jpg), [32/1889](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1889&kt=2&plik=32-33.jpg) i [21/1913](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1913&kt=2&plik=021.jpg) | odczytane |
+| [Długosiodło, ślub 63/1894](https://metryki.genealodzy.pl/index.php?op=pg&id=1328&sy=1894&kt=2&plik=063.jpg) | odczytany |
+| Lubiel, zgony [71, 74 i 75/1894](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1894&kt=3&plik=070-075.jpg) oraz [47/1915](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1915&kt=3&plik=047-048.jpg) | odczytane |
 | Długosiodło, ślub 11/1908 | odczytany |
 | [Lubiel, urodzenie 103/1922](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1922&kt=1&plik=103-106.jpg) | odczytany |
 | Lubiel, zgon 8/1897 (Jadwiga Postek) | odczytany |
@@ -107,12 +128,13 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 | [Długosiodło, ślub 28/1854](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-DS3S?i=64&cat=333087) | odczytany, rok według indeksu |
 | [Długosiodło, urodzenie 142/1859](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-RSY4-F?i=53&cat=333087) | odczytany |
 | [Długosiodło, urodzenie 64/1863](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-RSYS-Y?i=178&cat=333087) | odczytany |
-| Pozostałe dzieci Walentego | z indeksu |
+| Dziecko z 1884 r. i daty śmierci Katarzyny, Antoniego i Franciszki | z indeksu |
 
 > W Lubielu żył też drugi Walenty Mróz, żonaty z Marianną z Archackich. Łatwo pomylić obie rodziny.
 
 ## Czego jeszcze szukamy
 
 - Aktu ślubu Czesława i Jadwigi, zapewne z lat 1945–1950.
-- Zgonu Józefa Mroza, między 1880 a 1900 r.
+- Zgonu Józefa Mroza. Żył jeszcze w lipcu 1889 r., a w sierpniu 1894 r. już nie.
+- Jego rodziców. W Sieczychach żyła liczna rodzina innego Józefa Mroza i Urszuli, ale pokrewieństwa nie dowodzi żaden akt.
 - Losów Julianny i Jana oraz ich potomków.
