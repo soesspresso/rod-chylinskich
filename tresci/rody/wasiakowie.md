@@ -56,6 +56,8 @@ Najpierw więc przeszli na pruską stronę, a po kilkunastu latach wrócili. Dla
 
 Błonie, ostatnie miejsce w tabeli, kryje niespodziankę. Jesienią 1867 r. Józef i Marianna Piechalakowie służyli w Błoniu. W tym samym Błoniu, w tym samym roku, Piotrowi i Antoninie Wasiakom urodził się syn Franciszek, a dzieci rodziły im się tam od 1862 do 1873 r. Adam miał wtedy blisko jedenaście lat, Anna około dziewięciu. Pobrali się siedemnaście lat później w Warszawie, ponad sto kilometrów dalej.
 
+Błonie ma też miejsce w podręcznikach. 11 sierpnia 1892 r. w domu rządcy folwarku urodził się tam Władysław Anders, późniejszy generał spod Monte Cassino. Wasiaków już wtedy w Błoniu nie widać, ale niedaleko, w Witowie i Głogowej, żyli jeszcze Marianna Piechalakowa oraz Piotr i Antonina.
+
 > Akty tego nie mówią, ale Adam i Anna mogli znać się od dziecka. Czy tak było i jak spotkali się w Warszawie, nie wiemy.
 
 Józef zmarł między 1867 a 1874 r. Marianna jako wdowa pracowała w Ostałowie pod Krośniewicami. Ostatnie lata spędziła w Witowie przy córce i tam zmarła 16 maja 1894 r. Akt daje jej 95 lat, ale z aktu ślubu wychodzi około 72. Sąsiadom, którzy zgłaszali zgon, musiała się wydawać bardzo stara.

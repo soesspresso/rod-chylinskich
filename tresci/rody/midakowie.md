@@ -30,7 +30,16 @@ W zbiorach tego samego muzeum jest Tadeusz Bociański „Bomba” (1925–2004),
 
 Gać to dzisiejsze Radiowo. Leżała w parafii Babice, po sąsiedzku z Wólką Węglową, i od około 1818 r. należała do majątku Opaleń. Nazwa pochodzi najpewniej od grobli z faszyny, usypanej przez mokradła. W 1827 r. była to garstka ludzi: trzy domy i czterdziestu mieszkańców.
 
-W 1842 r. dobra opisano w „Gazecie Rządowej”. W Gaci stał dworek pod gontem, murowana obora, sześć chłopskich chałup i karczma Hila Jakubowicza Libermanna. Mieszkało tam kilkanaście rodzin, a historyk Bielan wymienia wśród nich akurat trzy nasze: Kajszczaków, Kordków i Smolińskich.
+W 1842 r. dobra poszły na licytację za długi i „Gazeta Rządowa” wydrukowała ich opis. W Gaci stał dworek pod gontem, murowana obora, sześć chłopskich chałup pod strzechą i szynk Hila Jakubowicza Libermanna. Potem następuje coś, czego w takich ogłoszeniach nikt dziś nie szuka: lista wszystkich trzynastu gospodarzy, z imienia i nazwiska.
+
+Pierwszy na liście jest **Mikołaj Kajszczak**. Ten sam, który ćwierć wieku wcześniej żenił się jako pomocnik fornala, był więc teraz osiadłym gospodarzem. Drugi jest Michał Ludwicki, przodek [Horosiów](horosiowie.html), dwunasty **Wawrzyniec Smoliński**. W sąsiednich Mościskach zapisano Stefana „Kadka”, czyli najpewniej **Stefana Kordka**.
+
+| Wieś | Gospodarz | Co był winien dworowi |
+|---|---|---|
+| Gać | Mikołaj Kajszczak, Michał Ludwicki, Wawrzyniec Smoliński | dwa dni pracy pieszo w tygodniu, a latem jeszcze dwa dni dodatkowej pracy, także pieszo |
+| Mościska | Stefan Kordek | dwa dni z własnym zaprzęgiem, jeden dzień pieszo i nocna warta we dworze po kolei |
+
+Cała czwórka mogła się znać z pola. Cztery lata później dzieci Kordka i Smolińskiego wzięły ślub.
 
 Nową nazwę wieś wybrała sobie sama. W 1938 r. gromada, której sąsiadką była wielka radiostacja, uchwaliła, że będzie się nazywać Radiowo.
 
@@ -86,7 +95,8 @@ Wawrzyszew wszedł w granice miasta 14 maja 1951 r. Ludzie nigdzie się nie prze
 
 | Dokument | Pewność |
 |---|---|
-| Gać w 1827, 1842 i 1938 r. | [Mateusz Napieralski, „Radiowo niejedno ma imię”](https://bielany.um.warszawa.pl/-/radiowo-niejedno-ma-imie), opracowanie |
+| Lista gospodarzy Gaci i Mościsk | [„Gazeta Rządowa Królestwa Polskiego” 1842, nr 95](https://crispa.uw.edu.pl/object/files/677312/display/PDF?pageNumber=18), odczytana |
+| Gać w 1827 i 1938 r. | [Mateusz Napieralski, „Radiowo niejedno ma imię”](https://bielany.um.warszawa.pl/-/radiowo-niejedno-ma-imie), opracowanie |
 | Babice, śluby [3/1814](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=202&kt=2&plik=01-03.jpg), [2/1817](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=206&kt=2&plik=02-03.jpg) i [16/1821](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=210&kt=2&plik=16-17.jpg) | odczytane |
 | [Babice, zgon 107/1897](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1897&kt=3&plik=107-110.jpg) | odczytany |
 | Babice, ślub 8/1889 | odczytany |

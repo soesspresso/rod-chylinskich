@@ -28,6 +28,16 @@ Gdy w grudniu 1866 r. urodziła się córka Feliksa, Barbara, do chrztu trzymali
 
 Feliks umiał się podpisać. Jego własnoręczne podpisy są pod aktami z 1861, 1867 i 1868 r. Wśród ludzi jego stanu nie było to regułą.
 
+## Jak wyglądał ten dwór
+
+Dom w Potyczy rozebrano w XX wieku, ale można po nim przejść dzięki dłużnikowi. We wrześniu 1870 r. nowy dziedzic, Kruszewski, sam miał już komornika na karku, a o swoje upominał się Jan Minasowicz. Urzędnik spisał cały majątek, budynek po budynku, a „Dziennik Warszawski” to wydrukował. Feliksa nie było tam od niedawna, widział więc zapewne prawie to samo.
+
+Dwór nazywano pałacem. Był murowany, z dwoma pawilonami po bokach, blaszanym dachem i dziesięcioma kominami. Przed wejściem stała weranda obrośnięta dzikim winem, a podjazd z trawnikami zamykała sztachetowa brama między murowanymi słupami. Dalej były stajnia dla koni pojazdowych, wozownia, oficyna i osobny drewniany dom dla czeladzi. Ludzi wołał do pracy dzwonek ze spiżu, zawieszony na słupie.
+
+Za pałacem ciągnął się ogród angielski z czterema stawami połączonymi kanałami. Przez wodę szedł most na dębowych palach z altaną pośrodku. Były zegar słoneczny, winorośle, 575 drzew owocowych, a nawet ananasarnia, wtedy już w ruinie. Rybacy za prawo połowu na Wiśle musieli co tydzień oddawać na dworską kuchnię trzy funty ryb.
+
+Kawałek dalej stały chałupy. Dwudziestu uwłaszczonych chłopów z Potyczy miało razem 24 morgi, czyli przeciętnie niewiele ponad pół hektara na gospodarza.
+
 ## Trzy małżeństwa
 
 **Kunegunda Bozacka** z Tuliszkowa była we dworze panną młodszą, czyli służącą pani domu. Pobrali się 14 października 1861 r., gdy miała 22 lata. Mieli troje dzieci: Jana Marcelego (1864–1867), Józefa Franciszka (zmarł w 1865 r., w roku urodzenia) i Barbarę Wiktorię (1866). Kunegunda zmarła na początku marca 1868 r. Z trojga dzieci żyła już tylko Barbara, niespełna półtoraroczna.
@@ -44,11 +54,11 @@ Feliks umiał się podpisać. Jego własnoręczne podpisy są pod aktami z 1861,
 
 W ciągu trzech lat w Potyczy zmieniło się prawie wszystko, i w domu Feliksa, i dookoła niego.
 
-W 1867 r. wieś przestała być siedzibą gminy. W tym samym roku zmarł najstarszy syn Feliksa, trzyletni Jan Marceli. W 1868 r. w majątku przeprowadzono uwłaszczenie i wydzielono dwadzieścia osad włościańskich. Na początku marca tego roku umarła Kunegunda, a w październiku Feliks ożenił się z Józefą. Dwór miał wtedy własne kłopoty. W 1865 i znowu w 1868 r. dobrom groziła licytacja za długi. Minasowicz ratował się sprzedażą części lasu, zwanej Chrusta, a uwłaszczenie zabrało mu następne grunty. W 1869 lub 1870 r. sprzedał Potycz Ludwikowi Kruszewskiemu i zostawił sobie tylko folwark Coniew. Zadbał przy tym o swojego furmana: nowy dziedzic zobowiązał się dać mu mieszkanie, opał i utrzymanie. O kamerdynerze w opracowaniu, które znamy, nie ma słowa. Wiosną 1870 r. Feliksa nie było już w Potyczy.
+W 1867 r. wieś przestała być siedzibą gminy. W tym samym roku zmarł najstarszy syn Feliksa, trzyletni Jan Marceli. W 1868 r. w majątku przeprowadzono uwłaszczenie i wydzielono dwadzieścia osad włościańskich. Na początku marca tego roku umarła Kunegunda, a w październiku Feliks ożenił się z Józefą. Dwór miał wtedy własne kłopoty. W 1865 i znowu w 1868 r. dobrom groziła licytacja za długi. Minasowicz ratował się sprzedażą części lasu, zwanej Chrusta, a uwłaszczenie zabrało mu następne grunty. W 1869 lub 1870 r. sprzedał Potycz Antoniemu Ludwikowi Kruszewskiemu i zostawił sobie tylko folwark Coniew. Zadbał przy tym o swojego furmana: nowy dziedzic zobowiązał się dać mu mieszkanie, opał i utrzymanie. O kamerdynerze w opracowaniu, które znamy, nie ma słowa. Wiosną 1870 r. Feliksa nie było już w Potyczy.
 
-Uwłaszczenie dawało ziemię tym, którzy na niej gospodarowali. Feliks był ze dworu, nie z roli, więc sam zapewne nic nie dostał. Sąsiedzi stawali się za to właścicielami, a dwór, w którym służył co najmniej od 1861 r., przechodził w obce ręce.
+Uwłaszczenie dawało ziemię tym, którzy na niej gospodarowali. Feliks był ze dworu, nie z roli, więc sam zapewne nic nie dostał. Wiele też nie stracił, bo działki były maleńkie. Sąsiedzi stawali się za to właścicielami, a dwór, w którym służył co najmniej od 1861 r., przechodził w obce ręce.
 
-> Żaden akt nie mówi, dlaczego Feliks odszedł. Długi i sprzedaż majątku pasują do dat najlepiej, ale to domysł. Listy dwudziestu osad jeszcze nie widzieliśmy.
+> Żaden akt nie mówi, dlaczego Feliks odszedł. Długi i sprzedaż majątku pasują do dat najlepiej, ale to domysł. Nazwisk dwudziestu gospodarzy jeszcze nie znamy.
 
 ## Na własny rachunek
 
@@ -56,7 +66,7 @@ Feliks miał 35 lat i pierwszy raz, o ile wiemy, pracował dla siebie. W Piasecz
 
 Prawo do wyrobu i sprzedaży trunków należało do właściciela dóbr. Szynkarz tylko je dzierżawił: płacił czynsz i ryzykował własnymi pieniędzmi. Do karczmy przychodziło się po wódkę, ale też po wiadomości, na wesele i na ugodę.
 
-Najpóźniej w 1879 r. Feliks wrócił do Potyczy i do służby. Dwór miał już innego pana. W 1879 r. Feliks jest jeszcze kamerdynerem, trzy lata później znów lokajem, jak na początku. Zmarł 18 stycznia 1882 r. o ósmej rano, mając niespełna 47 lat. Jego najmłodszy syn miał nieco ponad dwa lata.
+Najpóźniej w 1879 r. Feliks wrócił do Potyczy i do służby. Dwór miał już innego pana, a w 1881 r. kupił go kolejny, Klemens Paprocki. Ten zapisał później majątek Towarzystwu Ogrodniczemu w Warszawie, a chłopom z Potyczy dom na szkołę. W 1879 r. Feliks jest jeszcze kamerdynerem, trzy lata później znów lokajem, jak na początku. Zmarł 18 stycznia 1882 r. o ósmej rano, mając niespełna 47 lat. Jego najmłodszy syn miał nieco ponad dwa lata.
 
 | Rok | Miejsce | Zajęcie |
 |---|---|---|
@@ -189,6 +199,8 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | [Leszno, urodzenie 99/1912](https://metryki.genealodzy.pl/index.php?op=pg&id=1021&sy=1912a&kt=1&plik=0099-0102.jpg) | odczytany |
 | [Biogram „Gniewa”](https://www.1944.pl/powstancze-biogramy/aleksander-gajewski,10680.html) | Muzeum Powstania Warszawskiego |
 | Gmina, uwłaszczenie i sprzedaż Potyczy | [Wikipedia, hasło „Potycz”](https://pl.wikipedia.org/wiki/Potycz), bez wglądu w dokumenty |
+| Opis pałacu, ogrodu i folwarku | [„Dziennik Warszawski” 1870, nr 246](https://crispa.uw.edu.pl/object/files/297500/display/PDF?pageNumber=11), odczytany |
+| Testament Klemensa Paprockiego | [„Kuryer Codzienny” 1895, nr 183](https://crispa.uw.edu.pl/object/files/665846/display/PDF?pageNumber=3), odczytany |
 | Minasowicz w powstaniu styczniowym | [Wiki Ormianie, „Stefan Julian Minasowicz”](https://wiki.ormianie.pl/index.php?title=Stefan_Julian_Minasowicz), opracowanie, czytane we fragmentach |
 | Licytacje, las Chrusta, umowa z Kruszewskim | [historia Potyczy na gorakalwaria.info](http://www.gorakalwaria.info/pliki/historia.php?rozwin=91), opracowanie, czytane we fragmentach |
 | Minasowiczowie, długi i sprzedaż dóbr | [Patryk Zduńczyk, „Koloniści z Kępy Potyckiej”](https://okolicekonstancina.pl/2024/01/15/kolonisci-z-kepy-potyckiej/), opracowanie |
@@ -200,8 +212,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 
 - Dokumentu, który łączy nazwiska Gajowniczek i Gajewski.
 - Tabeli likwidacyjnej Potyczy, czyli spisu dwudziestu osad z czasu uwłaszczenia.
-- Akt sprawy Minasowiczów z 1864 r. Zeznania służby mogłyby wymieniać Feliksa.
-- Opisu majątku Potycz z „Dziennika Warszawskiego” z 1870 r. Mógłby pokazać dwór, w którym służył Feliks.
+- Akt sprawy Minasowiczów z 1864 r. Zeznania służby mogłyby wymieniać Feliksa. Większość akt tego sądu spłonęła w Warszawie w 1944 r., część może być w Moskwie.
 - Śmierci Aleksandra Gabriela po 1912 r.
 - Adresu kamienicy z rodzinnej opowieści. Nawet nazwa ulicy bardzo by pomogła.
 - Losów Ludwika i Józefy Mikołajczyków.

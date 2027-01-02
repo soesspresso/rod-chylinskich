@@ -40,6 +40,8 @@ O pokolenie wcześniej, 15 stycznia 1820 r., stał w tym samym kościele Jan Gry
 
 Po stronie Katarzyny nie było tak zwyczajnie. Jej ojciec, Piotr Ludwicki, syn Michała i Zofii z Rzeźniczków z Gaci, miał 22 lata i był fornalem u dworu w Opaleniu. 14 maja 1843 r. ożenił się z Julianną z Detków, starszą od niego o dziesięć lat. Była wdową. Jej pierwszy mąż, Szczepan Kowalski, zmarł niespełna rok wcześniej. Rok po ślubie mieli już córkę Katarzynę.
 
+Michała Ludwickiego, ojca Piotra, znamy też z gazety. W 1842 r. [„Gazeta Rządowa”](https://crispa.uw.edu.pl/object/files/677312/display/PDF?pageNumber=18) wydrukowała listę gospodarzy z Gaci i Michał jest na niej drugi. Odrabiał dla dworu dwa dni w tygodniu pieszo, a latem jeszcze dwa. Tuż przed nim zapisano Mikołaja Kajszczaka, o którym piszemy u [Midaków](midakowie.html).
+
 ## Glinkowie i Gołąbowie
 
 Druga połowa rodziny Reginy to Glinkowie i Gołąbowie z Wólki Węglowej.
