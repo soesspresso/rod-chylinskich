@@ -4,7 +4,7 @@ Mrozowie to chłopi z lasów i piasków między Wyszkowem a Narwią. W 1851 r. J
 
 Nie zagrzali tam miejsca. W latach 1857–1863 mieszkali już w Sieczychach, w parafii Długosiodło, i tam przyszli na świat Józefa (1857), po mężu Prus, Franciszek (12 grudnia 1860) i Anna (2 kwietnia 1863). Józef miał wtedy trochę ponad trzydzieści lat, urodził się więc około 1829 r. Przy Franciszku zapisano go jako włościanina rolnego, przy Annie już jako gospodarza. Około 1880 r. rodzina była w Wólce Lubielskiej nad Narwią. Marianna wtedy nie żyła, a Walenty mieszkał przy ojcu.
 
-Na tym się nie skończyło. Walenty z żoną i dziećmi przenosił się dalej: w 1889 i 1891 r. mieszkał w Bielinie, w lutym i sierpniu 1894 r. w osadzie, którą ksiądz zapisał po rosyjsku jako „Хощенякъ”, a w 1897 r. był z powrotem w Wólce. Nazwy tej osady nie umiemy dziś wskazać na mapie.
+Na tym się nie skończyło. Walenty z żoną i dziećmi przenosił się dalej: w 1889 i 1891 r. mieszkał w Bielinie, w lutym i sierpniu 1894 r. w Choszczeniaku, a w 1897 r. był z powrotem w Wólce. Choszczeniak był osobną wsią w gminie Obryte jeszcze w 1921 r. Jego położenia na dzisiejszej mapie jeszcze nie ustaliliśmy.
 
 Żaden akt nie mówi, dlaczego. Zwykle znaczyło to jedno: brak własnej ziemi albo ziemię zbyt małą, żeby się jej trzymać.
 
@@ -23,7 +23,7 @@ Pierwsza córka, Julianna, urodziła się 21 listopada 1881 r., w przeddzień ro
 | Stanisław | 13 kwietnia 1886, Wólka, o szóstej wieczorem | ślub w 1908 r. z Rozalią Nisio |
 | Katarzyna | 27 lutego 1889, Bielino | zmarła w 1893 r. |
 | Antoni | 4 września 1891, Bielino | zmarł w 1895 r. |
-| Jan | 16 lutego 1894, „Хощенякъ” | ślub 20 lipca 1913 r. z Heleną Wawrzyńczak z Chrzczanki |
+| Jan | 16 lutego 1894, Choszczeniak | ślub 20 lipca 1913 r. z Heleną Wawrzyńczak z Chrzczanki |
 | Franciszka | 1897, Wólka | zmarła niezamężna w 1916 r. |
 
 Troje z siedmiorga nie dożyło piątych urodzin. Jedno nie dożyło nawet imienia.
@@ -114,6 +114,7 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 
 | Dokument | Pewność |
 |---|---|
+| Choszczeniak i Bielino w gminie Obryte, 1921 | [Leszek Zugaj, „Historia administracji w gminie Rząśnik”](https://docplayer.pl/10595771-Leszek-zugaj-historia-administracji-w-gminie-rzasnik.html), opracowanie |
 | Dzieje Sieczych | [PTTK Mazowsze](https://mazowsze.szlaki.pttk.pl/587-pttk-mazowsze-wies-sieczychy), [Wikipedia](https://pl.wikipedia.org/wiki/Sieczychy), [opis akcji „Taśma”](http://www.info-pc.home.pl/whatfor/baza/akc_tasma.htm) |
 | Lubiel, ślub 33/1880 | odczytany |
 | Lubiel, urodzenie 110/1881 | odczytany |
