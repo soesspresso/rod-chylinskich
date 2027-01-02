@@ -18,7 +18,7 @@ Ten najmłodszy syn, Feliks, urodził się 20 lutego 1835 r. o ósmej rano. Naza
 
 ## Feliks we dworze w Potyczy
 
-Dwudziestokilkuletni Feliks trafił nad Wisłę, do dworu w Potyczy pod Czerskiem, kilkadziesiąt kilometrów od rodzinnej wsi. Majątek należał do Stefana Juliana Minasowicza, syna poety Józefa Dionizego. W 1861 r. Feliks był tam lokajem, w 1864 r. kamerdynerem, w 1867 r. oficjalistą dworskim. W sześć lat przeszedł drogę od człowieka, który podaje płaszcz, do człowieka, któremu powierza się sprawy domu.
+Dwudziestokilkuletni Feliks trafił nad Wisłę, do dworu w Potyczy pod Czerskiem, kilkadziesiąt kilometrów od rodzinnej wsi. Majątek należał do Stefana Juliana Minasowicza. Jego ojciec, Józef Dionizy, poeta i tłumacz ormiańskiego pochodzenia, prowadził tu nowoczesną owczarnię z merynosami, a o Potyczy napisał wiersz. Syn przejął dobra w 1853 r. W 1861 r. Feliks był tam lokajem, w 1864 r. kamerdynerem, w 1867 r. oficjalistą dworskim. W sześć lat przeszedł drogę od człowieka, który podaje płaszcz, do człowieka, któremu powierza się sprawy domu.
 
 Środek tych lat to powstanie styczniowe. Jak przeszło przez Potycz, z naszych akt się nie dowiemy.
 
@@ -42,11 +42,11 @@ Feliks umiał się podpisać. Jego własnoręczne podpisy są pod aktami z 1861 
 
 W ciągu trzech lat w Potyczy zmieniło się prawie wszystko, i w domu Feliksa, i dookoła niego.
 
-W 1867 r. wieś przestała być siedzibą gminy. W tym samym roku zmarł najstarszy syn Feliksa, trzyletni Jan Marceli. W 1868 r. w majątku przeprowadzono uwłaszczenie i wydzielono dwadzieścia osad włościańskich. Na początku marca tego roku umarła Kunegunda, a w październiku Feliks ożenił się z Józefą. Rok później Minasowicz sprzedał dobra Kruszewskiemu. Wiosną 1870 r. Feliksa nie było już w Potyczy.
+W 1867 r. wieś przestała być siedzibą gminy. W tym samym roku zmarł najstarszy syn Feliksa, trzyletni Jan Marceli. W 1868 r. w majątku przeprowadzono uwłaszczenie i wydzielono dwadzieścia osad włościańskich. Na początku marca tego roku umarła Kunegunda, a w październiku Feliks ożenił się z Józefą. Dwór miał wtedy własne kłopoty. W latach sześćdziesiątych dobra były mocno zadłużone i Minasowicz sprzedał część lasu. Potem ubyło mu ziemi wydzielonej chłopom. W 1869 lub 1870 r. sprzedał cały majątek Ludwikowi Kruszewskiemu. Wiosną 1870 r. Feliksa nie było już w Potyczy.
 
 Uwłaszczenie dawało ziemię tym, którzy na niej gospodarowali. Feliks był ze dworu, nie z roli, więc sam zapewne nic nie dostał. Sąsiedzi stawali się za to właścicielami, a dwór, w którym służył co najmniej od 1861 r., przechodził w obce ręce.
 
-> Żaden akt nie mówi, dlaczego Feliks odszedł. Sprzedaż majątku pasuje do dat najlepiej, ale to domysł. Listy dwudziestu osad jeszcze nie widzieliśmy.
+> Żaden akt nie mówi, dlaczego Feliks odszedł. Długi i sprzedaż majątku pasują do dat najlepiej, ale to domysł. Listy dwudziestu osad jeszcze nie widzieliśmy.
 
 ## Na własny rachunek
 
@@ -150,7 +150,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | 1835 | Rodzi się Feliks |
 | 1861 | Feliks, lokaj w Potyczy, żeni się z Kunegundą |
 | 1868 | Umiera Kunegunda, w Potyczy trwa uwłaszczenie, Feliks żeni się z Józefą |
-| 1869 | Minasowicz sprzedaje Potycz |
+| 1869 lub 1870 | Minasowicz sprzedaje Potycz |
 | 1870 | Umierają Józefa i jej córka, Feliks żeni się z Marianną |
 | 1877 | W Skolimowie rodzi się Aleksander Gabriel |
 | 1882 | Umiera Feliks |
@@ -187,6 +187,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | [Leszno, urodzenie 99/1912](https://metryki.genealodzy.pl/index.php?op=pg&id=1021&sy=1912a&kt=1&plik=0099-0102.jpg) | odczytany |
 | [Biogram „Gniewa”](https://www.1944.pl/powstancze-biogramy/aleksander-gajewski,10680.html) | Muzeum Powstania Warszawskiego |
 | Gmina, uwłaszczenie i sprzedaż Potyczy | [Wikipedia, hasło „Potycz”](https://pl.wikipedia.org/wiki/Potycz), bez wglądu w dokumenty |
+| Minasowiczowie, długi i sprzedaż dóbr | [Patryk Zduńczyk, „Koloniści z Kępy Potyckiej”](https://okolicekonstancina.pl/2024/01/15/kolonisci-z-kepy-potyckiej/), opracowanie |
 | Dzieci Jana Gajowniczka, dzieci Omieckich | z indeksu |
 | [Grób na Bródnie, 75E/4/29](https://brodnowski.grobonet.com/grobonet/start.php?id=detale&idg=480226&inni=1) | wyszukiwarka cmentarza |
 | Życie w Łodzi, Alicja i Andrzej, praca Aleksandra przy filmie, nagroda od Prexera | relacja rodzinna z 2027 r., bez dokumentu |
@@ -195,6 +196,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 
 - Dokumentu, który łączy nazwiska Gajowniczek i Gajewski.
 - Tabeli likwidacyjnej Potyczy, czyli spisu dwudziestu osad z czasu uwłaszczenia.
+- Opisu majątku Potycz z „Dziennika Warszawskiego” z 1870 r. Mógłby pokazać dwór, w którym służył Feliks.
 - Śmierci Aleksandra Gabriela po 1912 r.
 - Adresu kamienicy z rodzinnej opowieści. Nawet nazwa ulicy bardzo by pomogła.
 - Losów Ludwika i Józefy Mikołajczyków.

@@ -70,7 +70,7 @@ Urodził się 20 lutego 1835 r. Do chrztu trzymał go Wawrzeniec Gajowniczek, za
 
 Kunegunda zmarła w 1868 r. Z trojga dzieci żyła już tylko Barbara, niespełna półtoraroczna. Jesienią Feliks ożenił się z wdową, Józefą Kondratowicz.
 
-Wokół niego kończył się tymczasem stary porządek. W tym samym 1868 r. uwłaszczono w Potyczy chłopów i wydzielono im dwadzieścia osad. Feliks był człowiekiem ze dworu, nie z roli, więc ziemia zapewne go ominęła. Rok później Minasowicz sprzedał majątek. Może nowy pan nie potrzebował dawnego kamerdynera, a może Feliks sam miał dość cudzych progów. Wiosną 1870 r. był już w Piasecznie pod Warką i dzierżawił wyszynk.
+Wokół niego kończył się tymczasem stary porządek. W tym samym 1868 r. uwłaszczono w Potyczy chłopów i wydzielono im dwadzieścia osad. Feliks był człowiekiem ze dworu, nie z roli, więc ziemia zapewne go ominęła. Dwór tonął w długach, poszła na sprzedaż część lasu, a w 1869 albo 1870 r. cały majątek. Może nowy pan nie potrzebował dawnego kamerdynera, a może Feliks sam miał dość cudzych progów. Wiosną 1870 r. był już w Piasecznie pod Warką i dzierżawił wyszynk.
 
 Wiosna 1870 r. zmieściła się w czterech zapisach. 16 marca urodziła się córka. 19 marca zmarła. 4 kwietnia zmarła jej matka. 14 czerwca Feliks wziął trzeci ślub, z Marianną Godzińską, córką kowala z Obór.
 
