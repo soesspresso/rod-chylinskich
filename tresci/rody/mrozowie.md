@@ -4,7 +4,7 @@ Mrozowie to chłopi z lasów i piasków między Wyszkowem a Narwią. W 1851 r. J
 
 Nie zagrzali tam miejsca. W latach 1857–1863 mieszkali już w Sieczychach, w parafii Długosiodło, i tam przyszli na świat Józefa (1857), po mężu Prus, Franciszek (12 grudnia 1860) i Anna (2 kwietnia 1863). Józef miał wtedy trochę ponad trzydzieści lat, urodził się więc około 1829 r. Przy Franciszku zapisano go jako włościanina rolnego, przy Annie już jako gospodarza. Około 1880 r. rodzina była w Wólce Lubielskiej nad Narwią. Marianna wtedy nie żyła, a Walenty mieszkał przy ojcu.
 
-Na tym się nie skończyło. Walenty z żoną i dziećmi przenosił się dalej: w 1889 i 1891 r. mieszkał w Bielinie, w lutym i sierpniu 1894 r. w Choszczeniaku, a w 1897 r. był z powrotem w Wólce. Choszczeniak był osobną wsią w gminie Obryte jeszcze w 1921 r. Według rodziny leżał koło dzisiejszego Bielina, niecały kilometr na zachód od Wólki Wojciechówek. Syn urodzonego w Wólce Stanisława, Czesław, po wojnie zamieszkał więc niemal po sąsiedzku z miejscem, przez które pół wieku wcześniej przewinął się jego dziadek.
+Na tym się nie skończyło. Walenty z żoną i dziećmi przenosił się dalej: w 1889 i 1891 r. mieszkał w Bielinie, w lutym i sierpniu 1894 r. w Choszczeniaku, a w 1897 r. był z powrotem w Wólce. Choszczeniak był osobną wsią w gminie Obryte jeszcze w 1921 r. Dziś nazwa przetrwała na mapie kilku gospodarstw koło Bielina, niecały kilometr na zachód od Wólki Wojciechówek. Syn urodzonego w Wólce Stanisława, Czesław, po wojnie zamieszkał więc niemal po sąsiedzku z miejscem, przez które pół wieku wcześniej przewinął się jego dziadek.
 
 Żaden akt nie mówi, dlaczego. Zwykle znaczyło to jedno: brak własnej ziemi albo ziemię zbyt małą, żeby się jej trzymać.
 
