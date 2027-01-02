@@ -40,7 +40,11 @@ O pokolenie wcześniej, 15 stycznia 1820 r., stał w tym samym kościele Jan Gry
 
 Po stronie Katarzyny nie było tak zwyczajnie. Jej ojciec, Piotr Ludwicki, syn Michała i Zofii z Rzeźniczków z Gaci, miał 22 lata i był fornalem u dworu w Opaleniu. 14 maja 1843 r. ożenił się z Julianną z Detków, starszą od niego o dziesięć lat. Była wdową. Jej pierwszy mąż, Szczepan Kowalski, zmarł niespełna rok wcześniej. Rok po ślubie mieli już córkę Katarzynę.
 
-Michała Ludwickiego, ojca Piotra, znamy też z gazety. W 1842 r. [„Gazeta Rządowa”](https://crispa.uw.edu.pl/object/files/677312/display/PDF?pageNumber=18) wydrukowała listę gospodarzy z Gaci i Michał jest na niej drugi. Odrabiał dla dworu dwa dni w tygodniu pieszo, a latem jeszcze dwa. Tuż przed nim zapisano Mikołaja Kajszczaka, o którym piszemy u [Midaków](midakowie.html).
+Ludwickich znamy jeszcze o pokolenie głębiej. Kazimierz Ludwicki gospodarował w Opaleniu pod numerem czwartym i zmarł tam 21 marca 1811 r., w wieku około pięćdziesięciu lat. Z żoną, Marianną z Sotomskich, miał syna Michała i córkę Małgorzatę. Michał ożenił się 20 listopada 1813 r. z Zofią Rzeźnicką i od niego pochodzą Horosiowie. Małgorzata wyszła w styczniu 1810 r., mając szesnaście lat, za Franciszka Sucharskiego i od niej pochodzą Kajszczakowie, o których piszemy u [Midaków](midakowie.html).
+
+> Dwie gałęzie drzewa mają więc wspólnych przodków, Kazimierza i Mariannę. Jeśli kiedyś okaże się, że matką Władysława Midaka była Kunegunda z Kajszczaków, to on i Regina Horoś byli bardzo dalekimi krewnymi.
+
+Michała Ludwickiego, ojca Piotra, znamy też z gazety. W 1842 r. [„Gazeta Rządowa”](https://crispa.uw.edu.pl/object/files/677312/display/PDF?pageNumber=18) wydrukowała listę gospodarzy z Gaci i Michał jest na niej drugi. Odrabiał dla dworu dwa dni w tygodniu pieszo, a latem jeszcze dwa. Tuż przed nim zapisano Mikołaja Kajszczaka, którego zgon zgłosi trzy lata później. Sam Michał zmarł 19 kwietnia 1853 r., a Zofia w lutym 1857 r. Ich syn Piotr owdowiał i ożenił się drugi raz, z Katarzyną z Kajszczaków. Umarł w Gaci w Boże Narodzenie 1879 r. Zgłosił to zięć, Jan Gryziewski.
 
 ## Glinkowie i Gołąbowie
 
@@ -97,6 +101,7 @@ Regina, córka Bronisława i siostra Serafina, miała wtedy około piętnastu la
 
 | Dokument | Pewność |
 |---|---|
+| Ludwiccy: śluby [37/1809](https://metryki.genealodzy.pl/index.php?op=pg&id=139&sy=200&kt=5&plik=36-37.jpg) i [11/1813](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=201&kt=2&plik=11-12.jpg), zgony [28/1811](https://metryki.genealodzy.pl/index.php?op=pg&id=139&sy=200&kt=14&plik=28-36.jpg), [40/1853](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1853&kt=3&plik=035-040.jpg), [18/1857](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1857&kt=3&plik=015-018.jpg) i [92/1879](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1879&kt=3&plik=91-92%20SkZ-1.jpg) | odczytane |
 | [Babice, urodzenie 213/1901](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1901&kt=1&plik=211-214.jpg) | odczytany |
 | Wawrzyszew, ślub 8/1925 | odczytany |
 | Zgony z Truskawia, zapisane w 1945 r. | z ksiąg |

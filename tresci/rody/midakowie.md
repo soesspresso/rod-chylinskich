@@ -45,17 +45,33 @@ Nową nazwę wieś wybrała sobie sama. W 1938 r. gromada, której sąsiadką by
 
 Mikołaj Kajszczak przyszedł tu ze świata. Metrykę miał z księgi kościoła św. Anny przy Smardzewicach. Chodzi najpewniej o Smardzewice nad Pilicą, około stu kilometrów od Babic: w pobliskich Nagórzycach indeksy notują Kajszczaków od 1800 r. Gdy 20 stycznia 1817 r. o drugiej po południu stanął przed proboszczem w Babicach, miał trzydzieści lat i służył w Opaleniu „za fornala”, czyli przy dworskich koniach. Był synem Norberta i Justyny. Ożenił się z dwudziestoletnią Agatą Wiśniewską, która mieszkała w Opaleniu przy siostrze. Żadne z nich nie miało już ojca.
 
-Ich syn Józef, urodzony około 1830 r., był już rolnikiem w Gaci. Tam ożenił się z Katarzyną z Sucharskich i tam zmarł, 20 listopada 1897 r. o siódmej wieczorem. Miał 67 lat.
+Pod koniec życia Mikołaj był karczmarzem. Zmarł w Gaci 8 kwietnia 1845 r. o dziewiątej wieczorem. Zostawił czterech synów i cztery córki, a zgon zgłosił między innymi sąsiad z listy, Michał Ludwicki. Ksiądz pomylił się i wpisał zmarłego jako Michała. Dopiero akt następnego ślubu wdowy, z tą samą datą śmierci, wyjaśnił sprawę.
+
+### Trzy śluby karczmarki
+
+Agata została z dziećmi i z karczmą. Dziesięć miesięcy później wyszła za parobka, Łukasza Łuczaka. W akcie zapisano, że utrzymuje się z wyszynku. Łukasz zmarł we wrześniu 1849 r.
+
+20 stycznia 1851 r. Agata, teraz już wprost nazwana karczmarką, stanęła przed ołtarzem trzeci raz. Miała około 55 lat. Pan młody, Franciszek Sucharski, był wdowcem po sześćdziesiątce i ojcem dorosłych dzieci. Świadkował im Wawrzyniec Smoliński.
+
+Jesienią tego samego roku, 23 listopada, w Wawrzyszewie był następny ślub. Józef Kajszczak, syn Agaty i Mikołaja, ożenił się z Katarzyną Sucharską. **Syn Agaty wziął za żonę córkę Franciszka**, czyli od dziesięciu miesięcy swoją przybraną siostrę. Wspólnych rodziców nie mieli. On miał około dziewiętnastu lat, ona skończyła dwadzieścia dwa i służyła w Kaskadzie.
+
+Katarzyna urodziła się 11 sierpnia 1829 r. o piątej rano w Opaleniu. Do chrztu trzymał ją ten sam Wawrzyniec Smoliński. Sześćdziesiąt lat później jej syn Paweł ożeni się z jego wnuczką.
+
+Franciszek Sucharski gospodarzył w Opaleniu, a skończył jako karczmarz w Gaci, po Mikołaju i Łukaszu. Zmarł 10 września 1852 r. Zgłosili to dwaj pasierbowie, Wincenty i Kazimierz Kajszczakowie. Dwa dni po nim umarł Wawrzyniec Smoliński.
+
+Józef był rolnikiem w Gaci i tam zmarł, 20 listopada 1897 r. o siódmej wieczorem. Miał 67 lat. Katarzyna umarła w dzień Wszystkich Świętych 1901 r. W akcie nazwano ją córką nieznanych rodziców. Zgon zgłaszali jej synowie, Feliks i Paweł. Dziadek Franciszek, karczmarz z tej samej wsi, zmarł, zanim Paweł się urodził.
+
+### Kordkowie i Smolińscy
 
 Kordkowie mieszkali w tej okolicy dłużej. 13 lutego 1814 r. o ósmej rano, kilkanaście miesięcy po odwrocie Napoleona spod Moskwy, pobrali się w Babicach Stefan Kordek i Katarzyna Wójcik, oboje z Mościsk. On miał 21 lat i przyszedł z matką, Katarzyną, bo ojciec, Roch, już nie żył. Ona miała 18 lat i przyprowadzili ją oboje rodzice, Stefan i Ewa Wójcikowie. Jednym ze świadków był sąsiad, Roch Głodek.
 
 Siedem lat później Roch Głodek wydawał za mąż własną córkę. 10 listopada 1821 r. Julianna, lat 21, wyszła za Wawrzyńca Smolińskiego, rok starszego syna Jana i Cecylii z Miecznikowskich, także z Mościsk.
 
-Kolejne ćwierć wieku i dzieci z obu tych domów stanęły obok siebie. 8 listopada 1846 r. Wincenty Kordek, syn Stefana i Katarzyny, ożenił się z Franciszką Smolińską, córką Wawrzyńca i Julianny. Świadek z pierwszego ślubu był dziadkiem panny młodej. Ich córka Florentyna Ludwika urodziła się 4 sierpnia 1867 r., po dwudziestu latach małżeństwa.
+Kolejne ćwierć wieku i dzieci z obu tych domów stanęły obok siebie. 8 listopada 1846 r. Wincenty Kordek, syn Stefana i Katarzyny, ożenił się z Franciszką Smolińską, córką Wawrzyńca i Julianny. Świadek z pierwszego ślubu był dziadkiem panny młodej. Stefan Kordek zmarł w Mościskach 24 września 1851 r., a Katarzyna cztery lata później w Bliznem. Zapisano ją jako wyrobnicę. Córka Wincentego i Franciszki, Florentyna Ludwika, urodziła się 4 sierpnia 1867 r., po dwudziestu latach małżeństwa.
 
 Dwa lata przed nią, 25 czerwca 1865 r., w tej samej wsi przyszedł na świat Paweł Kajszczak, syn Józefa i Katarzyny z Sucharskich. Był jednym z dziewięciorga znanych dzieci, urodzonych między 1852 a 1872 r. Przyszedł na świat rok po uwłaszczeniu, należał więc do pierwszych dzieci wsi, które nie znały pańszczyzny.
 
-Paweł i Florentyna pobrali się w Babicach 29 stycznia 1889 r. On miał 24 lata według aktu, ona 20. Mieli córki: Rozalię (1889), Feliksę (1893), Władysławę (1895), Bronisławę (1898) i urodzoną latem 1900 r. Kunegundę.
+Paweł i Florentyna pobrali się w Babicach 29 stycznia 1889 r. On miał 24 lata według aktu, ona 20. Mieli córki: Rozalię (1889), Feliksę (1893), Władysławę (1895), Bronisławę (1898) i urodzoną latem 1900 r. Kunegundę. Paweł zmarł 8 marca 1910 r., gdy Kunegunda miała dziewięć lat.
 
 Rodzina pamięta Kunegundę z Kajszczaków pochowaną na Wawrzyszewie, a matka Władysława Midaka też miała na imię Kunegunda.
 
@@ -83,10 +99,14 @@ Wawrzyszew wszedł w granice miasta 14 maja 1951 r. Ludzie nigdzie się nie prze
 | 1814 | Ślub Stefana Kordka z Katarzyną Wójcik w Babicach |
 | 1817 | Ślub Mikołaja Kajszczaka z Agatą Wiśniewską |
 | 1821 | Midakowie w Wólce Węglowej, ślub Wawrzyńca Smolińskiego z Julianną Głodek |
+| 1845 | W Gaci umiera Mikołaj Kajszczak, karczmarz |
 | 1846 | Ślub Wincentego Kordka z Franciszką Smolińską |
+| 1851 | W styczniu Agata Kajszczakowa wychodzi za Franciszka Sucharskiego, w listopadzie jej syn Józef żeni się z jego córką Katarzyną |
 | 1889 | Ślub Pawła Kajszczaka z Florentyną Kordek |
 | 1897 | W Gaci umiera Józef Kajszczak |
 | 1900 | Rodzi się Kunegunda Kajszczak |
+| 1901 | Umiera Katarzyna z Sucharskich |
+| 1910 | Umiera Paweł Kajszczak |
 | 1928 | Rodzi się Władysław |
 | 1944 | Władysław w Grupie „Kampinos” |
 | 2022 | Umiera Regina |
@@ -95,6 +115,10 @@ Wawrzyszew wszedł w granice miasta 14 maja 1951 r. Ludzie nigdzie się nie prze
 
 | Dokument | Pewność |
 |---|---|
+| [Wawrzyszew, ślub 26/1851](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1851&kt=2&plik=26.jpg) | odczytany |
+| [Babice, chrzest 64/1829](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1829&kt=1&plik=064-069.jpg) | odczytany |
+| Babice, śluby [4/1846](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1846&kt=2&plik=03-06.jpg) i [4/1851](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1851&kt=2&plik=04-05.jpg) | odczytane |
+| Babice, zgony [34/1845](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1845&kt=3&plik=30-35.jpg), [35/1851](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1851&kt=3&plik=29-36.jpg), [98/1852](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1852&kt=3&plik=087-098.jpg), [102/1852](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1852&kt=3&plik=099-110.jpg), [197/1855](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1855&kt=3&plik=195-202.jpg), [228/1901](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1901&kt=3&plik=223-228.jpg), [16/1910](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1910&kt=3&plik=016-021.jpg) | odczytane |
 | Lista gospodarzy Gaci i Mościsk | [„Gazeta Rządowa Królestwa Polskiego” 1842, nr 95](https://crispa.uw.edu.pl/object/files/677312/display/PDF?pageNumber=18), odczytana |
 | Gać w 1827 i 1938 r. | [Mateusz Napieralski, „Radiowo niejedno ma imię”](https://bielany.um.warszawa.pl/-/radiowo-niejedno-ma-imie), opracowanie |
 | Babice, śluby [3/1814](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=202&kt=2&plik=01-03.jpg), [2/1817](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=206&kt=2&plik=02-03.jpg) i [16/1821](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=210&kt=2&plik=16-17.jpg) | odczytane |
