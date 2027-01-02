@@ -1,4 +1,4 @@
-## Najstarsza osoba w drzewie
+## Osiemdziesiąt trzy lata Marianny
 
 Marianna Mieszkowska urodziła się około 1759 r., za panowania Augusta III. Gdy umierała, 19 grudnia 1842 r. w Głodowie, miała według aktu 83 lata. W jej życiu zmieściły się konfederacja barska, trzy rozbiory, Księstwo Warszawskie, przemarsz Napoleona na Moskwę i powstanie listopadowe. Kraj, w którym przyszła na świat, zniknął, gdy miała trzydzieści kilka lat.
 

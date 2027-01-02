@@ -2,7 +2,10 @@
 (() => {
   const M = window.MIGRACJE; if (!M?.rody?.length) return;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), W = 800, H = 620;
-  const baza = document.body.dataset.baza || '', punkty = r => [...r.kroki, ...(r.gniazdo ? [r.gniazdo] : [])].filter(k => M.miejsca[k.miejsce]);
+  const baza = document.body.dataset.baza || '', punkty = r => [...r.kroki, ...(r.gniazdo ? [r.gniazdo] : []), ...(r.boczne || [])].filter(k => M.miejsca[k.miejsce]);
+  // połączenia niepewne: gniazdo rodu oraz „boczne”, czyli rodzina matki albo żony; punkty bez numeru kroku
+  const numer = (r, k, i) => k === r.gniazdo ? 'G' : (r.boczne || []).includes(k) ? '?' : i + 1;
+  const niepewne = r => [...(r.gniazdo && r.kroki.length ? [[r.gniazdo.miejsce, r.kroki[0].miejsce]] : []), ...(r.boczne || []).filter(b => b.do).map(b => [b.miejsce, b.do])].filter(p => p.every(x => M.miejsca[x]));
   let nrMapy = 0;
   // akt: numer rodu albo -1, gdy widać wszystkie
   const rysuj = (svg, akt) => {
@@ -24,7 +27,7 @@
     for (const r of widoczne) { const i = M.rody.indexOf(r), k = r.kroki.filter(x => M.miejsca[x.miejsce]); punkty(r).forEach(x => m.set(x.miejsce, 1));
       for (let j = 1; j < k.length; j++) { const p = xy(M.miejsca[k[j - 1].miejsce]), q = xy(M.miejsca[k[j].miejsce]); if (p + '' === q + '') continue;
         g += `<path class="trasa" d="M${p} Q${((p[0] + q[0]) / 2 - (q[1] - p[1]) * .16).toFixed(1)},${((p[1] + q[1]) / 2 + (q[0] - p[0]) * .16).toFixed(1)} ${q}" fill="none" stroke="${esc(r.kolor)}" stroke-width="${akt < 0 ? 3 : 5}" marker-end="url(#${zn}s${i})"/>`; }
-      if (r.gniazdo && M.miejsca[r.gniazdo.miejsce] && k.length) g += `<path class="trasa" d="M${xy(M.miejsca[r.gniazdo.miejsce])} L${xy(M.miejsca[k[0].miejsce])}" fill="none" stroke="${esc(r.kolor)}" stroke-width="3" stroke-dasharray="6 7"/>`; }
+      for (const [a, b] of niepewne(r)) g += `<path class="trasa" d="M${xy(M.miejsca[a])} L${xy(M.miejsca[b])}" fill="none" stroke="${esc(r.kolor)}" stroke-width="3" stroke-dasharray="6 7"/>`; }
     const nazwy = new Set(akt < 0 ? [] : [...m.keys()].map(k => M.miejsca[k][2]));
     const miasta = (M.miasta || []).filter(c => !nazwy.has(c[2])).map(c => [xy(c), c[2]]).filter(([p]) => wKadrze(p));
     if (akt < 0) for (const [p, t] of miasta) txt += podpis(...p, t, 'miasto', true);
@@ -60,8 +63,8 @@
       for (const r of widoczne) {
         const k = r.kroki.filter(x => M.miejsca[x.miejsce]);
         for (let j = 1; j < k.length; j++) linia(M.miejsca[k[j - 1].miejsce].slice(0, 2), M.miejsca[k[j].miejsce].slice(0, 2), r.kolor, false);
-        if (r.gniazdo && M.miejsca[r.gniazdo.miejsce] && k.length) linia(M.miejsca[r.gniazdo.miejsce].slice(0, 2), M.miejsca[k[0].miejsce].slice(0, 2), r.kolor, true);
-        punkty(r).forEach((x, i) => gdzie.set(x.miejsce, [...(gdzie.get(x.miejsce) || []), { ...x, nr: x === r.gniazdo ? 'G' : i + 1, r }]));
+        for (const [a, b] of niepewne(r)) linia(M.miejsca[a].slice(0, 2), M.miejsca[b].slice(0, 2), r.kolor, true);
+        punkty(r).forEach((x, i) => gdzie.set(x.miejsce, [...(gdzie.get(x.miejsce) || []), { ...x, nr: numer(r, x, i), r }]));
       }
       for (const [kod, wpisy] of gdzie) {
         const m = M.miejsca[kod], nr = akt < 0 ? '' : wpisy.map(x => x.nr).join(', '), bok = akt < 0 ? 16 : 28;
@@ -74,7 +77,7 @@
     lista.addEventListener('click', e => { const b = e.target.closest('[data-kod]'), z = b && znaki[b.dataset.kod]; if (!z) return; map.setView(z.getLatLng(), Math.max(map.getZoom(), 12)); z.openPopup(); el.scrollIntoView({ block: 'nearest' }); });
     return pokaz;
   };
-  const lista = r => `<ol>${punkty(r).map((k, i) => `<li style="--c:${esc(r.kolor)}"><span>${esc(k.kiedy)}</span><b>${window.L ? `<button type="button" data-kod="${esc(k.miejsce)}"><i>${k === r.gniazdo ? 'G' : i + 1}</i>${esc(M.miejsca[k.miejsce][2])}</button>` : esc(M.miejsca[k.miejsce][2])}</b>${esc(k.opis)}</li>`).join('')}</ol>`;
+  const lista = r => `<ol>${punkty(r).map((k, i) => `<li style="--c:${esc(r.kolor)}"><span>${esc(k.kiedy)}</span><b>${window.L ? `<button type="button" data-kod="${esc(k.miejsce)}"><i>${numer(r, k, i)}</i>${esc(M.miejsca[k.miejsce][2])}</button>` : esc(M.miejsca[k.miejsce][2])}</b>${esc(k.opis)}</li>`).join('')}</ol>`;
   const uklad = w => `<div class="mapa-uklad">${window.L ? '<div><div class="osm" role="region" aria-label="Mapa wędrówek. Opis kolejnych miejsc jest obok."></div></div>' : `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa schematyczna. Opis kolejnych miejsc jest obok."></svg>`}<div class="kroki"${w ? ' aria-live="polite"' : ''}></div></div><p class="mala">${esc((window.L ? M.uwagaOsm + (dotyk ? ' Na telefonie przesuwaj i przybliżaj mapę dwoma palcami.' : ' Kliknij mapę, aby przybliżać kółkiem myszy.') : M.uwaga) || '')}</p>`;
   const odswiezane = [];
 
@@ -83,7 +86,7 @@
     const i = M.rody.findIndex(r => r.slug === el.dataset.mapa); if (i < 0) continue;
     el.classList.add('mapa', 'jasna'); el.innerHTML = uklad(false); el.querySelector('.kroki').innerHTML = lista(M.rody[i]);
     if (window.L) { osm(el.querySelector('.osm'), el.querySelector('.kroki'))(i); continue; }
-    if (!M.rody[i].gniazdo) el.querySelector('.mala').textContent = 'Mapa schematyczna: rzeki i położenie wsi są przybliżone.';
+    if (!niepewne(M.rody[i]).length) el.querySelector('.mala').textContent = 'Mapa schematyczna: rzeki i położenie wsi są przybliżone.';
     const svg = el.querySelector('svg'); odswiezane.push(() => rysuj(svg, i));
   }
 

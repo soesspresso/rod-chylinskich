@@ -1,12 +1,12 @@
 Mało kto z nich przybył z daleka. Nie było w tej rodzinie statków za ocean ani wielkich wypraw. Były za to polne drogi, kościoły o pół dnia marszu i księgi, w których proboszcz zapisywał, kto się urodził, kto ożenił, a kogo pochowano.
 
-Szli krótkimi krokami, kilka wsi na pokolenie. Byli wśród nich właściciele kawałka pola i ludzie bez ziemi, parobek plebański, kamerdyner, szynkarz, stolarze, krawcowa i służąca. Trwało to dwieście lat z okładem, zanim ich ścieżki zbiegły się w Warszawie.
+Szli krótkimi krokami, kilka wsi na pokolenie. Byli wśród nich właściciele kawałka pola i ludzie bez ziemi, parobek plebański, fornal, kamerdyner, szynkarz, stolarze, krawcowa i służąca. Trwało to dwieście lat z okładem, zanim ich ścieżki zbiegły się w Warszawie.
 
 Prawie nikt z nich nie zostawił listu ani pamiętnika. Zostały akty: kilkanaście linijek atramentu, godzina, wiek, zawód, imiona świadków. Tyle wystarczy, żeby kogoś zobaczyć przez chwilę.
 
 ## Kobieta, która przeżyła Polskę
 
-Najdalej, dokąd sięga nasza pamięć, stoi Marianna Mieszkowska. Urodziła się około 1759 r., gdy na tronie siedział jeszcze August III. Jej rodzice, Jacek i Marianna, byli dziedzicami cząstkowymi z Mieszek Kuligów, czyli mieli nie wieś, lecz jej kawałek. Żyła tak długo, że państwo, w którym przyszła na świat, zdążyło zniknąć z mapy. Umarła 19 grudnia 1842 r. w Głodowie jako wdowa po Stanisławie Romanie. Według aktu miała osiemdziesiąt trzy lata.
+Na samym początku tej opowieści, u progu tego, co da się jeszcze odczytać, stoi Marianna Mieszkowska. Urodziła się około 1759 r., gdy na tronie siedział jeszcze August III. Jej rodzice, Jacek i Marianna, byli dziedzicami cząstkowymi z Mieszek Kuligów, czyli mieli nie wieś, lecz jej kawałek. Żyła tak długo, że państwo, w którym przyszła na świat, zdążyło zniknąć z mapy. Umarła 19 grudnia 1842 r. w Głodowie jako wdowa po Stanisławie Romanie. Według aktu miała osiemdziesiąt trzy lata.
 
 Jej syn, Rajmund Roman, urodził się w styczniu 1809 r. Przy chrzcie dopisano mu łacińskie „nobilis”, szlachcic. Umiał też coś, czego nie umiała większość sąsiadów: 28 listopada 1832 r. w Klukowie wziął pióro i podpisał własny akt ślubu. Jego żona, Jadwiga Wyrzykowska, miała osiemnaście lat. Ochrzczono ją w październiku 1814 r., w porze świętej Jadwigi, i zapewne stąd miała imię.
 
@@ -52,6 +52,8 @@ Przez następne siedemnaście lat rodziły im się dzieci, co najmniej siedmioro
 
 Jego syn Stanisław w 1908 r. ożenił się z Rozalią Nisio z Sieczych, ze wsi, w której pół wieku wcześniej mieszkali jego dziadkowie. Ksiądz w Długosiodle pomylił się i wpisał mu za ojca Józefa, czyli dziadka. Jedno imię w jednej rubryce, a po stu latach trzeba było innych aktów, żeby je wyprostować.
 
+Rodzina Rozalii zaczęła się od dwóch żałób. W listopadzie 1854 r. stanęli w Długosiodle przed ołtarzem wdowiec Antoni Nisio i wdowa Rozalia Czarnecka. On był po czterdziestce. Pięć lat później urodził im się Stanisław, przyszły ojciec naszej Rozalii. Jego żona, Katarzyna Ordak, przyszła na świat w kwietniu 1863 r., w środku powstania, a jej narodziny poświadczył gospodarz z Sieczych, Kazimierz Mróz. Czy był krewnym tamtego Józefa, nie wiadomo. Wiadomo, że ktoś o tym nazwisku stał przy tej kołysce na długo przed weselem Stanisława Mroza z Rozalią.
+
 W tej samej Wólce mieszkali [Szulejewscy](rody/szulejewscy.html). 22 lutego 1923 r. o piątej rano urodziła im się córka Jadwiga. Gdy zapisywano ją w księdze, jako świadek stał obok sąsiad, Stanisław Mróz. Jego syn Czesław miał wtedy pół roku.
 
 Żaden z mężczyzn nie mógł wiedzieć, że właśnie zapisano przyszłą synową jednego z nich. Według rodziny Czesław i Jadwiga poznali się dopiero na robotach przymusowych w czasie wojny. Akty pokazują, że urodzili się w jednej wsi. Jadwigę rodzina zapamiętała zresztą jako dziewczynę z Olsztynka. Może to ślad miejsca, w którym pracowała u niemieckiego gospodarza.
@@ -62,9 +64,13 @@ W tej samej Wólce mieszkali [Szulejewscy](rody/szulejewscy.html). 22 lutego 192
 
 Kawał drogi przeszli [Gajewscy](rody/gajewscy.html). Najprawdopodobniej nazywali się kiedyś Gajowniczek i gospodarowali na cudzej ziemi w Żebraczce pod Łukowem.
 
-Feliks urodził się tam 20 lutego 1835 r. Nie został przy pługu. W 1861 r. był już lokajem we dworze w Potyczy nad Wisłą i nazywał się Gajewski. Umiał się podpisać. Tego roku ożenił się z Kunegundą Bozacką, która służyła w tym samym dworze jako panna młodsza. Trzy lata później akt nazywa go kamerdynerem, a gdy w 1866 r. urodziła się córka Barbara, do chrztu trzymali ją Julian i Martyna Minasowiczowie. To nazwisko właścicieli Potyczy.
+Najstarszy, o którym coś wiemy, to Mikołaj Gajowniczek. Według indeksu w 1778 r. ożenił się w Latowiczu z Katarzyną Gielo. Zmarł 20 kwietnia 1822 r. o dziesiątej rano w Żebraczce, w domu pod numerem dwunastym, i miał podobno siedemdziesiąt pięć lat. Zgłosili to syn Jan i sąsiad. Cztery lata wcześniej ten sam Jan, dwudziestodziewięcioletni wdowiec, brał tu drugi ślub, z Katarzyną Redą. Przyszli na niego bracia: Wawrzyniec ze strony pana młodego, Jędrzej i Stefan ze strony panny młodej. Z tego małżeństwa był Feliks.
 
-Kunegunda zmarła w 1868 r. Z trojga dzieci żyła już tylko Barbara, niespełna półtoraroczna. Jesienią Feliks ożenił się z wdową, Józefą Kondratowicz. Mniej więcej wtedy dwór zmienił właściciela, a Feliks odszedł na swoje i w Piasecznie pod Warką wziął w dzierżawę wyszynk.
+Urodził się 20 lutego 1835 r. Do chrztu trzymał go Wawrzeniec Gajowniczek, zapewne ten sam stryj z wesela. Feliks nie został przy pługu. W 1861 r. był już lokajem we dworze w Potyczy nad Wisłą i nazywał się Gajewski. Umiał się podpisać. Tego roku ożenił się z Kunegundą Bozacką, która służyła w tym samym dworze jako panna młodsza. Trzy lata później akt nazywa go kamerdynerem, a gdy w 1866 r. urodziła się córka Barbara, do chrztu trzymali ją Julian i Martyna Minasowiczowie. To nazwisko właścicieli Potyczy.
+
+Kunegunda zmarła w 1868 r. Z trojga dzieci żyła już tylko Barbara, niespełna półtoraroczna. Jesienią Feliks ożenił się z wdową, Józefą Kondratowicz.
+
+Wokół niego kończył się tymczasem stary porządek. W tym samym 1868 r. uwłaszczono w Potyczy chłopów i wydzielono im dwadzieścia osad. Feliks był człowiekiem ze dworu, nie z roli, więc ziemia zapewne go ominęła. Rok później Minasowicz sprzedał majątek. Może nowy pan nie potrzebował dawnego kamerdynera, a może Feliks sam miał dość cudzych progów. Wiosną 1870 r. był już w Piasecznie pod Warką i dzierżawił wyszynk.
 
 Wiosna 1870 r. zmieściła się w czterech zapisach. 16 marca urodziła się córka. 19 marca zmarła. 4 kwietnia zmarła jej matka. 14 czerwca Feliks wziął trzeci ślub, z Marianną Godzińską, córką kowala z Obór.
 
@@ -128,6 +134,8 @@ A dziadkowie najpewniej nie byli z Warszawy. W 1880 r. Andrzej Godlewski i Pauli
 
 [Horosiowie](rody/horosiowie.html) przyszli z bliska. Grzegorz, syn gospodarzy z Dziekanowa, służył w Wólce jako parobek. W listopadzie 1828 r. ożenił się z Marianną Pachołek, córką miejscowych gospodarzy. Gdy dwadzieścia lat później rodził się jego syn Michał, ksiądz zapisał Grzegorza już jako rolnika. Od Michała przez Józefa prowadzi prosta droga do Bronisława, robotnika z Gaci.
 
+Do tej samej Gaci trafili Kajszczakowie. Pierwszy z nich, Mikołaj, najpewniej przyszedł z daleka, z okolic Smardzewic nad Pilicą, około stu kilometrów drogi. W styczniu 1817 r. miał trzydzieści lat i służył w dworskim Opaleniu „za fornala”, przy koniach. Ożenił się wtedy z dwudziestoletnią Agatą Wiśniewską, która mieszkała przy siostrze. Ich syn Józef był już gospodarzem w Gaci i tam umarł. Prawnuczka fornala, Kunegunda, mogła być matką Władysława Midaka. Imię się zgadza, aktu brakuje.
+
 Ci ludzie żyli ze sobą drzwi w drzwi. W 1844 r. Paweł Gołąb żenił się w Wawrzyszewie, a świadkował mu gospodarz Jędrzej Midak. Cztery lata później najpewniej ten sam Paweł był świadkiem, gdy żenił się Władysław Glinka. Po trzydziestu latach córka jednego wyszła za syna drugiego. Wnuczką tej młodej pary była Regina Horoś, która ponad sto lat po tamtym pierwszym weselu została żoną Midaka.
 
 Potem pola się skończyły i miasto stanęło na progu.
@@ -149,6 +157,7 @@ Nie wszystko da się odczytać. Wciąż nie wiemy:
 - co stało się z Aleksandrem Gabrielem po 1912 r.,
 - gdzie i kiedy pobrali się Czesław Mróz i Jadwiga Szulejewska,
 - skąd u Kazimierza Wasiaka wziął się Okuń i gdzie leży jego rodzinny Drozdów,
+- czy para, która w 1880 r. wzięła ślub w Suwałkach, to na pewno Godlewscy z Solca,
 - jak Władysław Midak łączy się ze starszymi Midakami z Wawrzyszewa.
 
 Może odpowiedź leży w archiwum. A może w czyjejś szufladzie, na odwrocie starej fotografii.

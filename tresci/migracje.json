@@ -1,5 +1,5 @@
 {
- "uwaga": "Mapa schematyczna: rzeki i położenie wsi są przybliżone. Linia przerywana prowadzi od gniazda rodu, którego związku z naszą linią nie udowodniono.",
+ "uwaga": "Mapa schematyczna: rzeki i położenie wsi są przybliżone. Linia przerywana to połączenie prawdopodobne, ale nieudowodnione.",
  "rzeki": [
   [
    "Wisła",
@@ -81,7 +81,14 @@
   "dz": [52.366, 20.843, "Dziekanów", "Położenie przybliżone: dzisiejszy Dziekanów Polski."],
   "ga": [52.2845, 20.8979, "Gać (Radiowo)"],
   "tr": [52.304, 20.776, "Truskaw"],
-  "lo": [51.777, 19.455, "Łódź"]
+  "lo": [51.777, 19.455, "Łódź"],
+  "si": [52.7154, 21.4934, "Sieczychy"],
+  "la": [52.0265, 21.8061, "Latowicz"],
+  "sm": [51.4821, 20.0338, "Smardzewice"],
+  "ba": [52.2512, 20.8415, "Babice", "Punkt przy kościele w dzisiejszych Starych Babicach."],
+  "su": [54.1018, 22.9269, "Suwałki"],
+  "so": [52.2277, 21.0414, "Solec", "Punkt przy dzisiejszym numerze 37. W 1882 r. numeracja mogła być inna."],
+  "cz": [52.1942, 21.056, "Czerniaków", "Punkt przy dawnym kościele św. Bonifacego."]
  },
  "rody": [
   {
@@ -128,7 +135,7 @@
     {
      "miejsce": "gl",
      "kiedy": "1833–1851",
-     "opis": "Rodzi się tu dziewięcioro dzieci Rajmunda i Jadwigi, w tym Katarzyna. W 1842 r. umiera Marianna z Mieszkowskich, najstarsza osoba w drzewie."
+     "opis": "Rodzi się tu dziewięcioro dzieci Rajmunda i Jadwigi, w tym Katarzyna. W 1842 r. umiera Marianna z Mieszkowskich, która według aktu dożyła 83 lat."
     },
     {
      "miejsce": "wy",
@@ -197,6 +204,11 @@
      "opis": "Rodzi się Walenty, syn Józefa i Marianny."
     },
     {
+     "miejsce": "si",
+     "kiedy": "1857–1863",
+     "opis": "Józef i Marianna mieszkają tu z dziećmi. Z tej wsi pochodzi też Rozalia Nisio, od 1908 r. żona ich wnuka Stanisława."
+    },
+    {
      "miejsce": "wl",
      "kiedy": "od ok. 1880",
      "opis": "Walenty osiada tu z ojcem. W 1922 r. rodzi się Czesław, a rok później Jadwiga Szulejewska."
@@ -214,14 +226,19 @@
    "kolor": "#8be08b",
    "kroki": [
     {
+     "miejsce": "la",
+     "kiedy": "1778",
+     "opis": "Według indeksu Mikołaj Gajowniczek żeni się tu z Katarzyną Gielo."
+    },
+    {
      "miejsce": "ze",
      "kiedy": "1818–1856",
-     "opis": "Jan Gajowniczek gospodaruje pod Łukowem. W 1835 r. rodzi się Feliks."
+     "opis": "W domu nr 12 umiera w 1822 r. Mikołaj. Jego syn Jan Gajowniczek gospodaruje pod Łukowem. W 1835 r. rodzi się Feliks."
     },
     {
      "miejsce": "pt",
      "kiedy": "1861",
-     "opis": "Feliks jest lokajem, potem kamerdynerem."
+     "opis": "Feliks jest lokajem, potem kamerdynerem i oficjalistą dworskim. Odchodzi między jesienią 1868 a wiosną 1870 r., w czasie gdy dwór zmienia właściciela."
     },
     {
      "miejsce": "pi",
@@ -288,6 +305,19 @@
      "opis": "Midakowie pojawiają się w Wólce, później także w Burakowie i Młocinach. Władysława, urodzonego w 1928 r. w Warszawie, nie połączyliśmy z nimi jeszcze aktami."
     }
    ],
+   "boczne": [
+    {
+     "miejsce": "sm",
+     "do": "ba",
+     "kiedy": "przed 1817",
+     "opis": "Stąd najpewniej pochodził Mikołaj Kajszczak. Akt mówi o „kościele św. Anny przy Smardzewicach”."
+    },
+    {
+     "miejsce": "ba",
+     "kiedy": "1817",
+     "opis": "Mikołaj, na służbie za fornala, żeni się z Agatą Wiśniewską. Jego prawnuczka Kunegunda to być może matka Władysława Midaka."
+    }
+   ],
    "slug": "midakowie"
   },
   {
@@ -316,7 +346,29 @@
     }
    ],
    "slug": "horosiowie"
+  },
+  {
+   "nazwa": "Godlewscy",
+   "kolor": "#a9c4ff",
+   "kroki": [
+    {
+     "miejsce": "so",
+     "kiedy": "od 1882",
+     "opis": "W domu nr 37 rodzi się Aleksander, syn Andrzeja, wyrobnika, i Pauliny ze Snarskich."
+    },
+    {
+     "miejsce": "cz",
+     "kiedy": "od ok. 1922",
+     "opis": "Rodzina mieszka przy Chełmskiej. W 1943 r. Maria bierze tu ślub z Aleksandrem Wiktorem Gajewskim."
+    }
+   ],
+   "gniazdo": {
+    "miejsce": "su",
+    "kiedy": "1853–1880",
+    "opis": "Tu urodziła się Paulina Snarska i tu w 1880 r. wyszła za Andrzeja Godlewskiego. To bardzo prawdopodobne, ale brakuje aktu łączącego Suwałki z Solcem."
+   },
+   "slug": "godlewscy"
   }
  ],
- "uwagaOsm": "Mapa pokazuje dzisiejsze drogi i granice. Linie łączą miejsca w kolejności, nie są trasami podróży. Linia przerywana prowadzi od gniazda rodu, którego związku z naszą linią nie udowodniono. Podkład wczytuje się z serwerów OpenStreetMap."
+ "uwagaOsm": "Mapa pokazuje dzisiejsze drogi i granice. Linie łączą miejsca w kolejności, nie są trasami podróży. Linia przerywana to połączenie prawdopodobne, ale nieudowodnione. Podkład wczytuje się z serwerów OpenStreetMap."
 }

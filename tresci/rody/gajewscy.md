@@ -38,9 +38,19 @@ Feliks umiał się podpisać. Jego własnoręczne podpisy są pod aktami z 1861 
 
 > Nazwisko i wiek pasują do syna Józefy z pierwszego małżeństwa, czyli pasierba Feliksa. Oznaczałoby to, że przyrodnia rodzina trzymała się razem jeszcze ćwierć wieku po śmierci matki. Dowodu nie ma.
 
+## Potycz, 1867–1870: koniec starego porządku
+
+W ciągu trzech lat w Potyczy zmieniło się prawie wszystko, i w domu Feliksa, i dookoła niego.
+
+W 1867 r. wieś przestała być siedzibą gminy. W tym samym roku zmarł najstarszy syn Feliksa, trzyletni Jan Marceli. W 1868 r. w majątku przeprowadzono uwłaszczenie i wydzielono dwadzieścia osad włościańskich. Na początku marca tego roku umarła Kunegunda, a w październiku Feliks ożenił się z Józefą. Rok później Minasowicz sprzedał dobra Kruszewskiemu. Wiosną 1870 r. Feliksa nie było już w Potyczy.
+
+Uwłaszczenie dawało ziemię tym, którzy na niej gospodarowali. Feliks był ze dworu, nie z roli, więc sam zapewne nic nie dostał. Sąsiedzi stawali się za to właścicielami, a dwór, w którym służył co najmniej od 1861 r., przechodził w obce ręce.
+
+> Żaden akt nie mówi, dlaczego Feliks odszedł. Sprzedaż majątku pasuje do dat najlepiej, ale to domysł. Listy dwudziestu osad jeszcze nie widzieliśmy.
+
 ## Na własny rachunek
 
-Około 1869–1870 r. dwór w Potyczy zmienił właściciela i Feliks odszedł. Miał 35 lat i pierwszy raz pracował dla siebie. W Piasecznie pod Warką, niewielkiej wsi, której nie należy mylić z miastem pod Warszawą, dzierżawił wyszynk, a w 1875 r. zapisano go jako rolnika. W 1877 r. był szynkarzem w Skolimowie, dziś części Konstancina-Jeziorny. Rok wcześniej dobra kupili tam Erazm i Jadwiga Prekerowie. Karczmy były dwie, murowana we wsi i drewniana na folwarku Karolin. Nie wiemy, którą prowadził Feliks. W tej wsi 23 lutego 1877 r. o trzeciej w nocy urodził się Aleksander Gabriel.
+Feliks miał 35 lat i pierwszy raz, o ile wiemy, pracował dla siebie. W Piasecznie pod Warką, niewielkiej wsi, której nie należy mylić z miastem pod Warszawą, dzierżawił wyszynk, a w 1875 r. zapisano go jako rolnika. W 1877 r. był szynkarzem w Skolimowie, dziś części Konstancina-Jeziorny. Rok wcześniej dobra kupili tam Erazm i Jadwiga Prekerowie. Karczmy były dwie, murowana we wsi i drewniana na folwarku Karolin. Nie wiemy, którą prowadził Feliks. W tej wsi 23 lutego 1877 r. o trzeciej w nocy urodził się Aleksander Gabriel.
 
 Prawo do wyrobu i sprzedaży trunków należało do właściciela dóbr. Szynkarz tylko je dzierżawił: płacił czynsz i ryzykował własnymi pieniędzmi. Do karczmy przychodziło się po wódkę, ale też po wiadomości, na wesele i na ugodę.
 
@@ -139,7 +149,8 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | 1822 | W Żebraczce umiera Mikołaj |
 | 1835 | Rodzi się Feliks |
 | 1861 | Feliks, lokaj w Potyczy, żeni się z Kunegundą |
-| 1868 | Umiera Kunegunda, Feliks żeni się z Józefą |
+| 1868 | Umiera Kunegunda, w Potyczy trwa uwłaszczenie, Feliks żeni się z Józefą |
+| 1869 | Minasowicz sprzedaje Potycz |
 | 1870 | Umierają Józefa i jej córka, Feliks żeni się z Marianną |
 | 1877 | W Skolimowie rodzi się Aleksander Gabriel |
 | 1882 | Umiera Feliks |
@@ -175,6 +186,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | [Leszno, ślub 417/1903](https://metryki.genealodzy.pl/index.php?op=pg&id=1021&sy=1903b&kt=2&plik=416-417.jpg) | odczytany |
 | [Leszno, urodzenie 99/1912](https://metryki.genealodzy.pl/index.php?op=pg&id=1021&sy=1912a&kt=1&plik=0099-0102.jpg) | odczytany |
 | [Biogram „Gniewa”](https://www.1944.pl/powstancze-biogramy/aleksander-gajewski,10680.html) | Muzeum Powstania Warszawskiego |
+| Gmina, uwłaszczenie i sprzedaż Potyczy | [Wikipedia, hasło „Potycz”](https://pl.wikipedia.org/wiki/Potycz), bez wglądu w dokumenty |
 | Dzieci Jana Gajowniczka, dzieci Omieckich | z indeksu |
 | [Grób na Bródnie, 75E/4/29](https://brodnowski.grobonet.com/grobonet/start.php?id=detale&idg=480226&inni=1) | wyszukiwarka cmentarza |
 | Życie w Łodzi, Alicja i Andrzej, praca Aleksandra przy filmie, nagroda od Prexera | relacja rodzinna z 2027 r., bez dokumentu |
@@ -182,6 +194,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 ## Czego jeszcze szukamy
 
 - Dokumentu, który łączy nazwiska Gajowniczek i Gajewski.
+- Tabeli likwidacyjnej Potyczy, czyli spisu dwudziestu osad z czasu uwłaszczenia.
 - Śmierci Aleksandra Gabriela po 1912 r.
 - Adresu kamienicy z rodzinnej opowieści. Nawet nazwa ulicy bardzo by pomogła.
 - Losów Ludwika i Józefy Mikołajczyków.
