@@ -68,6 +68,8 @@ Najstarszy, o którym coś wiemy, to Mikołaj Gajowniczek. Według indeksu w 177
 
 Urodził się 20 lutego 1835 r. Do chrztu trzymał go Wawrzeniec Gajowniczek, zapewne ten sam stryj z wesela. Feliks nie został przy pługu. W 1861 r. był już lokajem we dworze w Potyczy nad Wisłą i nazywał się Gajewski. Umiał się podpisać. Tego roku ożenił się z Kunegundą Bozacką, która służyła w tym samym dworze jako panna młodsza. Trzy lata później akt nazywa go kamerdynerem, a gdy w 1866 r. urodziła się córka Barbara, do chrztu trzymali ją Julian i Martyna Minasowiczowie. To nazwisko właścicieli Potyczy.
 
+Między tymi dwiema datami było powstanie. Stefan Julian Minasowicz, pan Potyczy, miał w nim kierować okręgiem czerskim, a w jego domu miały się zbierać tajne narady. W 1864 r. skazano go za to na zesłanie i wyratowało go dopiero poręczenie teścia. Kamerdyner widzi, kto przyjeżdża po zmroku i kto wyjeżdża przed świtem. Jeśli Feliks coś wiedział, nie zostawił po tym śladu.
+
 Kunegunda zmarła w 1868 r. Z trojga dzieci żyła już tylko Barbara, niespełna półtoraroczna. Jesienią Feliks ożenił się z wdową, Józefą Kondratowicz.
 
 Wokół niego kończył się tymczasem stary porządek. W tym samym 1868 r. uwłaszczono w Potyczy chłopów i wydzielono im dwadzieścia osad. Feliks był człowiekiem ze dworu, nie z roli, więc ziemia zapewne go ominęła. Dwór tonął w długach, poszła na sprzedaż część lasu, a w 1869 albo 1870 r. cały majątek. Może nowy pan nie potrzebował dawnego kamerdynera, a może Feliks sam miał dość cudzych progów. Wiosną 1870 r. był już w Piasecznie pod Warką i dzierżawił wyszynk.
@@ -134,7 +136,7 @@ A dziadkowie najpewniej nie byli z Warszawy. W 1880 r. Andrzej Godlewski i Pauli
 
 [Horosiowie](rody/horosiowie.html) przyszli z bliska. Grzegorz, syn gospodarzy z Dziekanowa, służył w Wólce jako parobek. W listopadzie 1828 r. ożenił się z Marianną Pachołek, córką miejscowych gospodarzy. Gdy dwadzieścia lat później rodził się jego syn Michał, ksiądz zapisał Grzegorza już jako rolnika. Od Michała przez Józefa prowadzi prosta droga do Bronisława, robotnika z Gaci.
 
-Do tej samej Gaci trafili Kajszczakowie. Pierwszy z nich, Mikołaj, najpewniej przyszedł z daleka, z okolic Smardzewic nad Pilicą, około stu kilometrów drogi. W styczniu 1817 r. miał trzydzieści lat i służył w dworskim Opaleniu „za fornala”, przy koniach. Ożenił się wtedy z dwudziestoletnią Agatą Wiśniewską, która mieszkała przy siostrze. Ich syn Józef był już gospodarzem w Gaci i tam umarł. Prawnuczka fornala, Kunegunda, mogła być matką Władysława Midaka. Imię się zgadza, aktu brakuje.
+Do tej samej Gaci trafili Kajszczakowie. Pierwszy z nich, Mikołaj, najpewniej przyszedł z daleka, z okolic Smardzewic nad Pilicą, około stu kilometrów drogi. W styczniu 1817 r. miał trzydzieści lat i służył w dworskim Opaleniu „za fornala”, przy koniach. Ożenił się wtedy z dwudziestoletnią Agatą Wiśniewską, która mieszkała przy siostrze. Ich syn Józef był już gospodarzem w Gaci i tam umarł. Wieś była tak mała, że w 1827 r. naliczono w niej trzy domy i czterdzieści osób. Prawnuczka fornala, Kunegunda, mogła być matką Władysława Midaka. Imię się zgadza, aktu brakuje.
 
 Ci ludzie żyli ze sobą drzwi w drzwi. W 1844 r. Paweł Gołąb żenił się w Wawrzyszewie, a świadkował mu gospodarz Jędrzej Midak. Cztery lata później najpewniej ten sam Paweł był świadkiem, gdy żenił się Władysław Glinka. Po trzydziestu latach córka jednego wyszła za syna drugiego. Wnuczką tej młodej pary była Regina Horoś, która ponad sto lat po tamtym pierwszym weselu została żoną Midaka.
 

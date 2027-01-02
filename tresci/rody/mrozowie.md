@@ -56,6 +56,10 @@ Katarzyna Ordak była od niego o trzy i pół roku młodsza. Urodziła się 5 kw
 
 > Nie wiemy, czy Kazimierz był krewnym naszych Mrozów, ale Józef Mróz z rodziną mieszkał wtedy w tej samej wsi. Ordakowie i jacyś Mrozowie znali się więc w Sieczychach czterdzieści pięć lat przed ślubem Stanisława Mroza z wnuczką Piotra Ordaka.
 
+Same Sieczychy leżą na skraju Puszczy Białej, nad bagnem Pulwy. W XVIII wieku zasiedlili je Kurpie z Puszczy Zielonej, którzy żyli z bartnictwa, smolarstwa i karczowania lasu. W 1827 r. było tu 16 domów i 114 mieszkańców, a około 1889 r., gdy Rozalia była niemowlęciem, już 69 domów i ponad pięćset osób.
+
+Wieś zna dziś każdy czytelnik „Kamieni na szaniec”. W nocy z 20 na 21 sierpnia 1943 r. oddział Kedywu zdobył tu niemiecką strażnicę graniczną i w tym ataku zginął Tadeusz Zawadzki „Zośka”. Za użyczenie partyzantom furmanek Niemcy zamordowali potem czterech miejscowych chłopów.
+
 ## Czesław i Jadwiga
 
 Czesław Mróz urodził się 3 sierpnia 1922 r. w Wólce Lubielskiej. Chrzestnym był Jan Nisio, brat matki. Pół roku później w tej samej wsi urodziła się Jadwiga [Szulejewska](szulejewscy.html). Gdy zapisywano jej narodziny, jako świadek stał obok jej ojca sąsiad, Stanisław Mróz, ojciec Czesława.
@@ -93,6 +97,7 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 
 | Dokument | Pewność |
 |---|---|
+| Dzieje Sieczych | [PTTK Mazowsze](https://mazowsze.szlaki.pttk.pl/587-pttk-mazowsze-wies-sieczychy), [Wikipedia](https://pl.wikipedia.org/wiki/Sieczychy), [opis akcji „Taśma”](http://www.info-pc.home.pl/whatfor/baza/akc_tasma.htm) |
 | Lubiel, ślub 33/1880 | odczytany |
 | Lubiel, urodzenie 110/1881 | odczytany |
 | Długosiodło, ślub 11/1908 | odczytany |

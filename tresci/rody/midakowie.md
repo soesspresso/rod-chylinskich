@@ -28,7 +28,11 @@ W zbiorach tego samego muzeum jest Tadeusz Bociański „Bomba” (1925–2004),
 
 ## Kajszczakowie i Kordkowie z Gaci
 
-Gać to dzisiejsze Radiowo. Leżała w parafii Babice, po sąsiedzku z Wólką Węglową.
+Gać to dzisiejsze Radiowo. Leżała w parafii Babice, po sąsiedzku z Wólką Węglową, i od około 1818 r. należała do majątku Opaleń. Nazwa pochodzi najpewniej od grobli z faszyny, usypanej przez mokradła. W 1827 r. była to garstka ludzi: trzy domy i czterdziestu mieszkańców.
+
+W 1842 r. dobra opisano w „Gazecie Rządowej”. W Gaci stał dworek pod gontem, murowana obora, sześć chłopskich chałup i karczma Hila Jakubowicza Libermanna. Mieszkało tam kilkanaście rodzin, a historyk Bielan wymienia wśród nich akurat trzy nasze: Kajszczaków, Kordków i Smolińskich.
+
+Nową nazwę wieś wybrała sobie sama. W 1938 r. gromada, której sąsiadką była wielka radiostacja, uchwaliła, że będzie się nazywać Radiowo.
 
 Mikołaj Kajszczak przyszedł tu ze świata. Metrykę miał z księgi kościoła św. Anny przy Smardzewicach. Chodzi najpewniej o Smardzewice nad Pilicą, około stu kilometrów od Babic: w pobliskich Nagórzycach indeksy notują Kajszczaków od 1800 r. Gdy 20 stycznia 1817 r. o drugiej po południu stanął przed proboszczem w Babicach, miał trzydzieści lat i służył w Opaleniu „za fornala”, czyli przy dworskich koniach. Był synem Norberta i Justyny. Ożenił się z dwudziestoletnią Agatą Wiśniewską, która mieszkała w Opaleniu przy siostrze. Żadne z nich nie miało już ojca.
 
@@ -82,6 +86,7 @@ Wawrzyszew wszedł w granice miasta 14 maja 1951 r. Ludzie nigdzie się nie prze
 
 | Dokument | Pewność |
 |---|---|
+| Gać w 1827, 1842 i 1938 r. | [Mateusz Napieralski, „Radiowo niejedno ma imię”](https://bielany.um.warszawa.pl/-/radiowo-niejedno-ma-imie), opracowanie |
 | Babice, śluby [3/1814](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=202&kt=2&plik=01-03.jpg), [2/1817](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=206&kt=2&plik=02-03.jpg) i [16/1821](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=210&kt=2&plik=16-17.jpg) | odczytane |
 | [Babice, zgon 107/1897](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1897&kt=3&plik=107-110.jpg) | odczytany |
 | Babice, ślub 8/1889 | odczytany |

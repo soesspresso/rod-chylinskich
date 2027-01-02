@@ -20,11 +20,13 @@ Ten najmłodszy syn, Feliks, urodził się 20 lutego 1835 r. o ósmej rano. Naza
 
 Dwudziestokilkuletni Feliks trafił nad Wisłę, do dworu w Potyczy pod Czerskiem, kilkadziesiąt kilometrów od rodzinnej wsi. Majątek należał do Stefana Juliana Minasowicza. Jego ojciec, Józef Dionizy, poeta i tłumacz ormiańskiego pochodzenia, prowadził tu nowoczesną owczarnię z merynosami, a o Potyczy napisał wiersz. Syn przejął dobra w 1853 r. W 1861 r. Feliks był tam lokajem, w 1864 r. kamerdynerem, w 1867 r. oficjalistą dworskim. W sześć lat przeszedł drogę od człowieka, który podaje płaszcz, do człowieka, któremu powierza się sprawy domu.
 
-Środek tych lat to powstanie styczniowe. Jak przeszło przez Potycz, z naszych akt się nie dowiemy.
+Środek tych lat to powstanie styczniowe i przeszło ono przez sam dwór. W 1864 r. władze oskarżyły Stefana Juliana Minasowicza i jego brata Jana o czynny udział w powstaniu. Stefan Julian miał być naczelnikiem okręgu czerskiego, a w jego domu miały się odbywać tajne narady. Sąd w warszawskiej Cytadeli skazał obu na zesłanie w głąb Rosji. Ocaliło ich poręczenie teścia Stefana, Adama Jasińskiego, dziedzica Babic: wyrok uchylono.
 
-Gdy w grudniu 1866 r. urodziła się córka Feliksa, Barbara, do chrztu trzymali ją Julian i Martyna Minasowiczowie. Dwór został chrzestnym córki służącego. To może świadczyć o jego dobrej pozycji w domu.
+> W styczniu 1864 r. akt nazywa Feliksa kamerdynerem w Potyczy. Jeśli narady odbywały się we dworze, ktoś musiał otwierać drzwi i podawać herbatę. Czy to był on i co wiedział, nie dowiemy się z akt.
 
-Feliks umiał się podpisać. Jego własnoręczne podpisy są pod aktami z 1861 i 1868 r. Wśród ludzi jego stanu nie było to regułą.
+Gdy w grudniu 1866 r. urodziła się córka Feliksa, Barbara, do chrztu trzymali ją Julian i Martyna Minasowiczowie. Dziewczynka przyszła na świat 4 grudnia, w dzień świętej Barbary, i zapewne stąd miała imię. Ochrzczono ją w Nowy Rok 1867, w południe. Dwór został chrzestnym córki służącego. To może świadczyć o jego dobrej pozycji w domu.
+
+Feliks umiał się podpisać. Jego własnoręczne podpisy są pod aktami z 1861, 1867 i 1868 r. Wśród ludzi jego stanu nie było to regułą.
 
 ## Trzy małżeństwa
 
@@ -42,7 +44,7 @@ Feliks umiał się podpisać. Jego własnoręczne podpisy są pod aktami z 1861 
 
 W ciągu trzech lat w Potyczy zmieniło się prawie wszystko, i w domu Feliksa, i dookoła niego.
 
-W 1867 r. wieś przestała być siedzibą gminy. W tym samym roku zmarł najstarszy syn Feliksa, trzyletni Jan Marceli. W 1868 r. w majątku przeprowadzono uwłaszczenie i wydzielono dwadzieścia osad włościańskich. Na początku marca tego roku umarła Kunegunda, a w październiku Feliks ożenił się z Józefą. Dwór miał wtedy własne kłopoty. W latach sześćdziesiątych dobra były mocno zadłużone i Minasowicz sprzedał część lasu. Potem ubyło mu ziemi wydzielonej chłopom. W 1869 lub 1870 r. sprzedał cały majątek Ludwikowi Kruszewskiemu. Wiosną 1870 r. Feliksa nie było już w Potyczy.
+W 1867 r. wieś przestała być siedzibą gminy. W tym samym roku zmarł najstarszy syn Feliksa, trzyletni Jan Marceli. W 1868 r. w majątku przeprowadzono uwłaszczenie i wydzielono dwadzieścia osad włościańskich. Na początku marca tego roku umarła Kunegunda, a w październiku Feliks ożenił się z Józefą. Dwór miał wtedy własne kłopoty. W 1865 i znowu w 1868 r. dobrom groziła licytacja za długi. Minasowicz ratował się sprzedażą części lasu, zwanej Chrusta, a uwłaszczenie zabrało mu następne grunty. W 1869 lub 1870 r. sprzedał Potycz Ludwikowi Kruszewskiemu i zostawił sobie tylko folwark Coniew. Zadbał przy tym o swojego furmana: nowy dziedzic zobowiązał się dać mu mieszkanie, opał i utrzymanie. O kamerdynerze w opracowaniu, które znamy, nie ma słowa. Wiosną 1870 r. Feliksa nie było już w Potyczy.
 
 Uwłaszczenie dawało ziemię tym, którzy na niej gospodarowali. Feliks był ze dworu, nie z roli, więc sam zapewne nic nie dostał. Sąsiedzi stawali się za to właścicielami, a dwór, w którym służył co najmniej od 1861 r., przechodził w obce ręce.
 
@@ -187,6 +189,8 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 | [Leszno, urodzenie 99/1912](https://metryki.genealodzy.pl/index.php?op=pg&id=1021&sy=1912a&kt=1&plik=0099-0102.jpg) | odczytany |
 | [Biogram „Gniewa”](https://www.1944.pl/powstancze-biogramy/aleksander-gajewski,10680.html) | Muzeum Powstania Warszawskiego |
 | Gmina, uwłaszczenie i sprzedaż Potyczy | [Wikipedia, hasło „Potycz”](https://pl.wikipedia.org/wiki/Potycz), bez wglądu w dokumenty |
+| Minasowicz w powstaniu styczniowym | [Wiki Ormianie, „Stefan Julian Minasowicz”](https://wiki.ormianie.pl/index.php?title=Stefan_Julian_Minasowicz), opracowanie, czytane we fragmentach |
+| Licytacje, las Chrusta, umowa z Kruszewskim | [historia Potyczy na gorakalwaria.info](http://www.gorakalwaria.info/pliki/historia.php?rozwin=91), opracowanie, czytane we fragmentach |
 | Minasowiczowie, długi i sprzedaż dóbr | [Patryk Zduńczyk, „Koloniści z Kępy Potyckiej”](https://okolicekonstancina.pl/2024/01/15/kolonisci-z-kepy-potyckiej/), opracowanie |
 | Dzieci Jana Gajowniczka, dzieci Omieckich | z indeksu |
 | [Grób na Bródnie, 75E/4/29](https://brodnowski.grobonet.com/grobonet/start.php?id=detale&idg=480226&inni=1) | wyszukiwarka cmentarza |
@@ -196,6 +200,7 @@ Rodzina przekazuje, że Gajewscy mieli kamienice w Warszawie, i wskazuje okolice
 
 - Dokumentu, który łączy nazwiska Gajowniczek i Gajewski.
 - Tabeli likwidacyjnej Potyczy, czyli spisu dwudziestu osad z czasu uwłaszczenia.
+- Akt sprawy Minasowiczów z 1864 r. Zeznania służby mogłyby wymieniać Feliksa.
 - Opisu majątku Potycz z „Dziennika Warszawskiego” z 1870 r. Mógłby pokazać dwór, w którym służył Feliks.
 - Śmierci Aleksandra Gabriela po 1912 r.
 - Adresu kamienicy z rodzinnej opowieści. Nawet nazwa ulicy bardzo by pomogła.
