@@ -1,18 +1,24 @@
 ## Z Porządzia do Wólki Lubielskiej
 
-Mrozowie to chłopi z lasów i piasków między Wyszkowem a Narwią. W 1851 r. Józef Mróz poślubił w Wyszkowie Mariannę Świderek. Trzy lata później w Porządziu urodził się ich syn Walenty.
+Mrozowie byli ludźmi piasków. Między Wyszkowem a Narwią ziemia rodzi niechętnie, a las zaczyna się tam, gdzie kończy się cierpliwość. Kto miał mało pola, ten ładował dobytek na wóz i próbował szczęścia o kilka wsi dalej.
 
-Nie zagrzali tam miejsca. W latach 1857–1863 mieszkali już w Sieczychach, w parafii Długosiodło, i tam przyszli na świat Józefa (1857), po mężu Prus, Franciszek (12 grudnia 1860) i Anna (2 kwietnia 1863). Józef miał wtedy trochę ponad trzydzieści lat, urodził się więc około 1829 r. Przy Franciszku zapisano go jako włościanina rolnego, przy Annie już jako gospodarza. Około 1880 r. rodzina była w Wólce Lubielskiej nad Narwią. Marianna wtedy nie żyła, a Walenty mieszkał przy ojcu.
+Józef Mróz próbował wiele razy. W 1851 r., mając nieco ponad dwadzieścia lat, ożenił się w Wyszkowie z Marianną Świderek. Pierwszy syn, Walenty, przyszedł na świat w Porządziu 15 lutego 1854 r. Trzy lata później rodzina była już w Sieczychach, na skraju puszczy, i tam w księdze przybywało jej imion: Józefa w kwietniu 1857 r., Franciszek 12 grudnia 1860 r., Anna 2 kwietnia 1863 r. Przy Franciszku ksiądz nazwał Józefa włościaninem, przy Annie już gospodarzem. Dwa lata i jedno słowo różnicy, ale na wsi takie słowo ważyło.
 
-Na tym się nie skończyło. Walenty z żoną i dziećmi przenosił się dalej: w 1889 i 1891 r. mieszkał w Bielinie, w lutym i sierpniu 1894 r. w Choszczeniaku, a w 1897 r. był z powrotem w Wólce. Choszczeniak był osobną wsią w gminie Obryte jeszcze w 1921 r. Dziś nazwa przetrwała na mapie kilku gospodarstw koło Bielina, niecały kilometr na zachód od Wólki Wojciechówek. Syn urodzonego w Wólce Stanisława, Czesław, po wojnie zamieszkał więc niemal po sąsiedzku z miejscem, przez które pół wieku wcześniej przewinął się jego dziadek.
+Gospodarstwo nie zatrzymało go na zawsze. Około 1880 r. Józef mieszkał w Wólce Lubielskiej. Był wdowcem, a przy nim żył dorosły Walenty.
 
-Żaden akt nie mówi, dlaczego. Zwykle znaczyło to jedno: brak własnej ziemi albo ziemię zbyt małą, żeby się jej trzymać.
+## Wieś, której prawie nie ma
 
-Wólka nie była duża. W 1827 r. liczyła dwadzieścia domów i stu osiemnastu mieszkańców. W takiej wsi każdy był komuś świadkiem, kumem albo szwagrem.
+Walenty odziedziczył po ojcu niespokojne nogi. W księgach parafii Lubiel można iść za nim krok w krok, od chrztu do chrztu. W 1886 r. jest w Wólce. W 1889 i 1891 r. w Bielinie. W 1894 r. w Choszczeniaku. W 1897 r. znowu w Wólce, jakby zatoczył koło i wrócił do punktu wyjścia. Całą tę drogę dałoby się przejść w jedno popołudnie.
+
+Żaden akt nie mówi, dlaczego się przenosił. Zwykle znaczyło to jedno: brak własnej ziemi albo ziemię zbyt małą, żeby się jej trzymać.
+
+Choszczeniak jeszcze w 1921 r. był osobną wsią. Dziś to nazwa na mapie, kilka domów wśród łąk koło Bielina. Niecały kilometr na wschód leży Wólka Wojciechówek, w której po wojnie zamieszkał wnuk Walentego, Czesław. Mieszkał więc prawie na miedzy ze wsią, w której w lutym 1894 r. o czwartej nad ranem urodził się jego stryj Jan.
 
 ## Walenty i Marianna: jeden ślub, trzy rody
 
-22 listopada 1880 r. o pierwszej po południu Walenty, 26 lat, stanął przed ołtarzem w Lubielu z Marianną Postek, 21 lat. Ślubu udzielił wikariusz Hipolit Orłowski. Ten jeden akt łączy trzy linie: Mrozów, Postków i Wróblów.
+Wólka Lubielska nie była duża. W 1827 r. liczyła dwadzieścia domów i stu osiemnastu mieszkańców. W takiej wsi każdy był komuś świadkiem, kumem albo szwagrem.
+
+22 listopada 1880 r. o pierwszej po południu dwudziestosześcioletni Walenty stanął przed ołtarzem w Lubielu z Marianną Postek, o pięć lat młodszą. Ślubu udzielił wikariusz Hipolit Orłowski. Wystarczyło kilkanaście linijek pisma, żeby związać trzy rody: Mrozów, Postków i Wróblów.
 
 Pierwsza córka, Julianna, urodziła się 21 listopada 1881 r., w przeddzień rocznicy ślubu. Do chrztu trzymała ją ciotka, Józefa Mróz. Po niej przyszło jeszcze co najmniej sześcioro dzieci:
 
@@ -30,23 +36,37 @@ Troje z siedmiorga nie dożyło piątych urodzin. Jedno nie dożyło nawet imien
 
 Walenty zmarł w 1900 r., mając 46 lat. Najmłodsza córka miała trzy lata, Stanisław czternaście. Zgon zgłosił brat zmarłego, Franciszek, ten sam, który urodził się w Sieczychach. Sam zmarł w 1915 r. Marianna została z dziećmi i osiem lat później doczekała ślubu Stanisława.
 
-## Rodzeństwo Walentego i sierpień 1894
+## Sierpień 1894
 
-Najmłodsza siostra, Anna, wyszła za mąż 3 lutego 1885 r. o piątej po południu. Jej mężem był Jan Kruszewski z Dzbądza, z parafii Różan. Mieszkała wtedy jeszcze przy ojcu w Wólce.
+Walenty miał dwie siostry i brata. Najmłodsza, Anna, poszła za mąż 3 lutego 1885 r., za Jana Kruszewskiego z Dzbądza. W Wólce została Józefa, ta sama, która trzymała do chrztu pierwszą córkę brata.
 
-Józefa długo była panną i to ona trzymała do chrztu pierwszą córkę Walentego. Za mąż poszła 8 lipca 1889 r., mając 32 lata, za wdowca z Wólki, Rocha Prusa. W tym akcie ojciec, Józef Mróz, wciąż żyje. To ostatni jego ślad.
+Na swoją kolej czekała długo. Miała trzydzieści dwa lata, gdy 8 lipca 1889 r. wyszła za wdowca z Wólki, Rocha Prusa, i została macochą małej Teofili. W akcie jej ślubu ojciec, Józef Mróz, jeszcze żyje. To ostatni raz, kiedy go widzimy. Pięć lat później pisano o nim już: zmarły.
 
-Małżeństwo trwało pięć lat. 8 sierpnia 1894 r. zmarł Roch. Pięć dni później umarła jego córka z pierwszego małżeństwa, kilkuletnia Teofila. Po następnych dwóch dniach, 15 sierpnia o piątej rano, zmarła Józefa, mając 36 lat. Zgłosili to obaj bracia, Walenty i Franciszek. Księga nie podaje przyczyny.
+Potem przyszło lato 1894 r. 8 sierpnia po południu umarł Roch. 13 sierpnia wieczorem umarła Teofila. 15 sierpnia, w święto Matki Boskiej Zielnej, o piątej rano umarła Józefa. W osiem dni zgasł cały znany nam dom. Księga nie podaje przyczyny, podaje tylko godziny. Z ostatnią wiadomością do kancelarii w Lubielu przyszli dwaj bracia zmarłej: Walenty z Choszczeniaka i Franciszek z Wólki.
 
-Franciszek był wtedy wdowcem po Juliannie z Borkowskich. Niecałe dwa miesiące po pogrzebie siostry, 8 października 1894 r., ożenił się w Długosiodle z dziewiętnastoletnią Antoniną Książek. W 1900 r. zgłaszał śmierć Walentego, a w 1913 r. stał jako świadek na ślubie jego syna Jana, który nie miał już ojca. Zmarł w Wólce 12 lipca 1915 r. o jedenastej przed południem.
+Franciszek sam był wtedy wdowcem po Juliannie z Borkowskich. Nie minęły dwa miesiące, a 8 października stał w Długosiodle przed ołtarzem z dziewiętnastoletnią Antoniną Książek. Nie trzeba się temu dziwić. Gospodarstwo bez kobiety stało w miejscu, a żałoba musiała zmieścić się między żniwami a wykopkami.
 
-## Postkowie i Wróblowie z Obrytego
+To Franciszek zamykał potem za bratem drzwi. W 1900 r. zgłosił śmierć Walentego. W lipcu 1913 r. stanął jako świadek przy bratanku Janie, który żenił się bez ojca. Zmarł w Wólce 12 lipca 1915 r., o jedenastej przed południem.
 
-Rodzina Marianny przyszła zza miedzy, z parafii Obryte. Józef Postek, syn Piotra i Marianny, urodził się tam około 1811 r., gdy Wielka Armia szykowała się na Moskwę. Jadwiga Wróbel, córka Tomasza i Marianny z Łachów, urodziła się w 1819 r.
+## Postkowie z Ciółkowa
 
-Mieszkali w Ciółkowie. Indeks zna czworo ich dzieci: Adama (1841), Stanisława (1844), Antoniego (1847) i Mariannę (1859). Marianna była dzieckiem późnym. Gdy się rodziła, matka miała czterdzieści lat, a najstarszy brat osiemnaście.
+Rodzina Marianny miała to, czego Mrozom brakowało: jedno miejsce. Przez kilka pokoleń Postkowie siedzieli w Ciółkowie pod Obrytem. Indeks tamtejszych ksiąg notuje ich tam od 1721 r.
 
-Potem przenieśli się pod Lubiel. Józef zmarł w 1881 r., rok po ślubie córki. Jadwiga przeżyła go o szesnaście lat i zmarła w 1897 r. Jej zgon zgłosili synowie Antoni i Jan.
+Najdawniejszym, o którym umiemy coś opowiedzieć, jest Piotr Postek. Według indeksu ochrzczono go we wrześniu 1765 r., jako syna Stanisława i Doroty. Gdy miał dwadzieścia trzy lata, dwie rodziny wyprawiły dwa wesela jednego dnia. 26 lipca 1789 r., niecałe dwa tygodnie po zburzeniu Bastylii, o której w Ciółkowie nikt jeszcze nie słyszał, ten sam ksiądz wpisał jeden pod drugim dwa śluby. Joachim Ciok z Lutrów wziął Cecylię Postkównę z Ciółkowa, a Piotr Postek z Ciółkowa wziął Zofię Ciokównę z Lutrów. Wygląda na to, że wymieniono siostrę za siostrę.
+
+Zofia urodziła mu kilkoro dzieci i zmarła w 1814 r. Jeszcze tej samej wiosny, 11 maja, Piotr, dobiegający pięćdziesiątki, poślubił młodszą o pokolenie Mariannę Masztorównę z tej samej wsi. Świadczyli mu Postkowie, Maciej i Łukasz. Z tego drugiego małżeństwa urodził się w 1817 r. Józef, nasz przodek.
+
+Piotr umarł w swoim domu pod numerem dziewiątym 1 marca 1831 r., o czwartej nad ranem. Cztery dni wcześniej pod Grochowem polska armia stoczyła największą bitwę powstania listopadowego. W akcie nie ma o tym słowa. Jest za to jedno zdanie, które trudno przeczytać obojętnie: zgłosić zgon przyszedł brat zmarłego, Maciej, siedemdziesięciotrzyletni.
+
+## Wróblowie z Obrytego
+
+Jadwiga Wróbel, późniejsza żona Józefa Postka, urodziła się w Obrytem 4 kwietnia 1819 r. o dziesiątej wieczorem. Jej rodzice, Tomasz i Marianna z Łachów, mieli po czterdzieści lat. W indeksie przed nią jest pięcioro dzieci, z których troje zmarło.
+
+Tomasz był wtedy gospodarzem. Gdy umierał, 31 marca 1844 r. o piątej po południu, zapisano go jako wyrobnika, czyli człowieka, który żyje z pracy na cudzym. Co się stało przez te dwadzieścia pięć lat, nie wiemy. Marianna przeżyła go o prawie dziesięć lat. Odeszła 29 grudnia 1853 r., także o piątej po południu, jako osiemdziesięcioletnia według aktu staruszka. Imion jej rodziców nikt już nie pamiętał.
+
+Józef i Jadwiga mieszkali w Ciółkowie. Synka Jana pochowali w 1841 r. Indeks zna jeszcze czworo ich dzieci. Byli to Adam (1841), Stanisław (1844), Antoni (1847) i na końcu, gdy matka miała czterdzieści lat, a najstarszy brat osiemnaście, Marianna (1859), przyszła żona Walentego Mroza.
+
+Na starość opuścili rodzinną wieś i przenieśli się pod Lubiel. Józef zmarł w 1881 r., rok po weselu córki. Jadwiga przeżyła go o szesnaście lat. Jej śmierć zgłosili w 1897 r. synowie Antoni i Jan.
 
 ## Stanisław i Rozalia
 
@@ -58,17 +78,27 @@ Pobrali się w Długosiodle na przełomie stycznia i lutego. On miał 21 lat, on
 
 Stanisław i Rozalia mieli czworo dzieci znanych z imienia: Antoniego (1909), Reginę (1910), Czesławę (1917) i Czesława (1922).
 
-## Nisio i Ordakowie z Sieczych
+## Trzy wesela Rozalii Jabłeckiej
 
-Stanisław Nisio urodził się 13 października 1859 r. o siódmej rano. Jego ojciec, Antoni, zagrodnik, miał według aktu pięćdziesiąt lat, matka, Rozalia z Jabłeckich, trzydzieści. Ksiądz zapisał nazwisko jako „Nyś”.
+Zanim była Rozalia Nisio, żona Stanisława Mroza, była inna Rozalia, jej babka.
 
-Dla obojga było to drugie małżeństwo. Gdy 20 listopada 1854 r. stanęli przed ołtarzem w Długosiodle, Antoni był wdowcem po Elżbiecie, a Rozalia wdową po Franciszku Czarneckim. Gdy w 1882 r. Stanisław się żenił, mieszkał przy matce, a ojciec już nie żył.
+Urodziła się około 1829 r. w Ciółkowie, tej samej wsi, w której od pokoleń siedzieli Postkowie. Jej rodzice, Stanisław Jabłecki i Monika z Pleńskich, mogli mijać ich co dzień na drodze. Nikt nie mógł przewidzieć, że osiemdziesiąt lat później wnuczka jednej rodziny wyjdzie za wnuka drugiej.
 
-Katarzyna Ordak była od niego o trzy i pół roku młodsza. Urodziła się 5 kwietnia 1863 r. w południe, w środku powstania styczniowego, o którym akt nie wspomina ani słowem. Jej rodzicami byli Piotr Ordak, gospodarz, i Marianna z Krawieckich. Narodziny poświadczył Kazimierz Mróz, trzydziestoletni gospodarz z Sieczych.
+Pierwszym mężem Rozalii był Franciszek Czarnecki z Sieczych. Zmarł w 1853 r. Rok później, 20 listopada 1854 r., młoda wdowa stanęła w Długosiodle obok Antoniego Nisio, wdowca starszego o blisko dwadzieścia lat.
 
-> Kazimierz należał najpewniej do innej rodziny Mrozów, która przyszła do Sieczych z okolic Chotomowa. Nasz Józef mieszkał jednak wtedy w tej samej wsi. Ordakowie i Mrozowie znali się więc w Sieczychach czterdzieści pięć lat przed ślubem Stanisława Mroza z wnuczką Piotra Ordaka.
+Antoni był z Sieczych z dziada pradziada. Nisiów zapisywano tam już w 1700 r. Sam urodził się 9 czerwca 1811 r. o szóstej rano, w domu pod numerem piątym, jako syn gospodarza Joachima i Agnieszki Teofilakówny. W styczniu 1836 r. ożenił się z Elżbietą Pakiełówną, córką sąsiadów. Jej brat, Tomasz Pakieła, będzie kiedyś trzymał do chrztu Annę Mróz. Tak we wsi snuła się sieć, w której wszyscy byli już trochę rodziną, zanim jeszcze nią zostali.
 
-Same Sieczychy leżą na skraju Puszczy Białej, nad bagnem Pulwy. W XVIII wieku zasiedlili je Kurpie z Puszczy Zielonej, którzy żyli z bartnictwa, smolarstwa i karczowania lasu. W 1827 r. było tu 16 domów i 114 mieszkańców, a około 1889 r., gdy Rozalia była niemowlęciem, już 69 domów i ponad pięćset osób.
+Stanisław, syn Antoniego i Rozalii, urodził się 13 października 1859 r. o siódmej rano. Ojca właściwie nie poznał. Miał dwa lata, gdy 12 listopada 1861 r. Antoni zmarł w szpitalu w Pułtusku, daleko od domu.
+
+Rozalia została zagrodnicą z małym synem. 28 września 1863 r., w roku powstania, o ósmej rano wyszła za mąż po raz trzeci. Ona miała trzydzieści cztery lata, pan młody, Piotr Pawłowski, dwadzieścia cztery. Świadczył im Marcin Pakieła, brat pierwszej żony jej zmarłego męża. Żyła jeszcze w 1882 r., gdy Stanisław przyprowadził do domu własną żonę.
+
+Była nią Katarzyna Ordak, młodsza od niego o trzy i pół roku, córka gospodarza Piotra i Marianny z Krawieckich. Urodziła się 5 kwietnia 1863 r. w samo południe, w środku tego samego powstania. Akt nie wspomina o nim ani słowem. Wspomina za to, że narodziny poświadczył trzydziestoletni gospodarz z Sieczych, Kazimierz Mróz.
+
+> Kazimierz mógł należeć do innej rodziny Mrozów, która przyszła do Sieczych z okolic Chotomowa. Nasz Józef mieszkał jednak wtedy w tej samej wsi. Ordakowie, Nisiowie i Mrozowie znali się więc na długo przed ślubem Stanisława Mroza z Rozalią.
+
+## Sieczychy
+
+Sieczychy leżą na skraju Puszczy Białej, nad bagnem Pulwy. W XVIII wieku, gdy Nisiowie już tu byli, osiedlali się tu Kurpie z Puszczy Zielonej, którzy żyli z bartnictwa, smolarstwa i karczowania lasu. W 1827 r. było tu 16 domów i 114 mieszkańców, a około 1889 r., gdy Rozalia była niemowlęciem, już 69 domów i ponad pięćset osób.
 
 Wieś zna dziś każdy czytelnik „Kamieni na szaniec”. W nocy z 20 na 21 sierpnia 1943 r. oddział Kedywu zdobył tu niemiecką strażnicę graniczną i w tym ataku zginął Tadeusz Zawadzki „Zośka”. Za użyczenie partyzantom furmanek Niemcy zamordowali potem czterech miejscowych chłopów.
 
@@ -92,11 +122,18 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 
 | Rok | Wydarzenie |
 |---|---|
-| ok. 1811 | W Obrytem rodzi się Józef Postek |
+| 1789 | Dwa śluby jednego dnia: Postkowie i Ciokowie |
+| 1811 | W Sieczychach rodzi się Antoni Nisio |
+| 1814 | Ślub Piotra Postka z Marianną Masztor |
+| 1817 | W Ciółkowie rodzi się Józef Postek |
 | 1819 | W Obrytem rodzi się Jadwiga Wróbel |
+| 1831 | Umiera Piotr Postek |
+| 1844 | Umiera Tomasz Wróbel |
 | 1851 | Ślub Józefa Mroza z Marianną Świderek w Wyszkowie |
 | 1854 | W Porządziu rodzi się Walenty |
 | 1854 | Ślub Antoniego Nisio z Rozalią w Długosiodle |
+| 1861 | Antoni Nisio umiera w szpitalu w Pułtusku |
+| 1863 | Trzeci ślub Rozalii z Jabłeckich |
 | 1880 | Ślub Walentego z Marianną Postek w Lubielu |
 | 1882 | Ślub Stanisława Nisio z Katarzyną Ordak |
 | 1885 | Ślub Anny Mróz z Janem Kruszewskim |
@@ -126,6 +163,11 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 | Długosiodło, ślub 11/1908 | odczytany |
 | [Lubiel, urodzenie 103/1922](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1922&kt=1&plik=103-106.jpg) | odczytany |
 | Lubiel, zgon 8/1897 (Jadwiga Postek) | odczytany |
+| Obryte, śluby [14 i 15/1789](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJC-1S4X-V?i=404&cat=435009) oraz [z 11 maja 1814](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJC-1S4J-1?i=434&cat=435009) | odczytane |
+| Obryte, zgony [7/1831](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C33P-B94C-K?i=130&cat=694345) (następne zdjęcie), [31/1844](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C33P-B94H-L?i=283&cat=694345) (zdjęcie 288) i [95/1853](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C33P-B9HK-G?i=413&cat=694345) | odczytane |
+| Obryte, urodzenie [Jadwigi Wróbel, 1819](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXD-99DD-9?i=18&cat=694345) (zdjęcie 29) | odczytane |
+| Długosiodło, urodzenie [51/1811](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-D7CV?cat=333087), śluby [1/1836](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSL5-D749-Y?i=801&cat=333087), [5/1852](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-DS6V?i=55&cat=333087) i [36/1863](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXZ-NK5M?i=652&cat=333087) | odczytane |
+| Chrzty Piotra (1765) i Józefa (1817) Postków, daty urodzenia Walentego i Józefy Mrozów, zgony Zofii Postek i Franciszka Czarneckiego, rodzeństwo Jadwigi | z indeksu |
 | [Długosiodło, ślub 4/1882](https://metryki.genealodzy.pl/index.php?op=pg&id=1328&sy=1882&kt=2&plik=004.jpg) | odczytany |
 | [Długosiodło, ślub 28/1854](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-DS3S?i=64&cat=333087) | odczytany, rok według indeksu |
 | [Długosiodło, urodzenie 142/1859](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-RSY4-F?i=53&cat=333087) | odczytany |
