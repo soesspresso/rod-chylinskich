@@ -2,13 +2,13 @@
 
 Solec był kiedyś osobnym miasteczkiem nad Wisłą, z przystanią, składami soli i spichlerzami na zboże. W XIX wieku stał się częścią Powiśla, pierwszej przemysłowej dzielnicy Warszawy. Fabryki stawały przy rzece, bo potrzebowały wody, a obok nich wyrastały tanie domy. Pod koniec stulecia większość tych kamienic nie miała kanalizacji. Wodę brano z podwórza i na podwórzu były ustępy.
 
-W takim domu, pod numerem 37, 14 lipca 1882 r. o jedenastej urodził się Aleksander Godlewski. Ojciec, Andrzej, był wyrobnikiem, czyli brał pracę, jaka była. Matka, Paulina ze Snarskich, miała 29 lat. Aleksander doczekał się młodszego rodzeństwa: Edwarda Jana (1885), Józefy (1888) i Apolonii (1889).
+W takim domu, pod numerem 37, 14 lipca 1882 r. o jedenastej urodził się Aleksander Godlewski. Ojciec, Andrzej, był wyrobnikiem, czyli brał pracę, jaka była. Matka, Paulina ze Snarskich, miała 29 lat. Aleksander doczekał się młodszego rodzeństwa: Edwarda Jana (1885), Józefy (1888) i Apolonii (1889). Imię Józefy jeszcze wróci. To ona, sama o tym nie wiedząc, zaprowadzi nas do jego rodziców.
 
 ## Ślad z Suwałk
 
-Długo nie było wiadomo, skąd Andrzej i Paulina przyszli na Solec. Ich ślubu nie ma w warszawskich ani mazowieckich indeksach. Odnalazł się gdzie indziej, blisko trzysta kilometrów na północny wschód. W 1880 r. Andrzej Godlewski i Paulina Snarska pobrali się w Suwałkach, mieście gubernialnym na skraju Królestwa Polskiego. Dwa lata później w Warszawie urodził się Aleksander.
+Skąd Andrzej i Paulina przyszli na Solec? Ich ślubu nie ma w warszawskich ani mazowieckich indeksach. Odnalazł się tam, gdzie nikt by go nie szukał, blisko trzysta kilometrów na północny wschód. W 1880 r. Andrzej Godlewski i Paulina Snarska pobrali się w Suwałkach, mieście gubernialnym na skraju Królestwa Polskiego. Dwa lata później w Warszawie urodził się Aleksander.
 
-W suwalskich księgach jest też akt urodzenia Pauliny. Przyszła na świat 28 czerwca 1853 r. o piątej po południu, w Suwałkach. Do zapisu stawił się ojciec, Franciszek Snarski, tamtejszy gospodarz, lat 29. Matka, Anna z Rojewskich, miała 24 lata. Świadkami byli szewc i gospodarz. Indeks wymienia dziewięcioro rodzeństwa Pauliny, od Jana (1851) po Aleksandrę (1871).
+W suwalskich księgach jest też akt urodzenia Pauliny. Przyszła na świat 28 czerwca 1853 r. o piątej po południu. Do zapisu stawił się ojciec, Franciszek Snarski, tamtejszy gospodarz, lat 29. Matka, Anna z Rojewskich, miała 24 lata. Świadkami byli szewc i gospodarz. Indeks wymienia dziewięcioro rodzeństwa Pauliny, od Jana (1851) po Aleksandrę (1871).
 
 O Andrzeju wiemy mniej. Przy jego nazwisku indeks podaje tylko matkę, Antoninę Godlewską. Może to znaczyć, że wychowywał się bez ojca i nosił nazwisko po matce, ale skanu aktu ślubu nie ma w internecie.
 
@@ -16,13 +16,11 @@ O Andrzeju wiemy mniej. Przy jego nazwisku indeks podaje tylko matkę, Antoninę
 
 ## Ciotka, która doprowadziła nas do dziadków
 
-Długo nie wiedzieliśmy nawet, czy to ten Aleksander. Pomogła scena z maja 1910 r.
+W maju 1910 r. do parafii św. Trójcy przyniesiono dziewczynkę, Irenę. Nie przyszedł z nią ojciec, Aleksander, wyrobnik. Nie przyszła matka, dziewiętnastoletnia Natalia z Górków. Zgłosiła ją Józefa Gębska, żona zduna, i to ona trzymała dziecko do chrztu.
 
-W parafii św. Trójcy zgłoszono narodziny dziewczynki, Ireny. Nie zgłosił jej ojciec, Aleksander, wyrobnik, ani matka, dziewiętnastoletnia Natalia z Górków. Zrobiła to Józefa Gębska, żona zduna. Ona też trzymała dziecko do chrztu.
+Kim była żona zduna? Odpowiedź leżała w tym samym kościele, dwa lata wcześniej. W styczniu 1908 r. brała tam ślub dziewiętnastoletnia Józefa Godlewska, córka Andrzeja i Pauliny. Panem młodym był dwudziestoletni zdun, Wacław Józef Gębski. Oboje podpisali się sami.
 
-Dwa lata wcześniej, w styczniu 1908 r., w tym samym kościele brała ślub dziewiętnastoletnia Józefa Godlewska, córka Andrzeja i Pauliny. Panem młodym był dwudziestoletni zdun, Wacław Józef Gębski. Oboje podpisali się sami.
-
-Zdun to rzemieślnik od pieców. Nie ma wielu żon zdunów o nazwisku Gębska, które przynoszą do chrztu córkę Godlewskiego.
+Zdun to rzemieślnik od pieców. Nie ma wielu żon zdunów o nazwisku Gębska, które przynoszą do chrztu córkę Godlewskiego. Ciotka przyszła z bratanicą do kościoła i po stu kilkunastu latach okazało się, że przyprowadziła też dziadków.
 
 > Aktu, który mówi wprost, że Aleksander i Józefa to rodzeństwo, nie mamy, ale wątpliwości jest niewiele. Nie zgadza się jedno: w 1910 r. Aleksander miał według aktu 30 lat, a z aktu urodzenia wychodzi 27.
 
@@ -30,13 +28,15 @@ Zdun to rzemieślnik od pieców. Nie ma wielu żon zdunów o nazwisku Gębska, k
 
 Znamy siedmioro ich dzieci. Najstarsze zapisano w parafii św. Trójcy: Irenę (27 maja 1910), Wacławę Wandę (1912), Melanię (1913), Apolonię (1914), która w 1935 r. wyszła za Władysława Tomczykowskiego, i Halinę Natalię (1918). Potem urodzili się Maria, 3 czerwca 1920 r., i Feliks Jerzy, 18 maja 1922 r.
 
-Te daty obejmują całą wielką wojnę. Apolonia urodziła się w roku jej wybuchu, Halina w roku, w którym Warszawa przestała być miastem zaborców. Maria przyszła na świat dwa miesiące przed Bitwą Warszawską.
+Dzieciństwo tych dziewcząt to lata wielkiej wojny. Apolonia urodziła się w roku jej wybuchu, Halina w roku, w którym Warszawa przestała być miastem zaborców. Maria przyszła na świat dwa miesiące przed Bitwą Warszawską.
 
 W tym czasie rodzina przeszła z Solca na Czerniaków, kilka kilometrów w górę rzeki. W 1922 r. mieszkała przy Chełmskiej 21, a Aleksander był robotnikiem. Zmarł w 1945 r., okoliczności nie znamy. Natalia przeżyła go o dwadzieścia trzy lata. Zmarła w 1968 r.
 
-## Kim była Natalia
+## Puste miejsce w akcie
 
-W parafii św. Barbary w styczniu 1891 r. ochrzczono dziewczynkę o imieniu Natalia. Urodziła się 2 stycznia o dziewiątej rano. Matka, Antonina Górka, miała 25 lat i była służącą. Ojca nie podano. Do księdza przyszła z dzieckiem nie matka, lecz żona dozorcy domu. Antonina leżała chora po porodzie.
+Po Natalii, a przynajmniej po kimś, kto bardzo ją przypomina, został akt z pustym miejscem.
+
+W styczniu 1891 r. w parafii św. Barbary ochrzczono dziewczynkę o tym imieniu. Urodziła się 2 stycznia o dziewiątej rano. Matka, Antonina Górka, miała 25 lat i była służącą. Ojca nie podano. Do księdza przyszła z dzieckiem nie matka, lecz żona dozorcy domu. Antonina leżała chora po porodzie.
 
 Przez sześćdziesiąt dwa lata w tym akcie nic się nie działo. Potem, latem 1953 r., urzędnik stanu cywilnego dopisał na marginesie, że na oświadczenie złożone w czerwcu wpisuje imię ojca: Antoni. Powojenne prawo pozwalało uzupełnić takie puste miejsce. Kobieta po sześćdziesiątce miała odtąd w papierach ojca, choćby tylko z imienia.
 
@@ -44,11 +44,9 @@ Przez sześćdziesiąt dwa lata w tym akcie nic się nie działo. Potem, latem 1
 
 ## Maria i „Gniew”
 
-13 czerwca 1943 r., dziesięć dni po 23. urodzinach, Maria wyszła za Aleksandra Wiktora [Gajewskiego](gajewscy.html), starszego od niej o osiem lat. Ślub odbył się w kościele św. Bonifacego na Czerniakowie, w okupowanej Warszawie. Minęły cztery tygodnie od upadku powstania w getcie. W jego zburzonej części leżała Smocza, ulica, na której urodził się pan młody.
+13 czerwca 1943 r., dziesięć dni po 23. urodzinach, Maria wyszła za Aleksandra Wiktora [Gajewskiego](gajewscy.html), starszego od niej o osiem lat. Brali ślub w kościele św. Bonifacego na Czerniakowie, w mieście pod okupacją. Od upadku powstania w getcie minęły cztery tygodnie. W jego zburzonej części leżała Smocza, ulica, na której urodził się pan młody.
 
-Rok później mąż walczył w Powstaniu, a po kapitulacji trafił do niewoli.
-
-We wrześniu 1944 r. na Czerniakowie, w rodzinnych stronach Marii, toczyły się walki o przyczółek, w których obok powstańców brali udział żołnierze 1. Armii Wojska Polskiego.
+Rok później mąż walczył w Powstaniu, a po kapitulacji trafił do niewoli. We wrześniu 1944 r. na Czerniakowie, w rodzinnych stronach Marii, toczyły się walki o przyczółek, w których obok powstańców brali udział żołnierze 1. Armii Wojska Polskiego.
 
 > Gdy wybuchło Powstanie, Maria miała czteromiesięczną córkę Alicję. Nie wiemy, gdzie wtedy były. Jeśli ktoś w rodzinie pamięta jej opowieść, to jedno z najcenniejszych brakujących zdań na tej stronie.
 

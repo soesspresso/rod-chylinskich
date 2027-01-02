@@ -1,6 +1,6 @@
 ## Horoś, Choroś, Horosz, Chorosz
 
-W księgach to samo nazwisko ma cztery postacie. Ksiądz pisał, co usłyszał, a „h” i „ch” dla mazowieckiego ucha brzmiały tak samo. Ten sam człowiek mógł się więc urodzić jako Horoś, ożenić jako Choroś, a ojca mieć Horosza. Przy szukaniu trzeba sprawdzać wszystkie cztery.
+Jedno nazwisko, cztery postacie. Ksiądz pisał, co usłyszał, a „h” i „ch” dla mazowieckiego ucha brzmiały tak samo. Ten sam człowiek mógł się więc urodzić jako Horoś, ożenić jako Choroś, a ojca mieć Horosza. Jemu to nie przeszkadzało. Przeszkadza nam, bo szukając go po dwustu latach, trzeba sprawdzać wszystkie cztery.
 
 ## Grzegorz, który przyszedł na służbę
 
@@ -8,17 +8,17 @@ Grzegorz nie był stąd. Urodził się około 1801 r. w Dziekanowie w parafii Ł
 
 9 listopada 1828 r. poślubił tam Mariannę Pachołek, 24 lata, córkę miejscowych gospodarzy Franciszka i Ludwiki. Parobek ożenił się z gospodarską córką. Dwadzieścia lat później sam był już rolnikiem.
 
-Między 1832 a 1848 r. urodziło im się siedmioro dzieci: Marianna, Tekla, Franciszka, Małgorzata, Katarzyna, Elżbieta i na końcu Michał, jedyny znany nam syn. Sześć córek weszło do rodzin Malitków, Balcerzaków, Kowalskich, Dominiaków i Rockich. Przez nie Horosiowie są spokrewnieni z wieloma dawnymi rodzinami Wólki. Samo nazwisko, o ile wiemy, przeniósł dalej tylko Michał, urodzony szesnaście lat po najstarszej siostrze.
+Dom mieli pełen dziewcząt. Między 1832 a 1848 r. przyszły na świat Marianna, Tekla, Franciszka, Małgorzata, Katarzyna i Elżbieta, a na końcu Michał, jedyny znany nam syn. Sześć sióstr weszło do rodzin Malitków, Balcerzaków, Kowalskich, Dominiaków i Rockich i przez nie Horosiowie są spokrewnieni z wieloma dawnymi rodami Wólki. Samo nazwisko, o ile wiemy, przeniósł dalej tylko ten najmłodszy, urodzony szesnaście lat po najstarszej siostrze.
 
 Nazwisko było w okolicy i przed Grzegorzem. W 1816 r. Marianna Horoś, urodzona w 1795 r. córka Mateusza i Agnieszki, wyszła za Józefa Szymankowskiego. Czy była z nim spokrewniona, nie wiadomo.
 
 ## Długie życie Michała
 
-Michał urodził się 16 sierpnia 1848 r. o ósmej wieczorem. Trzymał go do chrztu Aleksander Pachołek, zapewne krewny matki, fornal z Rudy, czyli woźnica pracujący dworskimi końmi.
+Są ludzie, przez których życie przechodzi cała epoka. Michał urodził się 16 sierpnia 1848 r. o ósmej wieczorem, w czasach pańszczyzny. Gdy przyszło uwłaszczenie, miał piętnaście lat. Gdy Polska odzyskała niepodległość, siedemdziesiąt. Umarł w 1933 r., w wieku osiemdziesięciu czterech lat, kiedy kilka kilometrów od jego Wólki rosło już nowe miejskie osiedle, Bielany.
 
-14 lutego 1870 r., mając 21 lat, Michał ożenił się z dziewiętnastoletnią Wiktorią Marianną Szczygulską, córką Franciszka i Heleny z Lisieckich. Jego rodzice już wtedy nie żyli, jej ojciec też nie. Świadkami byli Feliks Malitek i Michał Michalczyk. Malitkowie to jedna z rodzin, do których weszły siostry Michała.
+Do chrztu trzymał go Aleksander Pachołek, zapewne krewny matki, fornal z Rudy, czyli woźnica pracujący dworskimi końmi. 14 lutego 1870 r., mając 21 lat, Michał ożenił się z dziewiętnastoletnią Wiktorią Marianną Szczygulską, córką Franciszka i Heleny z Lisieckich. Jego rodzice już wtedy nie żyli, jej ojciec też nie. Świadkami byli Feliks Malitek i Michał Michalczyk. Malitkowie to jedna z rodzin, do których weszły siostry Michała.
 
-Wiele dzieci Michała i Wiktorii zmarło w dzieciństwie. Sam Michał dożył 1933 r. i osiemdziesięciu czterech lat. Urodził się w czasach pańszczyzny. Gdy przyszło uwłaszczenie, miał piętnaście lat, gdy Polska odzyskała niepodległość, siedemdziesiąt. W jego ostatnich latach kilka kilometrów od Wólki rosło już nowe miejskie osiedle, Bielany.
+Długie życie miało swoją cenę. Wiele dzieci Michała i Wiktorii zmarło w dzieciństwie.
 
 W 1848 r. Grzegorz był w Wólce rolnikiem, rodzina mogła więc być wśród 23 gospodarstw uwłaszczonych tam w 1864 r. Listy nazwisk jeszcze nie znaleźliśmy. W 1877 r. Michała zapisano jednak jako wyrobnika.
 
@@ -26,7 +26,7 @@ Od lat 80. XIX wieku Horosiowie mieszkali też na Słodowcu, w Burakowie i w Mł
 
 ## Józef i Marianna
 
-Józef, syn Michała i Wiktorii, urodził się 7 września 1877 r. o piątej po południu w Wólce. 15 listopada 1899 r. w południe ożenił się w Babicach z dwudziestoletnią Marianną Gryziewską z Gaci. Zamieszkali w jej wsi, a Józef pracował jako wyrobnik.
+Józef, syn Michała i Wiktorii, urodził się 7 września 1877 r. o piątej po południu w Wólce. Żony poszukał w sąsiedniej parafii. 15 listopada 1899 r., w samo południe, stanął w Babicach obok dwudziestoletniej Marianny Gryziewskiej z Gaci. Zamieszkali w jej wsi, a Józef pracował jako wyrobnik.
 
 Marianna urodziła się 28 czerwca 1879 r. o czwartej rano. Jedną z jej chrzestnych była Julianna Kajszczak, z rodziny, o której piszemy przy [Midakach](midakowie.html). W małej wsi wszystkie nazwiska prędzej czy później się spotykają.
 
@@ -34,43 +34,45 @@ Jej rodzice pobrali się 25 października 1864 r., pół roku po uwłaszczeniu. 
 
 ## Gryziewscy i Ludwiccy
 
-Ojciec Jana, Stefan Gryziewski, ożenił się 26 stycznia 1840 r., mając dziewiętnaście lat. Barbara Dobrzyńska miała osiemnaście, a na ślub zgodzili się rodzice z obu stron. Ćwierć wieku później, na ślubie ich syna, oboje już nie żyli.
+Ślub Jana z 1864 r. był ślubem sieroty. Ćwierć wieku wcześniej, 26 stycznia 1840 r., jego rodzice stali przed ołtarzem inaczej. Stefan Gryziewski miał dziewiętnaście lat, Barbara Dobrzyńska osiemnaście, a zgodę na małżeństwo dali rodzice z obu stron.
 
 O pokolenie wcześniej, 15 stycznia 1820 r., stał w tym samym kościele Jan Gryziewski starszy. Miał 21 lat i służył za parobka u gospodarza w Solipsach. Przyszła z nim matka, Małgorzata z Przepiórków. Panną młodą była Tekla Nieporęcka z Macierzysza, córka Tomasza i Marianny z Przytułów. Tego samego dnia spisano też akt Krzysztofa Gryziewskiego z Rozalią Nieporęcką. Może dwaj bracia wzięli dwie siostry, ale pokrewieństwa nie sprawdziliśmy.
 
-Po stronie Katarzyny nie było tak zwyczajnie. Jej ojciec, Piotr Ludwicki, syn Michała i Zofii z Rzeźniczków z Gaci, miał 22 lata i był fornalem u dworu w Opaleniu. 14 maja 1843 r. ożenił się z Julianną z Detków, starszą od niego o dziesięć lat. Była wdową. Jej pierwszy mąż, Szczepan Kowalski, zmarł niespełna rok wcześniej. Rok po ślubie mieli już córkę Katarzynę.
+Po stronie Katarzyny nie było tak zwyczajnie. Jej ojciec, Piotr Ludwicki, syn Michała i Zofii z Rzeźniczków z Gaci, miał 22 lata i był fornalem u dworu w Opaleniu. 14 maja 1843 r. ożenił się z Julianną z Detków, wdową starszą od niego o dziesięć lat. Jej pierwszy mąż, Szczepan Kowalski, zmarł niespełna rok wcześniej. Rok po ślubie mieli już córkę Katarzynę.
 
-Ludwickich znamy jeszcze o pokolenie głębiej. Kazimierz Ludwicki gospodarował w Opaleniu pod numerem czwartym i zmarł tam 21 marca 1811 r., w wieku około pięćdziesięciu lat. Z żoną, Marianną z Sotomskich, miał syna Michała i córkę Małgorzatę. Michał ożenił się 20 listopada 1813 r. z Zofią Rzeźnicką i od niego pochodzą Horosiowie. Małgorzata wyszła w styczniu 1810 r., mając szesnaście lat, za Franciszka Sucharskiego i od niej pochodzą Kajszczakowie, o których piszemy u [Midaków](midakowie.html).
+Ludwickich znamy jeszcze o pokolenie głębiej. Kazimierz Ludwicki gospodarował w Opaleniu pod numerem czwartym i zmarł tam 21 marca 1811 r., w wieku około pięćdziesięciu lat. Z żoną, Marianną z Sotomskich, miał syna Michała i córkę Małgorzatę. Od tych dwojga drogi się rozchodzą. Małgorzata wyszła w styczniu 1810 r., mając szesnaście lat, za Franciszka Sucharskiego i od niej pochodzą Kajszczakowie, o których piszemy u [Midaków](midakowie.html). Michał ożenił się 20 listopada 1813 r. z Zofią Rzeźnicką i od niego pochodzą Horosiowie.
 
 > Dwie gałęzie drzewa mają więc wspólnych przodków, Kazimierza i Mariannę. Jeśli kiedyś okaże się, że matką Władysława Midaka była Kunegunda z Kajszczaków, to on i Regina Horoś byli bardzo dalekimi krewnymi.
 
-Michała Ludwickiego, ojca Piotra, znamy też z gazety. W 1842 r. [„Gazeta Rządowa”](https://crispa.uw.edu.pl/object/files/677312/display/PDF?pageNumber=18) wydrukowała listę gospodarzy z Gaci i Michał jest na niej drugi. Odrabiał dla dworu dwa dni w tygodniu pieszo, a latem jeszcze dwa. Tuż przed nim zapisano Mikołaja Kajszczaka, którego zgon zgłosi trzy lata później. Sam Michał zmarł 19 kwietnia 1853 r., a Zofia w lutym 1857 r. Ich syn Piotr owdowiał i ożenił się drugi raz, z Katarzyną z Kajszczaków. Umarł w Gaci w Boże Narodzenie 1879 r. Zgłosił to zięć, Jan Gryziewski.
+Michała znamy też z gazety. W 1842 r. [„Gazeta Rządowa”](https://crispa.uw.edu.pl/object/files/677312/display/PDF?pageNumber=18) wydrukowała listę gospodarzy z Gaci i jest na niej drugi. Odrabiał dla dworu dwa dni w tygodniu pieszo, a latem jeszcze dwa. Tuż przed nim zapisano Mikołaja Kajszczaka. Trzy lata później Michał pójdzie zgłosić jego zgon.
+
+Sam zmarł 19 kwietnia 1853 r., a Zofia w lutym 1857 r. Ich syn Piotr owdowiał i ożenił się drugi raz, z Katarzyną z Kajszczaków. Umarł w Gaci w Boże Narodzenie 1879 r. Zgłosił to zięć, Jan Gryziewski, dawny sierota z Macierzysza.
 
 ## Glinkowie i Gołąbowie
 
-Druga połowa rodziny Reginy to Glinkowie i Gołąbowie z Wólki Węglowej.
+Druga połowa rodziny Reginy to Glinkowie i Gołąbowie z Wólki Węglowej. Ich historia zaczyna się od dwóch wesel i jednego świadka.
 
-3 listopada 1844 r. Paweł Gołąbek, 22 lata, ożenił się z osiemnastoletnią Franciszką Michalczyk. Świadkował im gospodarz Jędrzej Midak. Cztery lata później, 12 listopada 1848 r., ten sam najpewniej Paweł Gołąb sam był świadkiem. Żenił się Władysław Glinka, 26 lat, sierota na służbie w Wólce, z Zofią Dąbrowską, córką gospodarzy.
+3 listopada 1844 r. Paweł Gołąbek, 22 lata, ożenił się z osiemnastoletnią Franciszką Michalczyk. Świadkował im gospodarz Jędrzej Midak. Cztery lata później, 12 listopada 1848 r., najpewniej ten sam Paweł, tym razem zapisany jako Gołąb, sam stanął jako świadek. Żenił się Władysław Glinka, 26 lat, sierota na służbie w Wólce. Panną młodą była Zofia Dąbrowska, córka gospodarzy.
 
-Żaden z nich nie mógł wtedy wiedzieć, że trzydzieści lat później zostaną teściami. 2 września 1878 r. syn Władysława, Franciszek Glinka, ożenił się z córką Pawła, Magdaleną. On miał 22 lata, ona 19.
+Pan młody i świadek nie mogli wiedzieć, że trzydzieści lat później zostaną teściami. 2 września 1878 r. syn Władysława, Franciszek Glinka, ożenił się z córką Pawła, Magdaleną. On miał 22 lata, ona 19.
 
 Indeks Wawrzyszewa prowadzi jeszcze dalej. W 1819 r. pobrali się Jan Gołąbek, syn Wojciecha i Barbary, oraz Dorota Kutra, córka Łukasza i Apolonii, rodzice Pawła. W 1823 r. Franciszek Michalczyk ożenił się z Małgorzatą Sawińską, a Szymon Dąbrowski z Urszulą Kordek. To rodzice Franciszki i Zofii. Tych aktów nie czytaliśmy, bo skanów nie ma w internecie.
 
-Nazwiska Midak, Gołąb i Glinka stały więc obok siebie w księgach na długo przed ślubem Reginy z Władysławem Midakiem.
+Midak, Gołąb i Glinka stali więc obok siebie w księgach na długo przed tym, zanim Regina poślubiła Władysława Midaka.
 
 ## Bronisław i Michalina
 
-Bronisław, syn Józefa i Marianny, urodził się 3 września 1901 r. o piątej po południu w Gaci. Miał młodsze rodzeństwo: Stanisława (1903) i Józefę (1905). Michalina Glinka urodziła się cztery miesiące po nim, 4 stycznia 1902 r. o dziesiątej wieczorem w Wólce Węglowej. Jej matka miała 43 lata.
+Bronisław, syn Józefa i Marianny, urodził się 3 września 1901 r. o piątej po południu w Gaci. Miał młodsze rodzeństwo: Stanisława (1903) i Józefę (1905). Michalina Glinka przyszła na świat cztery miesiące po nim, 4 stycznia 1902 r. o dziesiątej wieczorem w Wólce Węglowej. Jej matka miała 43 lata.
 
-13 września 1925 r. w Wawrzyszewie Bronisław, robotnik z Gaci, ożenił się z Michaliną. Na marginesie jego aktu urodzenia ksiądz dopisał po latach ten ślub, więc wiemy na pewno, że to on.
+13 września 1925 r. w Wawrzyszewie Bronisław, robotnik z Gaci, ożenił się z Michaliną. Po latach ksiądz odszukał jego akt urodzenia i dopisał ten ślub na marginesie. Dzięki temu dopiskowi wiemy na pewno, że to on.
 
 Mieli córkę Reginę i syna Serafina.
 
 ## 6 sierpnia 1944 r.
 
-Tego dnia w Truskawiu, na skraju Puszczy Kampinoskiej, zginęli Bronisław i jego piętnastoletni syn Serafin. Tego samego dnia zmarł tam trzynastoletni Zdzisław Glinka, syn Stefana i Feliksy, siostry Bronisława. Zgony zapisano w księgach dopiero w 1945 r.
+W Warszawie trwał szósty dzień Powstania. W Truskawiu, na skraju Puszczy Kampinoskiej, zginęli tego dnia Bronisław i jego piętnastoletni syn Serafin. Tego samego dnia zmarł tam trzynastoletni Zdzisław Glinka, syn Stefana i Feliksy, siostry Bronisława.
 
-Według rodziny i mieszkańców, których wspomnienia zebrał Mateusz Napieralski w książce „Dawna Wólka Węglowa”, rozstrzelali ich Niemcy. W Warszawie trwał szósty dzień Powstania.
+Według rodziny i mieszkańców, których wspomnienia zebrał Mateusz Napieralski w książce „Dawna Wólka Węglowa”, rozstrzelali ich Niemcy. Zgony zapisano w księgach dopiero w 1945 r.
 
 Bronisław miał 42 lata. Jednego dnia rodzina straciła ojca, syna i siostrzeńca.
 

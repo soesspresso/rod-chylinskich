@@ -46,7 +46,7 @@ Potem przyszło lato 1894 r. 8 sierpnia po południu umarł Roch. 13 sierpnia wi
 
 Franciszek sam był wtedy wdowcem po Juliannie z Borkowskich. Nie minęły dwa miesiące, a 8 października stał w Długosiodle przed ołtarzem z dziewiętnastoletnią Antoniną Książek. Nie trzeba się temu dziwić. Gospodarstwo bez kobiety stało w miejscu, a żałoba musiała zmieścić się między żniwami a wykopkami.
 
-To Franciszek zamykał potem za bratem drzwi. W 1900 r. zgłosił śmierć Walentego. W lipcu 1913 r. stanął jako świadek przy bratanku Janie, który żenił się bez ojca. Zmarł w Wólce 12 lipca 1915 r., o jedenastej przed południem.
+Franciszek miał jeszcze nieraz stawać za brata. W 1900 r. zgłosił śmierć Walentego. W lipcu 1913 r. stanął jako świadek przy bratanku Janie, który żenił się bez ojca. Zmarł w Wólce 12 lipca 1915 r., o jedenastej przed południem.
 
 ## Postkowie z Ciółkowa
 
@@ -70,11 +70,11 @@ Na starość opuścili rodzinną wieś i przenieśli się pod Lubiel. Józef zma
 
 ## Stanisław i Rozalia
 
-Gdy w zimie 1908 r. Stanisław, syn Walentego, szukał żony, znalazł ją w Sieczychach. To ta sama wieś, w której pół wieku wcześniej mieszkali jego dziadkowie i w której urodzili się stryj i ciotki. Może rodziny pamiętały się z tamtych lat.
+Stanisław, syn Walentego, znalazł żonę w Sieczychach. To ta sama wieś, w której pół wieku wcześniej mieszkali jego dziadkowie i w której urodzili się stryj i ciotki. Może rodziny pamiętały się z tamtych lat.
 
 Rozalia Nisio urodziła się 22 grudnia 1888 r. o czwartej rano, dwa dni przed Wigilią. Była córką Stanisława i Katarzyny z Ordaków, którzy pobrali się 6 lutego 1882 r. w Długosiodle. Indeks ksiąg Długosiodła wymienia dziewięcioro jej rodzeństwa: Józefa (1883), Franciszka (1891), Antoniego (1893), Jana (1896), Wojciecha (1898), Aleksandra (1900), Józefę (1903) oraz Mariannę i Reginę (1906), zapewne bliźniaczki.
 
-Pobrali się w Długosiodle na przełomie stycznia i lutego. On miał 21 lat, ona 19. Przy zapisie ksiądz się pomylił i jako ojca pana młodego wpisał Józefa, czyli dziadka. Walenty nie żył od ośmiu lat i nie mógł sprostować. Zrobiły to za niego inne akty, ale dopiero po ponad stu latach.
+Pobrali się w Długosiodle w 1908 r., na przełomie stycznia i lutego. On miał 21 lat, ona 19. Przy zapisie ksiądz się pomylił i jako ojca pana młodego wpisał Józefa, czyli dziadka. Walenty nie żył od ośmiu lat i nie mógł sprostować. Zrobiły to za niego inne akty, ale dopiero po ponad stu latach.
 
 Stanisław i Rozalia mieli czworo dzieci znanych z imienia: Antoniego (1909), Reginę (1910), Czesławę (1917) i Czesława (1922).
 
@@ -106,7 +106,7 @@ Wieś zna dziś każdy czytelnik „Kamieni na szaniec”. W nocy z 20 na 21 sie
 
 Czesław Mróz urodził się 3 sierpnia 1922 r. w Wólce Lubielskiej. Chrzestnym był Jan Nisio, brat matki. Pół roku później w tej samej wsi urodziła się Jadwiga [Szulejewska](szulejewscy.html). Gdy zapisywano jej narodziny, jako świadek stał obok jej ojca sąsiad, Stanisław Mróz, ojciec Czesława.
 
-Ani on, ani Jan Szulejewski nie mogli wiedzieć, że dzieci z tych dwóch zapisów zostaną kiedyś małżeństwem.
+Dwaj ojcowie podeszli do jednej księgi i rozeszli się do domów. Żaden nie mógł wiedzieć, że dzieci z tych dwóch zapisów zostaną kiedyś małżeństwem.
 
 Według rodziny Czesław i Jadwiga poznali się na robotach przymusowych w czasie II wojny światowej. Akty pokazują jednak, że urodzili się w tej samej wsi, mogli więc znać się wcześniej, a na robotach dopiero się do siebie zbliżyć. Dla dwojga dwudziestolatków wywiezionych do obcego kraju ktoś z tej samej Wólki, kto zna tę samą drogę do kościoła, mógł być kimś bardzo bliskim. Daty ich ślubu nie znamy. Po wojnie mieszkali w Wólce Wojciechówek.
 
@@ -116,7 +116,7 @@ Według rodziny Czesław i Jadwiga poznali się na robotach przymusowych w czasi
 
 Lubiel, Długosiodło, Obryte i Wyszków leżą na obrzeżach Puszczy Białej, między Narwią a Bugiem. Od średniowiecza były to dobra biskupów płockich. Po wojnach szwedzkich i zarazach wiele wsi opustoszało, więc biskupi ściągali osadników z Kurpiów. Na piaskach rodziło się głównie żyto i ziemniaki, a las dawał opał, miód i zarobek.
 
-W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. dało chłopom ziemię, ale działka wystarczała na coraz mniej osób, więc rodziny szukały miejsca w sąsiednich wsiach. Wielu mieszkańców nie umiało pisać i dlatego w aktach stale wraca uwaga o niepiśmiennych świadkach.
+W XIX wieku rządził tu car. Uwłaszczenie z 1864 r. dało chłopom ziemię, ale działka wystarczała na coraz mniej osób, więc rodziny szukały miejsca w sąsiednich wsiach. Wielu mieszkańców nie umiało pisać. Pod aktami stale wraca ta sama uwaga o niepiśmiennych świadkach, jak refren.
 
 ## Kronika rodu
 
