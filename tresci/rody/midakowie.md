@@ -59,6 +59,8 @@ Katarzyna urodziła się 11 sierpnia 1829 r. o piątej rano w Opaleniu. Do chrzt
 
 Franciszek Sucharski gospodarzył w Opaleniu, a skończył jako karczmarz w Gaci, po Mikołaju i Łukaszu. Zmarł 10 września 1852 r. Zgłosili to dwaj pasierbowie, Wincenty i Kazimierz Kajszczakowie. Dwa dni po nim umarł Wawrzyniec Smoliński.
 
+Agata przeżyła wszystkich trzech mężów. Umarła w Gaci 18 lutego 1864 r. o piątej po południu, u rodziny. Akt daje jej 78 lat, choć z innych zapisów wychodzi mniej. Dwa późniejsze małżeństwa pominięto. Do księgi trafiła jako Agata Kajszczakowa, wdowa po Mikołaju. Zgon zgłosił syn Wincenty, już gospodarz. Dwa tygodnie później carski ukaz dał chłopom ziemię na własność.
+
 Józef był rolnikiem w Gaci i tam zmarł, 20 listopada 1897 r. o siódmej wieczorem. Miał 67 lat. Katarzyna umarła w dzień Wszystkich Świętych 1901 r. W akcie nazwano ją córką nieznanych rodziców. Zgon zgłaszali jej synowie, Feliks i Paweł. Dziadek Franciszek, karczmarz z tej samej wsi, zmarł, zanim Paweł się urodził.
 
 ### Kordkowie i Smolińscy
@@ -102,6 +104,7 @@ Wawrzyszew wszedł w granice miasta 14 maja 1951 r. Ludzie nigdzie się nie prze
 | 1845 | W Gaci umiera Mikołaj Kajszczak, karczmarz |
 | 1846 | Ślub Wincentego Kordka z Franciszką Smolińską |
 | 1851 | W styczniu Agata Kajszczakowa wychodzi za Franciszka Sucharskiego, w listopadzie jej syn Józef żeni się z jego córką Katarzyną |
+| 1864 | W Gaci umiera Agata Kajszczakowa |
 | 1889 | Ślub Pawła Kajszczaka z Florentyną Kordek |
 | 1897 | W Gaci umiera Józef Kajszczak |
 | 1900 | Rodzi się Kunegunda Kajszczak |
@@ -118,7 +121,7 @@ Wawrzyszew wszedł w granice miasta 14 maja 1951 r. Ludzie nigdzie się nie prze
 | [Wawrzyszew, ślub 26/1851](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1851&kt=2&plik=26.jpg) | odczytany |
 | [Babice, chrzest 64/1829](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1829&kt=1&plik=064-069.jpg) | odczytany |
 | Babice, śluby [4/1846](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1846&kt=2&plik=03-06.jpg) i [4/1851](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1851&kt=2&plik=04-05.jpg) | odczytane |
-| Babice, zgony [34/1845](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1845&kt=3&plik=30-35.jpg), [35/1851](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1851&kt=3&plik=29-36.jpg), [98/1852](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1852&kt=3&plik=087-098.jpg), [102/1852](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1852&kt=3&plik=099-110.jpg), [197/1855](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1855&kt=3&plik=195-202.jpg), [228/1901](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1901&kt=3&plik=223-228.jpg), [16/1910](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1910&kt=3&plik=016-021.jpg) | odczytane |
+| Babice, zgony [34/1845](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1845&kt=3&plik=30-35.jpg), [35/1851](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1851&kt=3&plik=29-36.jpg), [98/1852](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1852&kt=3&plik=087-098.jpg), [102/1852](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1852&kt=3&plik=099-110.jpg), [12/1864](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1864&kt=3&plik=10-15.jpg), [197/1855](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1855&kt=3&plik=195-202.jpg), [228/1901](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1901&kt=3&plik=223-228.jpg), [16/1910](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1910&kt=3&plik=016-021.jpg) | odczytane |
 | Lista gospodarzy Gaci i Mościsk | [„Gazeta Rządowa Królestwa Polskiego” 1842, nr 95](https://crispa.uw.edu.pl/object/files/677312/display/PDF?pageNumber=18), odczytana |
 | Gać w 1827 i 1938 r. | [Mateusz Napieralski, „Radiowo niejedno ma imię”](https://bielany.um.warszawa.pl/-/radiowo-niejedno-ma-imie), opracowanie |
 | Babice, śluby [3/1814](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=202&kt=2&plik=01-03.jpg), [2/1817](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=206&kt=2&plik=02-03.jpg) i [16/1821](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=210&kt=2&plik=16-17.jpg) | odczytane |
