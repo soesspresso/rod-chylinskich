@@ -30,7 +30,15 @@ W zbiorach tego samego muzeum jest Tadeusz Bociański „Bomba” (1925–2004),
 
 Gać to dzisiejsze Radiowo. Leżała w parafii Babice, po sąsiedzku z Wólką Węglową.
 
-Rodzina Kordków zaczyna się tu od ślubu, który wzięli 8 listopada 1846 r. w Babicach Wincenty Kordek i Franciszka Smolińska. On był synem Stefana i Katarzyny z Wójcików, ona córką Wawrzyńca Smolińskiego i Julianny z Głodków, gospodarzy z Gaci. Ich córka Florentyna Ludwika urodziła się 4 sierpnia 1867 r., po dwudziestu latach małżeństwa.
+Mikołaj Kajszczak przyszedł tu ze świata. Metrykę miał z księgi kościoła św. Anny przy Smardzewicach. Gdy 20 stycznia 1817 r. o drugiej po południu stanął przed proboszczem w Babicach, miał trzydzieści lat i służył w Opaleniu „za fornala”, czyli przy dworskich koniach. Jego rodzice, Norbert i Justyna, już nie żyli. Ożenił się z dwudziestoletnią Agatą Wiśniewską. Jej ojciec Jan też nie żył, a dziewczyna mieszkała w Opaleniu przy siostrze. Parobek i sierota zaczynali niemal od niczego.
+
+Ich syn Józef, urodzony około 1830 r., był już rolnikiem w Gaci. Tam ożenił się z Katarzyną z Sucharskich i tam zmarł, 20 listopada 1897 r. o siódmej wieczorem. Miał 67 lat.
+
+Kordkowie mieszkali w tej okolicy dłużej. 13 lutego 1814 r. o ósmej rano, kilkanaście miesięcy po odwrocie Napoleona spod Moskwy, pobrali się w Babicach Stefan Kordek i Katarzyna Wójcik, oboje z Mościsk. On miał 21 lat i przyszedł z matką, Katarzyną, bo ojciec, Roch, już nie żył. Ona miała 18 lat i przyprowadzili ją oboje rodzice, Stefan i Ewa Wójcikowie. Jednym ze świadków był sąsiad, Roch Głodek.
+
+Siedem lat później Roch Głodek wydawał za mąż własną córkę. 10 listopada 1821 r. Julianna, lat 21, wyszła za Wawrzyńca Smolińskiego, rok starszego syna Jana i Cecylii z Miecznikowskich, także z Mościsk.
+
+Kolejne ćwierć wieku i dzieci z obu tych domów stanęły obok siebie. 8 listopada 1846 r. Wincenty Kordek, syn Stefana i Katarzyny, ożenił się z Franciszką Smolińską, córką Wawrzyńca i Julianny. Świadek z pierwszego ślubu był dziadkiem panny młodej. Ich córka Florentyna Ludwika urodziła się 4 sierpnia 1867 r., po dwudziestu latach małżeństwa.
 
 Dwa lata przed nią, 25 czerwca 1865 r., w tej samej wsi przyszedł na świat Paweł Kajszczak, syn Józefa i Katarzyny z Sucharskich. Był jednym z dziewięciorga znanych dzieci, urodzonych między 1852 a 1872 r. Przyszedł na świat rok po uwłaszczeniu, należał więc do pierwszych dzieci wsi, które nie znały pańszczyzny.
 
@@ -59,9 +67,12 @@ Wawrzyszew wszedł w granice miasta 14 maja 1951 r. Ludzie nigdzie się nie prze
 | Rok | Wydarzenie |
 |---|---|
 | 1779 | Pierwsze znane zapisy nazwiska w Wawrzyszewie |
-| 1821 | Midakowie w Wólce Węglowej |
+| 1814 | Ślub Stefana Kordka z Katarzyną Wójcik w Babicach |
+| 1817 | Ślub Mikołaja Kajszczaka z Agatą Wiśniewską |
+| 1821 | Midakowie w Wólce Węglowej, ślub Wawrzyńca Smolińskiego z Julianną Głodek |
 | 1846 | Ślub Wincentego Kordka z Franciszką Smolińską |
 | 1889 | Ślub Pawła Kajszczaka z Florentyną Kordek |
+| 1897 | W Gaci umiera Józef Kajszczak |
 | 1900 | Rodzi się Kunegunda Kajszczak |
 | 1928 | Rodzi się Władysław |
 | 1944 | Władysław w Grupie „Kampinos” |
@@ -71,6 +82,8 @@ Wawrzyszew wszedł w granice miasta 14 maja 1951 r. Ludzie nigdzie się nie prze
 
 | Dokument | Pewność |
 |---|---|
+| Babice, śluby [3/1814](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=202&kt=2&plik=01-03.jpg), [2/1817](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=206&kt=2&plik=02-03.jpg) i [16/1821](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=210&kt=2&plik=16-17.jpg) | odczytane |
+| [Babice, zgon 107/1897](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1897&kt=3&plik=107-110.jpg) | odczytany |
 | Babice, ślub 8/1889 | odczytany |
 | [Babice, ślub 15/1846](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1846&kt=2&plik=15-18.jpg) | odczytany |
 | [Wawrzyszew, urodzenie 74/1893](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1893&kt=1&plik=071-074.jpg) | odczytany, związek niepewny |

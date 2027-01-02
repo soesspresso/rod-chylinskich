@@ -32,6 +32,14 @@ Marianna urodziła się 28 czerwca 1879 r. o czwartej rano. Jedną z jej chrzest
 
 Jej rodzice pobrali się 25 października 1864 r., pół roku po uwłaszczeniu. Jan Gryziewski, sierota z Macierzysza, był służącym w Latchorzewie i miał 21 lat. Katarzyna Ludwicka, rok młodsza, była córką gospodarzy z Gaci. Powtórzyła się historia Grzegorza: służący ożenił się z gospodarską córką i sam został rolnikiem. Mieli co najmniej jedenaścioro dzieci.
 
+## Gryziewscy i Ludwiccy
+
+Ojciec Jana, Stefan Gryziewski, ożenił się 26 stycznia 1840 r., mając dziewiętnaście lat. Barbara Dobrzyńska miała osiemnaście, a na ślub zgodzili się rodzice z obu stron. Ćwierć wieku później, na ślubie ich syna, oboje już nie żyli.
+
+O pokolenie wcześniej, 15 stycznia 1820 r., stał w tym samym kościele Jan Gryziewski starszy. Miał 21 lat i służył za parobka u gospodarza w Solipsach. Przyszła z nim matka, Małgorzata z Przepiórków. Panną młodą była Tekla Nieporęcka z Macierzysza, córka Tomasza i Marianny z Przytułów. Tego samego dnia spisano też akt Krzysztofa Gryziewskiego z Rozalią Nieporęcką. Może dwaj bracia wzięli dwie siostry, ale pokrewieństwa nie sprawdziliśmy.
+
+Po stronie Katarzyny nie było tak zwyczajnie. Jej ojciec, Piotr Ludwicki, syn Michała i Zofii z Rzeźniczków z Gaci, miał 22 lata i był fornalem u dworu w Opaleniu. 14 maja 1843 r. ożenił się z Julianną z Detków, starszą od niego o dziesięć lat. Była wdową. Jej pierwszy mąż, Szczepan Kowalski, zmarł niespełna rok wcześniej. Rok po ślubie mieli już córkę Katarzynę.
+
 ## Glinkowie i Gołąbowie
 
 Druga połowa rodziny Reginy to Glinkowie i Gołąbowie z Wólki Węglowej.
@@ -39,6 +47,8 @@ Druga połowa rodziny Reginy to Glinkowie i Gołąbowie z Wólki Węglowej.
 3 listopada 1844 r. Paweł Gołąbek, 22 lata, ożenił się z osiemnastoletnią Franciszką Michalczyk. Świadkował im gospodarz Jędrzej Midak. Cztery lata później, 12 listopada 1848 r., ten sam najpewniej Paweł Gołąb sam był świadkiem. Żenił się Władysław Glinka, 26 lat, sierota na służbie w Wólce, z Zofią Dąbrowską, córką gospodarzy.
 
 Żaden z nich nie mógł wtedy wiedzieć, że trzydzieści lat później zostaną teściami. 2 września 1878 r. syn Władysława, Franciszek Glinka, ożenił się z córką Pawła, Magdaleną. On miał 22 lata, ona 19.
+
+Indeks Wawrzyszewa prowadzi jeszcze dalej. W 1819 r. pobrali się Jan Gołąbek, syn Wojciecha i Barbary, oraz Dorota Kutra, córka Łukasza i Apolonii, rodzice Pawła. W 1823 r. Franciszek Michalczyk ożenił się z Małgorzatą Sawińską, a Szymon Dąbrowski z Urszulą Kordek. To rodzice Franciszki i Zofii. Tych aktów nie czytaliśmy, bo skanów nie ma w internecie.
 
 Nazwiska Midak, Gołąb i Glinka stały więc obok siebie w księgach na długo przed ślubem Reginy z Władysławem Midakiem.
 
@@ -65,8 +75,11 @@ Regina, córka Bronisława i siostra Serafina, miała wtedy około piętnastu la
 | Rok | Wydarzenie |
 |---|---|
 | 1795 | Rodzi się Marianna, najstarsza znana Horosiówna |
+| 1820 | Ślub Jana Gryziewskiego starszego z Teklą Nieporęcką |
 | 1828 | Ślub Grzegorza z Marianną Pachołek |
 | 1832–1848 | W Wólce Węglowej rodzi się siedmioro dzieci |
+| 1840 | Ślub Stefana Gryziewskiego z Barbarą Dobrzyńską |
+| 1843 | Ślub Piotra Ludwickiego z Julianną z Detków |
 | 1848 | Rodzi się Michał, Władysław Glinka żeni się z Zofią Dąbrowską |
 | 1870 | Ślub Michała z Wiktorią Szczygulską |
 | 1877 | Rodzi się Józef |
@@ -91,6 +104,7 @@ Regina, córka Bronisława i siostra Serafina, miała wtedy około piętnastu la
 | [Wawrzyszew, ślub 5/1870](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1870&kt=2&plik=05-06.jpg) | odczytany |
 | [Wawrzyszew, urodzenie 99/1877](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1877&kt=1&plik=098-099.jpg) | odczytany |
 | [Babice, ślub 57/1899](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1899&kt=2&plik=56-57.jpg) | odczytany |
+| Babice, śluby [2/1820](https://metryki.genealodzy.pl/index.php?op=pg&ar=8&zs=8040d&sy=209&kt=2&plik=02.jpg), [2/1840](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1840&kt=2&plik=01-04.jpg) i [11/1843](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1843&kt=2&plik=11-14.jpg) | odczytane |
 | [Babice, ślub 26/1864](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1864&kt=2&plik=23-26.jpg) i [urodzenie 75/1879](https://metryki.genealodzy.pl/index.php?op=pg&id=637&sy=1879&kt=1&plik=075-078.jpg) | odczytane |
 | Wawrzyszew, śluby [18/1844](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1844&kt=2&plik=18-19.jpg), [11/1848](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1848&kt=2&plik=10-11.jpg) i [17/1878](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1878&kt=2&plik=16-17.jpg) | odczytane |
 | [Wawrzyszew, urodzenie 3/1902](https://metryki.genealodzy.pl/index.php?op=pg&id=997&sy=1902&kt=1&plik=003-006.jpg) | odczytany |
