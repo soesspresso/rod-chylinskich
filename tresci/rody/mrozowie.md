@@ -94,7 +94,23 @@ Rozalia została zagrodnicą z małym synem. 28 września 1863 r., w roku powsta
 
 Była nią Katarzyna Ordak, młodsza od niego o trzy i pół roku, córka gospodarza Piotra i Marianny z Krawieckich. Urodziła się 5 kwietnia 1863 r. w samo południe, w środku tego samego powstania. Akt nie wspomina o nim ani słowem. Wspomina za to, że narodziny poświadczył trzydziestoletni gospodarz z Sieczych, Kazimierz Mróz.
 
-> Kazimierz mógł należeć do innej rodziny Mrozów, która przyszła do Sieczych z okolic Chotomowa. Nasz Józef mieszkał jednak wtedy w tej samej wsi. Ordakowie, Nisiowie i Mrozowie znali się więc na długo przed ślubem Stanisława Mroza z Rozalią.
+> Kazimierz należał najpewniej do innej rodziny Mrozów, tej z Krubina, o której niżej. Nasz Józef mieszkał jednak wtedy w tej samej wsi. Ordakowie, Nisiowie i Mrozowie znali się więc na długo przed ślubem Stanisława Mroza z Rozalią.
+
+## Drudzy Mrozowie, znad ujścia Narwi
+
+W Sieczychach mieszkały naraz dwie rodziny Mrozów. Jedna była nasza. Druga przyszła z daleka, z okolic dzisiejszego Legionowa.
+
+W 1820 r. pobrali się w Chotomowie Józef Mróz i Urszula Sierawska. Pierwsze dzieci chrzcili jako mieszkańcy Krubina, nad Narwią, gdzie Mrozów zapisywano już w 1797 r. Następne rodziły się w parafii Chotomów. Jakub, przedostatni, przyszedł na świat w 1842 r. w Olszewnicy. Dwa lata później, gdy rodził się Marcin, cała rodzina była już w Sieczychach, kilkadziesiąt kilometrów dalej na północny wschód.
+
+Te strony nie zginęły im z pamięci. Gdy w 1860 r. wychodziła za mąż córka Katarzyna, ksiądz w Długosiodle zapisał, że urodziła się „w Chotomowie”, w powiecie warszawskim. Sześć lat później przy Jakubie wpisał Olszewnicę.
+
+Co ich ruszyło, akty nie mówią. Wiadomo, co działo się dookoła. Ich wsie przeszły w 1838 r. z rąk Gutakowskich na własność rządu. W lipcu 1844 r. Wisła wylała tak, jak nie wylała nigdy w historii pomiarów w Warszawie, a powódź zapisała się także w dziejach pobliskiego Nowego Dworu. Jesienią tego roku rodzina była już nad Pulwami.
+
+> Związek przeprowadzki z powodzią to domysł oparty na datach.
+
+Czy byli naszymi krewnymi? Wśród dzieci Józefa i Urszuli naszego Józefa nie ma. Coś jednak te domy łączyło. Ich córka Marianna wyszła w 1852 r. za Tomasza Pakiełę, a potem Marianna Pakieła i Tomasz Pakieła trzymali do chrztu dzieci naszego Józefa: Franciszka i Annę. Obcych raczej się o to nie prosiło.
+
+> Pokrewieństwo obu rodzin to hipoteza. Żaden odczytany akt go nie potwierdza.
 
 ## Sieczychy
 
@@ -160,6 +176,10 @@ W XIX wieku rządził tu car. Uwłaszczenie z 1864 r. dało chłopom ziemię, al
 | Długosiodło, urodzenia [178/1860](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-RST2-C?i=93&cat=333087) i [60/1863](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-RSY3-M?i=177&cat=333087) | odczytane |
 | [Długosiodło, ślub 63/1894](https://metryki.genealodzy.pl/index.php?op=pg&id=1328&sy=1894&kt=2&plik=063.jpg) | odczytany |
 | Lubiel, zgony [71, 74 i 75/1894](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1894&kt=3&plik=070-075.jpg) oraz [47/1915](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1915&kt=3&plik=047-048.jpg) | odczytane |
+| Długosiodło, śluby [8/1860](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXZ-NKQF?i=618&cat=333087) i [6/1866](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXZ-NG1Y?i=681&cat=333087), zgon [15/1858](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXD-XS55-C?i=685&cat=333087) | odczytane |
+| Chotomów, ślub 4/1820, oraz chrzty Mrozów w Krubinie, Chotomowie i Sieczychach | z indeksu |
+| Dobra Góra z Krubinem i Olszewnicą | [Wikipedia, „Wieliszew (gmina)”](https://pl.wikipedia.org/wiki/Wieliszew_%28gmina%29), czytane we fragmencie |
+| Powódź z 1844 r. | [Wiadomości Sąsiedzkie](https://wiadomoscisasiedzkie.pl/o-powodziach-wislanych-w-warszawie-i-okolicach), [miesięcznik Nowego Dworu, 2014](https://www.nowydwormaz.pl/plik,1308,fakty-specjalne-ostatnie-pdf.pdf), czytane we fragmentach |
 | Długosiodło, ślub 11/1908 | odczytany |
 | [Lubiel, urodzenie 103/1922](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1922&kt=1&plik=103-106.jpg) | odczytany |
 | Lubiel, zgon 8/1897 (Jadwiga Postek) | odczytany |
@@ -180,5 +200,5 @@ W XIX wieku rządził tu car. Uwłaszczenie z 1864 r. dało chłopom ziemię, al
 
 - Aktu ślubu Czesława i Jadwigi, zapewne z lat 1945–1950.
 - Zgonu Józefa Mroza. Żył jeszcze w lipcu 1889 r., a w sierpniu 1894 r. już nie.
-- Jego rodziców. Druga rodzina Mrozów z Sieczych, Józef i Urszula, odpada: przyszła z okolic Chotomowa, a w spisie jej dzieci naszego Józefa nie ma. Trop prowadzi raczej do Leszczydołu pod Wyszkowem, gdzie na początku 1830 r. zapisano Józefa, syna Pawła Mroza i Marianny z Pakiełów. Pakiełowie byli potem w Sieczychach chrzestnymi Franciszka i Anny.
+- Jego rodziców. Druga rodzina Mrozów z Sieczych, Józef i Urszula, przyszła z Krubina i Chotomowa koło Legionowa, ale w spisie jej dzieci naszego Józefa nie ma. Trop prowadzi raczej do Leszczydołu pod Wyszkowem, gdzie na początku 1830 r. zapisano Józefa, syna Pawła Mroza i Marianny z Pakiełów. Pakiełowie byli potem w Sieczychach chrzestnymi Franciszka i Anny.
 - Losów Julianny i Jana oraz ich potomków.
