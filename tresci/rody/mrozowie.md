@@ -2,7 +2,7 @@
 
 Mrozowie to chłopi z lasów i piasków między Wyszkowem a Narwią. W 1851 r. Józef Mróz poślubił w Wyszkowie Mariannę Świderek. Trzy lata później w Porządziu urodził się ich syn Walenty.
 
-Nie zagrzali tam miejsca. W latach 1857–1863 mieszkali już w Sieczychach, w parafii Długosiodło, i tam przyszli na świat Józefa (1857), po mężu Prus, Franciszek (1860) i Anna (1863). Około 1880 r. rodzina była w Wólce Lubielskiej nad Narwią. Marianna wtedy nie żyła, a Walenty mieszkał przy ojcu.
+Nie zagrzali tam miejsca. W latach 1857–1863 mieszkali już w Sieczychach, w parafii Długosiodło, i tam przyszli na świat Józefa (1857), po mężu Prus, Franciszek (12 grudnia 1860) i Anna (2 kwietnia 1863). Józef miał wtedy trochę ponad trzydzieści lat, urodził się więc około 1829 r. Przy Franciszku zapisano go jako włościanina rolnego, przy Annie już jako gospodarza. Około 1880 r. rodzina była w Wólce Lubielskiej nad Narwią. Marianna wtedy nie żyła, a Walenty mieszkał przy ojcu.
 
 Na tym się nie skończyło. Walenty z żoną i dziećmi przenosił się dalej: w 1889 i 1891 r. mieszkał w Bielinie, w lutym i sierpniu 1894 r. w osadzie, którą ksiądz zapisał po rosyjsku jako „Хощенякъ”, a w 1897 r. był z powrotem w Wólce. Nazwy tej osady nie umiemy dziś wskazać na mapie.
 
@@ -66,7 +66,7 @@ Dla obojga było to drugie małżeństwo. Gdy 20 listopada 1854 r. stanęli prze
 
 Katarzyna Ordak była od niego o trzy i pół roku młodsza. Urodziła się 5 kwietnia 1863 r. w południe, w środku powstania styczniowego, o którym akt nie wspomina ani słowem. Jej rodzicami byli Piotr Ordak, gospodarz, i Marianna z Krawieckich. Narodziny poświadczył Kazimierz Mróz, trzydziestoletni gospodarz z Sieczych.
 
-> Nie wiemy, czy Kazimierz był krewnym naszych Mrozów, ale Józef Mróz z rodziną mieszkał wtedy w tej samej wsi. Ordakowie i jacyś Mrozowie znali się więc w Sieczychach czterdzieści pięć lat przed ślubem Stanisława Mroza z wnuczką Piotra Ordaka.
+> Kazimierz należał najpewniej do innej rodziny Mrozów, która przyszła do Sieczych z okolic Chotomowa. Nasz Józef mieszkał jednak wtedy w tej samej wsi. Ordakowie i Mrozowie znali się więc w Sieczychach czterdzieści pięć lat przed ślubem Stanisława Mroza z wnuczką Piotra Ordaka.
 
 Same Sieczychy leżą na skraju Puszczy Białej, nad bagnem Pulwy. W XVIII wieku zasiedlili je Kurpie z Puszczy Zielonej, którzy żyli z bartnictwa, smolarstwa i karczowania lasu. W 1827 r. było tu 16 domów i 114 mieszkańców, a około 1889 r., gdy Rozalia była niemowlęciem, już 69 domów i ponad pięćset osób.
 
@@ -119,6 +119,7 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 | Lubiel, urodzenie 110/1881 | odczytany |
 | Lubiel, urodzenia [54/1886](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1886&kt=1&plik=051-054.jpg), [33/1889](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1889&kt=1&plik=031-034.jpg), [124/1891](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1891&kt=1&plik=123-126.jpg), [33/1894](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1894&kt=1&plik=031-034.jpg), [28/1897](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1897&kt=1&plik=027-030.jpg) | odczytane |
 | Lubiel, śluby [10/1885](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1885&kt=2&plik=10-11.jpg), [32/1889](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1889&kt=2&plik=32-33.jpg) i [21/1913](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1913&kt=2&plik=021.jpg) | odczytane |
+| Długosiodło, urodzenia [178/1860](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-RST2-C?i=93&cat=333087) i [60/1863](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVZ-RSY3-M?i=177&cat=333087) | odczytane |
 | [Długosiodło, ślub 63/1894](https://metryki.genealodzy.pl/index.php?op=pg&id=1328&sy=1894&kt=2&plik=063.jpg) | odczytany |
 | Lubiel, zgony [71, 74 i 75/1894](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1894&kt=3&plik=070-075.jpg) oraz [47/1915](https://metryki.genealodzy.pl/index.php?op=pg&id=226&sy=1915&kt=3&plik=047-048.jpg) | odczytane |
 | Długosiodło, ślub 11/1908 | odczytany |
@@ -136,5 +137,5 @@ W XIX wieku okolica należała do zaboru rosyjskiego. Uwłaszczenie z 1864 r. da
 
 - Aktu ślubu Czesława i Jadwigi, zapewne z lat 1945–1950.
 - Zgonu Józefa Mroza. Żył jeszcze w lipcu 1889 r., a w sierpniu 1894 r. już nie.
-- Jego rodziców. W Sieczychach żyła liczna rodzina innego Józefa Mroza i Urszuli, ale pokrewieństwa nie dowodzi żaden akt.
+- Jego rodziców. Druga rodzina Mrozów z Sieczych, Józef i Urszula, odpada: przyszła z okolic Chotomowa, a w spisie jej dzieci naszego Józefa nie ma. Trop prowadzi raczej do Leszczydołu pod Wyszkowem, gdzie na początku 1830 r. zapisano Józefa, syna Pawła Mroza i Marianny z Pakiełów. Pakiełowie byli potem w Sieczychach chrzestnymi Franciszka i Anny.
 - Losów Julianny i Jana oraz ich potomków.
